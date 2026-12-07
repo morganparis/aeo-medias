@@ -1,0 +1,28 @@
+{
+ "lines": [
+  {
+   "file": "00-client.mp3",
+   "who": "client",
+   "dur": 2.926
+  },
+  {
+   "file": "01-ia.mp3",
+   "who": "ia",
+   "dur": 3.855
+  },
+  {
+   "file": "02-client.mp3",
+   "who": "client",
+   "dur": 1.533
+  },
+  {
+   "file": "03-ia.mp3",
+   "who": "ia",
+   "dur": 3.251
+  }
+ ],
+ "voices": {
+  "ia": "O31r762Gb3WFygrEOGh0",
+  "client": "aQROLel5sQbj1vuIVi6B"
+ }
+}
