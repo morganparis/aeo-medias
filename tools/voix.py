@@ -55,13 +55,19 @@ def main():
         v = dict(voices); v.update(req.get('voices') or {})
         if 'ia' not in v: v['ia'] = voices['ia'] = pick('female')
         if 'client' not in v: v['client'] = voices['client'] = pick('male', v['ia'])
+        if any(ln['who'] == 'voix_off' for ln in req['lines']) and 'voix_off' not in v:
+            v['voix_off'] = voices['voix_off'] = pick('male', v['client'])
         vf.write_text(json.dumps(voices, indent=1))
         out = VX / 'sorties' / p.stem; out.mkdir(parents=True, exist_ok=True)
         meta = []
         for i, ln in enumerate(req['lines']):
             f = out / f"{i:02d}-{ln['who']}.mp3"
-            body = {'text': ln['t'].replace(' ', ' '), 'model_id': req.get('model', MODEL),
-                    'voice_settings': {'stability': 0.45, 'similarity_boost': 0.8, 'style': 0.25, 'use_speaker_boost': True}}
+            vs = {'stability': 0.32, 'similarity_boost': 0.85, 'style': 0.5, 'use_speaker_boost': True, 'speed': 1.07}
+            vs.update(req.get('voice_settings') or {}); vs.update(ln.get('voice_settings') or {})
+            body = {'text': ln['t'].replace('\u00a0', ' '), 'model_id': req.get('model', MODEL), 'voice_settings': vs}
+            # continuité de l'intonation : réplique précédente et suivante en contexte
+            if i > 0: body['previous_text'] = req['lines'][i - 1]['t'].replace('\u00a0', ' ')
+            if i + 1 < len(req['lines']): body['next_text'] = req['lines'][i + 1]['t'].replace('\u00a0', ' ')
             f.write_bytes(call(f"/text-to-speech/{v.get(ln['who'], v['ia'])}?output_format=mp3_44100_128", body, raw=True))
             d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(f)],
                                      capture_output=True, text=True).stdout)
