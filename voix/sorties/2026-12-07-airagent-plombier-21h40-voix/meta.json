@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "file": "00-voix_off.mp3",
+   "who": "voix_off",
+   "dur": 4.83
+  },
+  {
+   "file": "01-voix_off.mp3",
+   "who": "voix_off",
+   "dur": 2.926
+  },
+  {
+   "file": "02-client.mp3",
+   "who": "client",
+   "dur": 2.926
+  },
+  {
+   "file": "03-ia.mp3",
+   "who": "ia",
+   "dur": 4.458
+  },
+  {
+   "file": "04-client.mp3",
+   "who": "client",
+   "dur": 1.3
+  },
+  {
+   "file": "05-ia.mp3",
+   "who": "ia",
+   "dur": 3.019
+  },
+  {
+   "file": "06-voix_off.mp3",
+   "who": "voix_off",
+   "dur": 2.601
+  },
+  {
+   "file": "07-voix_off.mp3",
+   "who": "voix_off",
+   "dur": 2.508
+  }
+ ],
+ "voices": {
+  "ia": "O31r762Gb3WFygrEOGh0",
+  "client": "aQROLel5sQbj1vuIVi6B",
+  "voix_off": "AfbuxQ9DVtS4azaxN1W7"
+ }
+}
