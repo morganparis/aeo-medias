@@ -1,0 +1,13 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[excited] Occupé ? Votre agent I.A. décroche. Jour et nuit."
+  },
+  {
+   "who": "voix_off",
+   "t": "[confident] Prêt en trois minutes. Essai gratuit, sans carte bancaire."
+  }
+ ]
+}
