@@ -1,0 +1,36 @@
+{
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "Il est 21 h 40. Un client appelle… et personne ne répond ?"
+  },
+  {
+   "who": "voix_off",
+   "t": "Sauf que votre agent IA, lui, décroche."
+  },
+  {
+   "who": "client",
+   "t": "Bonsoir, j'ai une fuite sous l'évier. Vous pouvez passer demain ?"
+  },
+  {
+   "who": "ia",
+   "t": "Bonsoir, Plomberie Martin. Je vous propose demain 8 h 30 ou 14 h."
+  },
+  {
+   "who": "client",
+   "t": "8 h 30, c'est parfait."
+  },
+  {
+   "who": "ia",
+   "t": "C'est noté. Vous recevez la confirmation par SMS."
+  },
+  {
+   "who": "voix_off",
+   "t": "Rendez-vous calé. Confirmation envoyée."
+  },
+  {
+   "who": "voix_off",
+   "t": "Zéro appel manqué. Essayez-le gratuitement."
+  }
+ ]
+}
