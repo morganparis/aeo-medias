@@ -1,0 +1,25 @@
+{
+ "lines": [
+  {
+   "file": "00-voix_off.mp3",
+   "who": "voix_off",
+   "dur": 3.52
+  },
+  {
+   "file": "01-voix_off.mp3",
+   "who": "voix_off",
+   "dur": 7.92
+  },
+  {
+   "file": "02-voix_off.mp3",
+   "who": "voix_off",
+   "dur": 4.08
+  }
+ ],
+ "voices": {
+  "client": "1EmYoP3UnnnwhlJKovEy",
+  "ia": "3C1zYzXNXNzrB66ON8rj",
+  "voix_off": "3HZyQcLKlT0a3RDeXVsP"
+ },
+ "model": "eleven_v3"
+}
