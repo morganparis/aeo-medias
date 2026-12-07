@@ -1,0 +1,17 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[curious] Quatre questions à poser à l'I.A.… sur votre marque."
+  },
+  {
+   "who": "voix_off",
+   "t": "[excited] À copier-coller. Quelles sources cites-tu ? Combien coûte mon offre ? Moi, ou mon concurrent ? Où trouver mon produit ?"
+  },
+  {
+   "who": "voix_off",
+   "t": "[confident] Notez. Comparez. Recommencez, chaque semaine."
+  }
+ ]
+}
