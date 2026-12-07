@@ -1,0 +1,17 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[curious] Google répond… à votre place."
+  },
+  {
+   "who": "voix_off",
+   "t": "[excited] Avec un résumé I.A. : huit pour cent de clics seulement. Contre quinze pour cent sans."
+  },
+  {
+   "who": "voix_off",
+   "t": "[confident] La première place, c'est la réponse. Votre marque y est-elle ?"
+  }
+ ]
+}
