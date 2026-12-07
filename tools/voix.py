@@ -81,6 +81,12 @@ def tts(voice, text, model, vs, ctx):
 def main():
     if not KEY:
         raise SystemExit('Secret ELEVENLABS_API_KEY absent du dépôt.')
+    try:
+        sub = call('/user/subscription')
+        used, lim = sub.get('character_count', 0), sub.get('character_limit', 0)
+        print(f"abonnement ElevenLabs : {sub.get('tier')} | crédits utilisés {used} / {lim} | renouvellement {sub.get('next_character_count_reset_unix')}")
+    except ApiError as e:
+        print('abonnement illisible :', e)
     vf = VX / 'voix.json'
     voices = json.loads(vf.read_text()) if vf.exists() else {}
     todo = [p for p in sorted((VX / 'demandes').glob('*.json')) if not (VX / 'sorties' / p.stem / 'meta.json').exists()]
