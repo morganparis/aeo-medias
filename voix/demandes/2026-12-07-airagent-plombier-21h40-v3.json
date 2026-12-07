@@ -1,0 +1,37 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[excited] vingt et une heures quarante. Un client appelle. Personne ?"
+  },
+  {
+   "who": "voix_off",
+   "t": "[cheerfully] Votre agent I.A., lui, décroche."
+  },
+  {
+   "who": "client",
+   "t": "[worried] Bonsoir, j'ai une fuite sous l'évier. Vous pouvez passer demain ?"
+  },
+  {
+   "who": "ia",
+   "t": "[warmly] Bonsoir, Plomberie Martin. Je vous propose demain huit heures trente ou quatorze heures."
+  },
+  {
+   "who": "client",
+   "t": "[cheerfully] huit heures trente, c'est parfait."
+  },
+  {
+   "who": "ia",
+   "t": "[warmly] C'est noté. Vous recevez la confirmation par S.M.S."
+  },
+  {
+   "who": "voix_off",
+   "t": "[cheerfully] Rendez-vous calé. S.M.S. envoyé."
+  },
+  {
+   "who": "voix_off",
+   "t": "[excited] Zéro appel manqué."
+  }
+ ]
+}
