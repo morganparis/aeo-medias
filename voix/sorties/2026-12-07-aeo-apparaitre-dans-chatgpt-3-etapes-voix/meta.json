@@ -1,0 +1,24 @@
+{
+ "lines": [
+  {
+   "file": "00-voix_off.mp3",
+   "who": "voix_off",
+   "dur": 2.647
+  },
+  {
+   "file": "01-voix_off.mp3",
+   "who": "voix_off",
+   "dur": 6.687
+  },
+  {
+   "file": "02-voix_off.mp3",
+   "who": "voix_off",
+   "dur": 1.997
+  }
+ ],
+ "voices": {
+  "ia": "O31r762Gb3WFygrEOGh0",
+  "client": "aQROLel5sQbj1vuIVi6B",
+  "voix_off": "AfbuxQ9DVtS4azaxN1W7"
+ }
+}
