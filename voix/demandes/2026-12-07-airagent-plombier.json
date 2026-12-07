@@ -1,0 +1,20 @@
+{
+ "lines": [
+  {
+   "who": "client",
+   "t": "Bonsoir, j'ai une fuite sous l'évier. Vous pouvez passer demain ?"
+  },
+  {
+   "who": "ia",
+   "t": "Bonsoir, Plomberie Martin. Je vous propose demain 8 h 30 ou 14 h."
+  },
+  {
+   "who": "client",
+   "t": "8 h 30, c'est parfait."
+  },
+  {
+   "who": "ia",
+   "t": "C'est noté. Vous recevez la confirmation par SMS."
+  }
+ ]
+}
