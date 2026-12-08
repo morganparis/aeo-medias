@@ -1,0 +1,17 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[curious] Invisible pour Tchatte G.P.T. ? Trois erreurs fréquentes."
+  },
+  {
+   "who": "voix_off",
+   "t": "[excited] Un : votre fichier robots bloque le robot de recherche d'OpenAI. Deux : votre contenu s'affiche en JavaScript, et les robots des I.A. ne l'exécutent pas. Trois : aucune page ne répond clairement aux questions de vos clients."
+  },
+  {
+   "who": "voix_off",
+   "t": "[confident] Corrigez les trois. Puis mesurez."
+  }
+ ]
+}
