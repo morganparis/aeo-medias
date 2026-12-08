@@ -1,0 +1,37 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[curious] Midi. Plein service. Et le téléphone sonne."
+  },
+  {
+   "who": "voix_off",
+   "t": "[cheerfully] Votre agent I.A. décroche pour vous."
+  },
+  {
+   "who": "ia",
+   "t": "[cheerfully] Restaurant Le Comptoir, bonjour ! Que puis-je faire pour vous ?"
+  },
+  {
+   "who": "client",
+   "t": "[curious] Bonjour, je voudrais réserver pour quatre personnes ce soir, vers vingt heures."
+  },
+  {
+   "who": "ia",
+   "t": "[warmly] C'est possible. Quatre couverts ce soir à vingt heures. À quel nom ?"
+  },
+  {
+   "who": "client",
+   "t": "[curious] Moreau."
+  },
+  {
+   "who": "ia",
+   "t": "[warmly] C'est noté, Monsieur Moreau. Vous recevez la confirmation par S.M.S."
+  },
+  {
+   "who": "voix_off",
+   "t": "[confident] Vous servez. Il répond."
+  }
+ ]
+}
