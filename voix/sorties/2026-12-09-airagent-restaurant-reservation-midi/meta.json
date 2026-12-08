@@ -1,0 +1,50 @@
+{
+ "lines": [
+  {
+   "file": "00-voix_off.mp3",
+   "who": "voix_off",
+   "dur": 3.44
+  },
+  {
+   "file": "01-voix_off.mp3",
+   "who": "voix_off",
+   "dur": 2.08
+  },
+  {
+   "file": "02-ia.mp3",
+   "who": "ia",
+   "dur": 2.56
+  },
+  {
+   "file": "03-client.mp3",
+   "who": "client",
+   "dur": 4.16
+  },
+  {
+   "file": "04-ia.mp3",
+   "who": "ia",
+   "dur": 3.36
+  },
+  {
+   "file": "05-client.mp3",
+   "who": "client",
+   "dur": 2.48
+  },
+  {
+   "file": "06-ia.mp3",
+   "who": "ia",
+   "dur": 3.84
+  },
+  {
+   "file": "07-voix_off.mp3",
+   "who": "voix_off",
+   "dur": 2.24
+  }
+ ],
+ "voices": {
+  "client": "1EmYoP3UnnnwhlJKovEy",
+  "ia": "3C1zYzXNXNzrB66ON8rj",
+  "voix_off": "3HZyQcLKlT0a3RDeXVsP"
+ },
+ "model": "eleven_v3"
+}
