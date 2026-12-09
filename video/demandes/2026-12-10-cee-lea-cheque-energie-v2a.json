@@ -1,0 +1,40 @@
+{
+ "timeout": 1200,
+ "images": [
+  {
+   "model_id": "gemini-3-pro-image",
+   "aspect_ratio": "3:4",
+   "params": {
+    "resolution": "2K"
+   },
+   "refs": [
+    "video/sources/cee/lea-neutre.jpg"
+   ],
+   "name": "lea-serieuse",
+   "prompt": "Edit this portrait: keep exactly the same young woman, the same age, the same hair, the same sage-green sweater, the same light grey studio background, the same framing and the same lighting. Only change her facial expression: serious and concerned, mouth closed, no smile at all, eyebrows very slightly drawn together, a steady and direct look at the camera, like someone calmly warning a friend about a scam. Photorealistic photo, natural skin texture."
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "aspect_ratio": "3:4",
+   "params": {
+    "resolution": "2K"
+   },
+   "refs": [
+    "video/sources/cee/lea-neutre.jpg"
+   ],
+   "name": "lea-sourire",
+   "prompt": "Edit this portrait: keep exactly the same young woman, the same age, the same hair, the same sage-green sweater, the same light grey studio background, the same framing and the same lighting. Only change her facial expression: a warm, natural, friendly smile with the lips slightly parted and bright eyes, like someone saying goodbye to a friend. Photorealistic photo, natural skin texture."
+  }
+ ],
+ "create": [
+  {
+   "model_id": "creatify-aurora-2",
+   "image": "video/sources/cee/lea-neutre.jpg",
+   "audio": "voix/sorties/2026-12-10-cee-lea-cheque-energie-v2/00-cee_lea.mp3",
+   "params": {
+    "resolution": "720p"
+   },
+   "name": "plan-1-explication.mp4"
+  }
+ ]
+}
