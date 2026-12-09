@@ -1,0 +1,18 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth, conversational tone] Vous êtes propriétaire, et votre logement est chauffé à l'électricité ? [Encouraging, calm] Au premier janvier, l'étiquette de votre D.P.E peut s'améliorer. [Clear, informative] Le calcul change : le coefficient de l'électricité passe de un virgule neuf… à un virgule sept. Et aucun logement ne verra son étiquette se dégrader."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Serious, calm, firm tone, no smile in the voice] Un point à retenir : vous n'avez pas à refaire votre D.P.E. Celui que vous avez reste valable. Et la mise à jour de l'étiquette est gratuite, sans nouvelle visite, sur le site de l'Observatoire D.P.E Audit de l'Adème."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, friendly, light smile in the voice] C'était Julien, pour C deux E point F.R."
+  }
+ ]
+}
