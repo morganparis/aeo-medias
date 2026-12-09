@@ -1,0 +1,37 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[curious] Samedi, dix-huit heures trente. L'agence est fermée… et un acheteur appelle."
+  },
+  {
+   "who": "ia",
+   "t": "[cheerfully] Agence Martin Immobilier, bonsoir ! Que puis-je faire pour vous ?"
+  },
+  {
+   "who": "client",
+   "t": "[curious] Le trois-pièces rue des Lilas, il est toujours disponible ? J'aimerais le visiter."
+  },
+  {
+   "who": "ia",
+   "t": "[warmly] Oui, il est toujours disponible. Je peux vous proposer lundi à dix heures. Cela vous convient ?"
+  },
+  {
+   "who": "client",
+   "t": "[curious] Parfait. Au nom de Lefèvre."
+  },
+  {
+   "who": "ia",
+   "t": "[warmly] C'est noté, Monsieur Lefèvre. Vous recevez la confirmation par S.M.S."
+  },
+  {
+   "who": "voix_off",
+   "t": "[cheerfully] La visite est dans l'agenda. Le S.M.S. est parti."
+  },
+  {
+   "who": "voix_off",
+   "t": "[confident] Agence fermée. Visite calée. Même le samedi soir."
+  }
+ ]
+}
