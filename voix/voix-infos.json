@@ -1,0 +1,32 @@
+{
+ "cee_claire": {
+  "name": "Koraly – E-learning Instructor",
+  "gender": "female",
+  "age": "middle_aged",
+  "accent": "parisian",
+  "use_case": "informative_educational",
+  "descriptive": "professional",
+  "description": "Educational clarity for e-learning, but not only that!\n\nA clear and engaging voice, ideal for e-learning, interactive courses, and tutorials. Designed for educational content but suitable for other formats. Adjust settings to match tone and pace. Multilingual and educational. ",
+  "voice_id": "QbsdzCokdlo98elkq4Pc"
+ },
+ "cee_julien": {
+  "name": "Sebastian - Podcast Host",
+  "gender": "male",
+  "age": "middle_aged",
+  "accent": "parisian",
+  "use_case": "informative_educational",
+  "descriptive": "serious",
+  "description": "Warm male voice, with a slightly veiled grain that brings authenticity and closeness. Natural style: conversational narration, complicit and lively tone.",
+  "voice_id": "imDSDag6GbkW8mdzqJ0D"
+ },
+ "cee_lea": {
+  "name": "Emma - Casual, Calm, Pleasant",
+  "gender": "female",
+  "age": "young",
+  "accent": "parisian",
+  "use_case": "social_media",
+  "descriptive": "casual",
+  "description": "Typical parisian voice, perfect spocken french, elegant, calm, professional and warn... try it for every case (social network, professional video, audio, podcast...)",
+  "voice_id": "i5Fydub7F0HPXhynAgDo"
+ }
+}

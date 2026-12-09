@@ -1,0 +1,28 @@
+{
+ "lines": [
+  {
+   "file": "00-cee_claire.mp3",
+   "who": "cee_claire",
+   "dur": 11.6
+  },
+  {
+   "file": "01-cee_julien.mp3",
+   "who": "cee_julien",
+   "dur": 11.52
+  },
+  {
+   "file": "02-cee_lea.mp3",
+   "who": "cee_lea",
+   "dur": 13.76
+  }
+ ],
+ "voices": {
+  "client": "1EmYoP3UnnnwhlJKovEy",
+  "ia": "3C1zYzXNXNzrB66ON8rj",
+  "voix_off": "3HZyQcLKlT0a3RDeXVsP",
+  "cee_claire": "QbsdzCokdlo98elkq4Pc",
+  "cee_julien": "imDSDag6GbkW8mdzqJ0D",
+  "cee_lea": "i5Fydub7F0HPXhynAgDo"
+ },
+ "model": "eleven_v3"
+}
