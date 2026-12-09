@@ -1,0 +1,61 @@
+{
+ "lines": [
+  {
+   "file": "00-cee_claire_a.mp3",
+   "who": "cee_claire_a",
+   "dur": 14.0,
+   "model": "eleven_v4"
+  },
+  {
+   "file": "01-cee_claire_b.mp3",
+   "who": "cee_claire_b",
+   "dur": 14.24,
+   "model": "eleven_v4"
+  },
+  {
+   "file": "02-cee_julien_a.mp3",
+   "who": "cee_julien_a",
+   "dur": 13.52,
+   "model": "eleven_v4"
+  },
+  {
+   "file": "03-cee_julien_b.mp3",
+   "who": "cee_julien_b",
+   "dur": 14.16,
+   "model": "eleven_v4"
+  },
+  {
+   "file": "04-cee_lea_a.mp3",
+   "who": "cee_lea_a",
+   "dur": 13.44,
+   "model": "eleven_v4"
+  },
+  {
+   "file": "05-cee_lea_b.mp3",
+   "who": "cee_lea_b",
+   "dur": 13.92,
+   "model": "eleven_v4"
+  },
+  {
+   "file": "06-cee_claire_a.mp3",
+   "who": "cee_claire_a",
+   "dur": 9.28,
+   "model": "eleven_v4"
+  }
+ ],
+ "voices": {
+  "client": "1EmYoP3UnnnwhlJKovEy",
+  "ia": "3C1zYzXNXNzrB66ON8rj",
+  "voix_off": "3HZyQcLKlT0a3RDeXVsP",
+  "cee_claire": "QbsdzCokdlo98elkq4Pc",
+  "cee_julien": "imDSDag6GbkW8mdzqJ0D",
+  "cee_lea": "i5Fydub7F0HPXhynAgDo",
+  "cee_claire_a": "or4EV8aZq78KWcXw48wd",
+  "cee_claire_b": "d3AXX0BlgJHYFCuH9X88",
+  "cee_julien_a": "kENkNtk0xyzG09WW40xE",
+  "cee_julien_b": "5l4ttmr4SKNgi0HnOelT",
+  "cee_lea_a": "Ka6yOFdNGhzFuCVW6VyO",
+  "cee_lea_b": "O31r762Gb3WFygrEOGh0"
+ },
+ "model": "eleven_v4"
+}
