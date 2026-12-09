@@ -1,0 +1,40 @@
+{
+ "images": [
+  {
+   "model_id": "gemini-3-pro-image",
+   "aspect_ratio": "3:4",
+   "params": {
+    "resolution": "2K"
+   },
+   "refs": [
+    "video/sources/cee/julien.jpg"
+   ],
+   "name": "julien-neutre",
+   "prompt": "Edit this portrait: keep exactly the same man, recognisably the same person, about 47 years old, with the same short salt-and-pepper hair, the same light stubble, the same navy blue overshirt over a white t-shirt, the same light grey seamless studio background and the same head-and-shoulders framing. Change his expression to calm and attentive: mouth closed, relaxed, with only a very faint natural hint of a smile, as if he is about to start explaining something. Photorealistic photo, natural skin texture, 50mm lens, he looks straight at the camera."
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "aspect_ratio": "3:4",
+   "params": {
+    "resolution": "2K"
+   },
+   "refs": [
+    "video/sorties/2026-12-10-cee-julien-expressions/julien-neutre.png"
+   ],
+   "name": "julien-serieux",
+   "prompt": "Edit this portrait: keep exactly the same man, the same age, the same short salt-and-pepper hair and light stubble, the same navy blue overshirt over a white t-shirt, the same light grey studio background, the same framing and the same lighting. Only change his facial expression: serious, calm and composed, with no smile, a relaxed closed mouth and a steady, direct and kind look at the camera. His forehead stays relaxed: no frown, no anger, no sadness. He looks like a trusted tradesman about to give an important warning to a neighbour. Photorealistic photo, natural skin texture."
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "aspect_ratio": "3:4",
+   "params": {
+    "resolution": "2K"
+   },
+   "refs": [
+    "video/sorties/2026-12-10-cee-julien-expressions/julien-neutre.png"
+   ],
+   "name": "julien-sourire",
+   "prompt": "Edit this portrait: keep exactly the same man, the same age, the same short salt-and-pepper hair and light stubble, the same navy blue overshirt over a white t-shirt, the same light grey studio background, the same framing and the same lighting. Only change his facial expression: a warm, natural, friendly smile with the lips slightly parted and kind eyes with smile lines, like someone saying goodbye to a neighbour. Photorealistic photo, natural skin texture."
+  }
+ ]
+}
