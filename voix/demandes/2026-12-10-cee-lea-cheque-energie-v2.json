@@ -1,0 +1,18 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "cee_lea",
+   "t": "[Friendly, natural, conversational tone, gently curious] Vous n'avez pas reçu votre chèque énergie, cette année ? [Reassuring, warm, calm] Si vous y avez droit, il n'est pas trop tard : vous pouvez encore le demander, en ligne ou par courrier, jusqu'au trente et un décembre. [Clear, informative, neutral] Selon vos revenus et votre foyer, il va de quarante-huit à deux cent soixante-dix-sept euros."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Serious, calm, firm tone, protective, no smile in the voice] Et retenez bien ceci : aucune administration ne vous demandera vos coordonnées bancaires."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Warm, friendly, light smile in the voice] C'était Léa, pour C deux E point F.R."
+  }
+ ]
+}

@@ -5,6 +5,9 @@ Sert d'abord aux présentateurs virtuels : une image du personnage + sa voix (mp
 Une demande = un fichier video/demandes/<id>.json poussé dans ce dépôt :
  {"create": {"model_id": "creatify-aurora-2", "image": "video/sources/cee/lea.jpg", "audio": "voix/sorties/<id>/00-cee_lea.mp3",
              "params": {"resolution": "720p"}, "name": "lea.mp4"},     image + voix → vidéo parlante
+  ("create" accepte aussi une liste : une vidéo par plan, chacune avec son image et son extrait de voix)
+  "images": [{"model_id": "gemini-3-pro-image", "prompt": "…", "aspect_ratio": "3:4", "params": {"resolution": "2K"},
+              "refs": ["video/sources/cee/lea.jpg"], "name": "lea-a"}],   images générées ou retouchées (POST /v1/flows/image), faites avant les vidéos
   "fetch": [{"id": "<generation_id>", "name": "x.mp4"}],               récupère une génération déjà faite
   "list": true,                                                       liste les générations vidéo du compte (identifiants et états)
   "timeout": 1500}                                                    attente maximale en secondes
@@ -48,13 +51,13 @@ def save(gen, dst):
     dst.write_bytes(data); return len(data)
 
 
-def wait(gid, timeout):
-    t0, last, step = time.time(), None, 10
+def wait(gid, timeout, kind='video'):
+    t0, last, step = time.time(), None, 10 if kind == 'video' else 3
     while True:
-        g = call('/flows/video/' + gid)
+        g = call(f'/flows/{kind}/' + gid)
         if g.get('status') != last: last = g.get('status'); print(f'{gid} : {last} après {time.time() - t0:.0f} s', flush=True)
         if last in ('completed', 'failed') or time.time() - t0 > timeout: return g
-        time.sleep(step); step = min(step + 5, 30)
+        time.sleep(step); step = min(step + (5 if kind == 'video' else 1), 30 if kind == 'video' else 8)
 
 
 def main():
@@ -72,14 +75,27 @@ def main():
                 g = call('/flows/video/' + f['id']); item = {'id': f['id'], 'status': g.get('status')}
                 if g.get('status') == 'completed': item['file'] = f['name']; item['bytes'] = save(g, out / f['name']); item['mime'] = g.get('content_mime_type')
                 meta.setdefault('fetch', []).append(item)
-            c = req.get('create')
-            if c:
+            for im in req.get('images') or []:           # images d'abord : une image peut servir de référence aux suivantes et aux vidéos
+                body = {'model_id': im['model_id'], 'prompt': im['prompt']}
+                if im.get('aspect_ratio'): body['aspect_ratio'] = im['aspect_ratio']
+                if im.get('refs'): body['images'] = [ref(r) for r in im['refs']]
+                body.update(im.get('params') or {})
+                gid = call('/flows/image', body)['id']; print('image créée :', gid, im['model_id'], flush=True)
+                g = wait(gid, 300, 'image'); item = {'id': gid, 'model_id': im['model_id'], 'status': g.get('status')}
+                if g.get('status') == 'completed':
+                    ext = {'image/png': '.png', 'image/webp': '.webp'}.get(g.get('content_mime_type'), '.jpg')
+                    dst = (out / im['name']).with_suffix(ext); item.update(file=dst.name, bytes=save(g, dst), mime=g.get('content_mime_type'))
+                else: item.update({k: g.get(k) for k in ('failure_reason', 'error_message') if g.get(k)})
+                meta.setdefault('images', []).append(item)
+            cs = req.get('create') or []
+            for c in ([cs] if isinstance(cs, dict) else cs):
                 body = {'model_id': c['model_id'], 'image': ref(c['image']), 'audio': ref(c['audio'])}; body.update(c.get('params') or {})
                 gid = call('/flows/video', body)['id']; print('génération créée :', gid, c['model_id'], c.get('params'), flush=True)
                 g = wait(gid, req.get('timeout', 1500))
-                meta['create'] = {'id': gid, 'model_id': c['model_id'], 'params': c.get('params'), 'status': g.get('status')}
-                if g.get('status') == 'completed': meta['create'].update(file=c['name'], bytes=save(g, out / c['name']), mime=g.get('content_mime_type'))
-                else: meta['create'].update({k: g.get(k) for k in ('failure_reason', 'error_message') if g.get(k)})
+                item = {'id': gid, 'model_id': c['model_id'], 'params': c.get('params'), 'status': g.get('status')}
+                if g.get('status') == 'completed': item.update(file=c['name'], bytes=save(g, out / c['name']), mime=g.get('content_mime_type'))
+                else: item.update({k: g.get(k) for k in ('failure_reason', 'error_message') if g.get(k)})
+                meta.setdefault('videos', []).append(item)
         except ApiError as e:
             meta['error'] = str(e); print('erreur API :', e, flush=True)
         except Exception as e:  # réseau, fichier manquant… : on consigne et on passe à la demande suivante

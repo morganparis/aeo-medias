@@ -1,0 +1,16 @@
+{
+ "images": [
+  {
+   "model_id": "gemini-3-pro-image",
+   "aspect_ratio": "3:4",
+   "params": {
+    "resolution": "2K"
+   },
+   "refs": [
+    "video/sources/cee/lea.jpg"
+   ],
+   "name": "lea-jeune-neutre",
+   "prompt": "Edit this portrait: keep the same woman, recognisably the same person with the same shoulder-length chestnut hair, but make her look a few years younger, about 26 years old, with a fresher, slightly rounder and smoother face. Change her expression to calm and attentive: mouth closed, relaxed, with only a very faint natural hint of a smile, as if she is about to start explaining something. Also keep the same light grey seamless studio background, the same soft daylight, the same head-and-shoulders framing and the same sage-green knit sweater. Photorealistic photo, natural skin texture, 50mm lens, she looks straight at the camera."
+  }
+ ]
+}
