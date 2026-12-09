@@ -1,0 +1,13 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[curious] Il faut être viral pour être cité par l'I.A. ? Pas besoin."
+  },
+  {
+   "who": "voix_off",
+   "t": "[excited] Le post LinkedIn cité par les I.A. ? Quinze à vingt-cinq réactions, en médiane."
+  }
+ ]
+}
