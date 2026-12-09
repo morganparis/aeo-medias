@@ -1,0 +1,33 @@
+{
+ "demande": "2026-12-10-cee-lea-cheque-energie-v2a",
+ "images": [
+  {
+   "id": "AqtcdRW37p8ggvhtZABZ",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "lea-serieuse.png",
+   "bytes": 6945417,
+   "mime": "image/png"
+  },
+  {
+   "id": "9wX8DkG8o15iUj3epqBo",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "lea-sourire.png",
+   "bytes": 6997955,
+   "mime": "image/png"
+  }
+ ],
+ "videos": [
+  {
+   "id": "XLgnm0j3bVpa3XAZx9IH",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "generating"
+  }
+ ],
+ "credits": 12562,
+ "credits_total": 68979
+}
