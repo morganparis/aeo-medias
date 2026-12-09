@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+"""Vidéos ElevenLabs par l'API officielle (POST /v1/flows/video), sans navigateur ni ordinateur connecté.
+Sert d'abord aux présentateurs virtuels : une image du personnage + sa voix (mp3) → vidéo parlante (mp4).
+
+Une demande = un fichier video/demandes/<id>.json poussé dans ce dépôt :
+ {"create": {"model_id": "creatify-aurora-2", "image": "video/sources/cee/lea.jpg", "audio": "voix/sorties/<id>/00-cee_lea.mp3",
+             "params": {"resolution": "720p"}, "name": "lea.mp4"},     image + voix → vidéo parlante
+  "fetch": [{"id": "<generation_id>", "name": "x.mp4"}],               récupère une génération déjà faite
+  "list": true,                                                       liste les générations vidéo du compte (identifiants et états)
+  "timeout": 1500}                                                    attente maximale en secondes
+Sortie : video/sorties/<id>/<name> et meta.json (identifiant, état, octets, crédits dépensés, erreur éventuelle).
+La clé vient du secret GitHub ELEVENLABS_API_KEY. Ni la clé ni les adresses signées ne sont jamais affichées."""
+import base64, json, os, pathlib, time, urllib.error, urllib.request
+
+API = 'https://api.elevenlabs.io/v1'
+KEY = os.environ.get('ELEVENLABS_API_KEY')
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+VD = ROOT / 'video'
+MIME = {'.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp', '.mp3': 'audio/mpeg', '.wav': 'audio/wav', '.mp4': 'video/mp4'}
+
+
+class ApiError(Exception):
+    def __init__(self, code, body): super().__init__(f'{code} {body[:600]!r}'); self.code = code
+
+
+def call(path, data=None):
+    req = urllib.request.Request(API + path, data=json.dumps(data).encode() if data is not None else None, method='POST' if data is not None else 'GET',
+                                 headers={'xi-api-key': KEY, 'Content-Type': 'application/json', 'Accept': 'application/json'})
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r: return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        raise ApiError(e.code, e.read().decode('utf-8', 'replace'))
+
+
+def credits():
+    try: return call('/user/subscription').get('character_count')
+    except ApiError: return None
+
+
+def ref(path):
+    p = ROOT / path
+    return {'type': 'inline_base64', 'content_base64': base64.b64encode(p.read_bytes()).decode(), 'mime_type': MIME[p.suffix.lower()]}
+
+
+def save(gen, dst):
+    """Télécharge le média d'une génération terminée (adresse signée, jamais affichée)."""
+    with urllib.request.urlopen(gen['content_url'], timeout=600) as r: data = r.read()
+    dst.write_bytes(data); return len(data)
+
+
+def wait(gid, timeout):
+    t0, last, step = time.time(), None, 10
+    while True:
+        g = call('/flows/video/' + gid)
+        if g.get('status') != last: last = g.get('status'); print(f'{gid} : {last} après {time.time() - t0:.0f} s', flush=True)
+        if last in ('completed', 'failed') or time.time() - t0 > timeout: return g
+        time.sleep(step); step = min(step + 5, 30)
+
+
+def main():
+    if not KEY: raise SystemExit('Secret ELEVENLABS_API_KEY absent du dépôt.')
+    todo = [p for p in sorted((VD / 'demandes').glob('*.json')) if not (VD / 'sorties' / p.stem / 'meta.json').exists()]
+    for p in todo:
+        req = json.loads(p.read_text()); out = VD / 'sorties' / p.stem; out.mkdir(parents=True, exist_ok=True)
+        meta = {'demande': p.stem}; c0 = credits()
+        try:
+            if req.get('list'):
+                r = call('/flows/video?page_size=50')
+                meta['list'] = [{k: g.get(k) for k in ('id', 'status', 'content_mime_type', 'failure_reason', 'error_message') if g.get(k)} for g in r.get('generations', [])]
+                meta['list_has_more'] = r.get('has_more')
+            for f in req.get('fetch') or []:
+                g = call('/flows/video/' + f['id']); item = {'id': f['id'], 'status': g.get('status')}
+                if g.get('status') == 'completed': item['file'] = f['name']; item['bytes'] = save(g, out / f['name']); item['mime'] = g.get('content_mime_type')
+                meta.setdefault('fetch', []).append(item)
+            c = req.get('create')
+            if c:
+                body = {'model_id': c['model_id'], 'image': ref(c['image']), 'audio': ref(c['audio'])}; body.update(c.get('params') or {})
+                gid = call('/flows/video', body)['id']; print('génération créée :', gid, c['model_id'], c.get('params'), flush=True)
+                g = wait(gid, req.get('timeout', 1500))
+                meta['create'] = {'id': gid, 'model_id': c['model_id'], 'params': c.get('params'), 'status': g.get('status')}
+                if g.get('status') == 'completed': meta['create'].update(file=c['name'], bytes=save(g, out / c['name']), mime=g.get('content_mime_type'))
+                else: meta['create'].update({k: g.get(k) for k in ('failure_reason', 'error_message') if g.get(k)})
+        except ApiError as e:
+            meta['error'] = str(e); print('erreur API :', e, flush=True)
+        except Exception as e:  # réseau, fichier manquant… : on consigne et on passe à la demande suivante
+            meta['error'] = f'{type(e).__name__}: {e}'[:600]; print('erreur :', meta['error'], flush=True)
+        c1 = credits()
+        if c0 is not None and c1 is not None: meta['credits'] = c1 - c0; meta['credits_total'] = c1
+        (out / 'meta.json').write_text(json.dumps(meta, indent=1, ensure_ascii=False)); print(p.stem, ':', {k: v for k, v in meta.items() if k != 'list'}, flush=True)
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,13 @@
+{
+ "list": true,
+ "timeout": 1500,
+ "create": {
+  "model_id": "creatify-aurora-2",
+  "image": "video/sources/cee/lea.jpg",
+  "audio": "voix/sorties/2026-12-10-cee-lea-cheque-energie/00-cee_lea.mp3",
+  "params": {
+   "resolution": "720p"
+  },
+  "name": "lea-cheque-energie-720p.mp4"
+ }
+}
