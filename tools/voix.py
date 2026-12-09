@@ -22,11 +22,9 @@ NBSP = chr(160)
 ROLES = {'ia': ('female', ['conversational', 'social_media']),
          'client': ('male', ['conversational', 'characters_animation']),
          'voix_off': ('male', ['social_media', 'advertisement', 'narrative_story']),
-         # cee.fr : voix candidates du présentateur permanent (essais du 9 décembre 2026)
-         'cee_claire': ('female', ['informative_educational', 'narrative_story', 'social_media'], 'middle_aged'),
-         'cee_julien': ('male', ['informative_educational', 'narrative_story', 'conversational'], 'middle_aged'),
-         'cee_lea': ('female', ['social_media', 'conversational'], 'young')}
-
+         # cee.fr : duo de présentateurs choisi par Morgan le 9 décembre 2026 (voix fixées dans voix/voix.json, modèle eleven_v4)
+         'cee_lea': ('female', ['social_media', 'conversational'], 'young'),
+         'cee_julien': ('male', ['conversational', 'narrative_story'], 'middle_aged')}
 
 class ApiError(Exception):
     def __init__(self, code, body): super().__init__(f'{code} {body[:300]!r}'); self.code = code

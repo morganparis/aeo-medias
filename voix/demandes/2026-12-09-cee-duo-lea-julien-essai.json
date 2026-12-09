@@ -1,0 +1,25 @@
+{
+ "model": "eleven_v4",
+ "lines": [
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, curious tone] Julien, une question qu'on nous pose beaucoup en ce moment : c'est vrai que mon DPE peut changer de lettre au premier janvier ?"
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, reassuring tone] Oui, c'est vrai. Si votre logement est chauffé à l'électricité, sa note peut s'améliorer : le coefficient de l'électricité passe de un virgule neuf… à un virgule sept. Et votre DPE actuel reste valable."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Smiling, natural tone] Et pour le mettre à jour, on fait comment ?"
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, friendly tone] C'est gratuit, et ça se fait en ligne, sur l'Observatoire DPE de l'ADEME."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Bright, warm tone] C'était Léa et Julien, pour C deux E point F.R. À demain !"
+  }
+ ]
+}

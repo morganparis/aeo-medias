@@ -1,32 +1,28 @@
 {
- "cee_claire": {
-  "name": "Koraly – E-learning Instructor",
-  "gender": "female",
-  "age": "middle_aged",
-  "accent": "parisian",
-  "use_case": "informative_educational",
-  "descriptive": "professional",
-  "description": "Educational clarity for e-learning, but not only that!\n\nA clear and engaging voice, ideal for e-learning, interactive courses, and tutorials. Designed for educational content but suitable for other formats. Adjust settings to match tone and pace. Multilingual and educational. ",
-  "voice_id": "QbsdzCokdlo98elkq4Pc"
- },
  "cee_julien": {
-  "name": "Sebastian - Podcast Host",
+  "name": "Marcel - Warm and Conversational",
   "gender": "male",
   "age": "middle_aged",
-  "accent": "parisian",
-  "use_case": "informative_educational",
-  "descriptive": "serious",
-  "description": "Warm male voice, with a slightly veiled grain that brings authenticity and closeness. Natural style: conversational narration, complicit and lively tone.",
-  "voice_id": "imDSDag6GbkW8mdzqJ0D"
+  "accent": "standard",
+  "category": "high_quality",
+  "use_case": "conversational",
+  "descriptive": "casual",
+  "description": "Warm, clear, nice and conversational. Guy next door voice.\nSuitable for over-dubbing, audioguide, virtual assistant, podcast, & motion design.\nWorks pretty well in english too.",
+  "notice_period": 730,
+  "voice_id": "kENkNtk0xyzG09WW40xE",
+  "choisie": "par Morgan le 9 décembre 2026, modèle eleven_v4"
  },
  "cee_lea": {
-  "name": "Emma - Casual, Calm, Pleasant",
+  "name": "Victoria - Content Creator",
   "gender": "female",
   "age": "young",
   "accent": "parisian",
-  "use_case": "social_media",
-  "descriptive": "casual",
-  "description": "Typical parisian voice, perfect spocken french, elegant, calm, professional and warn... try it for every case (social network, professional video, audio, podcast...)",
-  "voice_id": "i5Fydub7F0HPXhynAgDo"
+  "category": "high_quality",
+  "use_case": "narrative_story",
+  "descriptive": "calm",
+  "description": "A young, fluid and captivating voice, ideal for narration and natural exchanges. Exceptional rendering quality to bring your projects to life !",
+  "notice_period": 730,
+  "voice_id": "O31r762Gb3WFygrEOGh0",
+  "choisie": "par Morgan le 9 décembre 2026, modèle eleven_v4"
  }
 }
