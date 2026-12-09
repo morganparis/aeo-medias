@@ -8,11 +8,12 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: voix
+  group: voix-v2  # nouveau groupe le 9 décembre 2026 : une exécution bloquée sur apt retenait toute la file
   cancel-in-progress: false
 jobs:
   voix:
     runs-on: ubuntu-latest
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
       # ffmpeg ne sert qu'à mesurer les durées : jamais plus de 90 s d'attente (le 9 décembre 2026, apt est resté bloqué 10 min).
