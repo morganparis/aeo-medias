@@ -1,0 +1,40 @@
+{
+ "demande": "2026-12-10-cee-lea-cheque-energie-v3",
+ "videos": [
+  {
+   "id": "Vm4M5fVNfiOvJrDCh2Sj",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-1-explication.mp4",
+   "bytes": 6529121,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "IkJZxSHvGCsfba9cVEZt",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-2-mise-en-garde.mp4",
+   "bytes": 2887488,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "5vQ20I1JIhjqyi7vaCrJ",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-3-au-revoir.mp4",
+   "bytes": 1485447,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 14253,
+ "credits_total": 93203
+}
