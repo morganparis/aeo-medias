@@ -1,0 +1,21 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[excited] Pas un répondeur. Pas un menu."
+  },
+  {
+   "who": "ia",
+   "t": "[cheerfully] Serrurerie Dubois, bonsoir !"
+  },
+  {
+   "who": "client",
+   "t": "[worried] Ma porte a claqué, je suis bloqué dehors !"
+  },
+  {
+   "who": "ia",
+   "t": "[warmly] Je préviens tout de suite le serrurier de garde. Confirmation par S.M.S."
+  }
+ ]
+}
