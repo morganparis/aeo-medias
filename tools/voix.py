@@ -19,7 +19,11 @@ VX = ROOT / 'voix'
 NBSP = chr(160)
 ROLES = {'ia': ('female', ['conversational', 'social_media']),
          'client': ('male', ['conversational', 'characters_animation']),
-         'voix_off': ('male', ['social_media', 'advertisement', 'narrative_story'])}
+         'voix_off': ('male', ['social_media', 'advertisement', 'narrative_story']),
+         # cee.fr : voix candidates du présentateur permanent (essais du 9 décembre 2026)
+         'cee_claire': ('female', ['informative_educational', 'narrative_story', 'social_media'], 'middle_aged'),
+         'cee_julien': ('male', ['informative_educational', 'narrative_story', 'conversational'], 'middle_aged'),
+         'cee_lea': ('female', ['social_media', 'conversational'], 'young')}
 
 
 class ApiError(Exception):
@@ -41,22 +45,28 @@ def call(path, data=None, raw=False):
 
 def pick(role, exclude=()):
     """Voix française, accent parisien si possible, la plus utilisée pour l'usage voulu ; ajoutée au compte."""
-    gender, uses = ROLES[role]
-    for accent in ('parisian', 'standard', ''):
+    gender, uses, *rest = ROLES[role]
+    for age in ([rest[0], ''] if rest else ['']):  # tranche d'âge voulue d'abord, puis sans
+      for accent in ('parisian', 'standard', ''):
         for use in uses + ['']:
-            q = urllib.parse.urlencode({k: v for k, v in {'language': 'fr', 'gender': gender, 'accent': accent, 'use_cases': use,
+            q = urllib.parse.urlencode({k: v for k, v in {'language': 'fr', 'gender': gender, 'age': age, 'accent': accent, 'use_cases': use,
                                                              'page_size': 30, 'sort': 'usage_character_count_1y'}.items() if v})
             try:
                 vs = [v for v in call('/shared-voices?' + q).get('voices', []) if v['voice_id'] not in exclude]
             except ApiError as e:
                 print('recherche de voix :', e); vs = []
+            if age: vs = [v for v in vs if v.get('age') in (age, None, '')]
             if vs:
                 v = vs[0]
                 try:
                     call(f"/voices/add/{v['public_owner_id']}/{v['voice_id']}", {'new_name': f"FR {role} {v['name']}"})
                 except ApiError as e:
                     print('ajout de voix :', e)
-                print('voix', role, ':', v['name'], '|', v.get('accent'), '|', v.get('use_case'), '|', v['voice_id'])
+                print('voix', role, ':', v['name'], '|', v.get('accent'), '|', v.get('age'), '|', v.get('use_case'), '|', v['voice_id'])
+                inf = VX / 'voix-infos.json'
+                infos = json.loads(inf.read_text()) if inf.exists() else {}
+                infos[role] = {k: v.get(k) for k in ('name', 'gender', 'age', 'accent', 'use_case', 'descriptive', 'description', 'voice_id')}
+                inf.write_text(json.dumps(infos, indent=1, ensure_ascii=False))
                 return v['voice_id']
     raise SystemExit('aucune voix française trouvée pour ' + role)
 

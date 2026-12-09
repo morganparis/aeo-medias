@@ -1,0 +1,16 @@
+{
+ "lines": [
+  {
+   "who": "cee_claire",
+   "t": "[warmly] Bonjour, je suis Claire, de C.E.E. point F.R. Vous n'avez pas reçu votre chèque énergie deux mille vingt-six ? Il vous reste jusqu'au trente et un décembre pour le demander. Je vous explique comment faire, sources officielles à l'appui."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[warmly] Bonjour, c'est Julien, de C.E.E. point F.R. Votre chèque énergie deux mille vingt-six n'est jamais arrivé ? Bonne nouvelle : vous avez jusqu'au trente et un décembre pour le demander. On regarde ça ensemble, sources officielles à l'appui."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[cheerfully] Bonjour, c'est Léa, de C.E.E. point F.R. ! Pas reçu votre chèque énergie deux mille vingt-six ? Vous avez jusqu'au trente et un décembre pour le demander. Je vous montre comment, en trente secondes, sources officielles à l'appui."
+  }
+ ]
+}
