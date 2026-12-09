@@ -1,0 +1,30 @@
+{
+ "lines": [
+  {
+   "file": "00-cee_julien.mp3",
+   "who": "cee_julien",
+   "dur": 16.381,
+   "model": "eleven_v4"
+  },
+  {
+   "file": "01-cee_julien.mp3",
+   "who": "cee_julien",
+   "dur": 12.698,
+   "model": "eleven_v4"
+  },
+  {
+   "file": "02-cee_julien.mp3",
+   "who": "cee_julien",
+   "dur": 3.268,
+   "model": "eleven_v4"
+  }
+ ],
+ "voices": {
+  "client": "1EmYoP3UnnnwhlJKovEy",
+  "ia": "3C1zYzXNXNzrB66ON8rj",
+  "voix_off": "3HZyQcLKlT0a3RDeXVsP",
+  "cee_julien": "kENkNtk0xyzG09WW40xE",
+  "cee_lea": "O31r762Gb3WFygrEOGh0"
+ },
+ "model": "eleven_v4"
+}
