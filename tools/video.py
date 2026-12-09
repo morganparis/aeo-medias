@@ -63,6 +63,8 @@ def wait(gid, timeout, kind='video'):
 def main():
     if not KEY: raise SystemExit('Secret ELEVENLABS_API_KEY absent du dépôt.')
     todo = [p for p in sorted((VD / 'demandes').glob('*.json')) if not (VD / 'sorties' / p.stem / 'meta.json').exists()]
+    only = os.environ.get('ONLY', '').split()
+    if only: todo = [p for p in todo if str(p.relative_to(ROOT)) in only]
     for p in todo:
         req = json.loads(p.read_text()); out = VD / 'sorties' / p.stem; out.mkdir(parents=True, exist_ok=True)
         meta = {'demande': p.stem}; c0 = credits()

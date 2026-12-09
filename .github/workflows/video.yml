@@ -7,7 +7,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: video
+  group: video-${{ github.sha }}   # une exécution par envoi : une génération lente ne retient plus les suivantes
   cancel-in-progress: false
 jobs:
   video:
@@ -15,10 +15,15 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - name: Générer les vidéos
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-        run: python3 tools/video.py
+        run: |
+          # seulement les demandes de cet envoi, pour que deux exécutions parallèles ne traitent jamais la même
+          export ONLY="$(git diff --name-only HEAD~1 HEAD -- 'video/demandes/*.json' | tr '\n' ' ')"
+          python3 tools/video.py
       - name: Pousser les vidéos
         if: always()
         run: |
