@@ -185,8 +185,11 @@ def main():
                 except ApiError as e2:
                     raise SystemExit(f'ElevenLabs {e2}')
             f.write_bytes(audio)
-            d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(f)],
-                                     capture_output=True, text=True).stdout)
+            try:
+                d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(f)],
+                                         capture_output=True, text=True).stdout)
+            except (OSError, ValueError):
+                d = len(audio) * 8 / 128000  # sans ffprobe : mp3 à débit constant de 128 kbit/s
             meta.append({'file': f.name, 'who': ln['who'], 'dur': round(d, 3), 'model': m})
         info = {'lines': meta, 'voices': v, 'model': model}
         if ncat is not None: info['catalogue'] = ncat
