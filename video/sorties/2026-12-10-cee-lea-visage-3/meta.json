@@ -1,0 +1,31 @@
+{
+ "demande": "2026-12-10-cee-lea-visage-3",
+ "images": [
+  {
+   "id": "4MwvWiq8AkpMwO192xs9",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "lea-23-neutre.png",
+   "bytes": 6442945,
+   "mime": "image/png"
+  },
+  {
+   "id": "zLEsKTkORcg3umGamw0e",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "lea-23-serieuse.png",
+   "bytes": 6549440,
+   "mime": "image/png"
+  },
+  {
+   "id": "IcV8J2QHXJ7mtc17VW2e",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "lea-23-sourire.png",
+   "bytes": 6438359,
+   "mime": "image/png"
+  }
+ ],
+ "credits": 5481,
+ "credits_total": 72724
+}
