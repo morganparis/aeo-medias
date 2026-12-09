@@ -1,0 +1,73 @@
+{
+ "model": "eleven_v4",
+ "add": [
+  {
+   "public_owner_id": "dd88d921952684798d8415b2f4a5223938695827b90fb7b8399bf8fbee202d02",
+   "voice_id": "or4EV8aZq78KWcXw48wd",
+   "name": "FR cee_claire_a Rachel - Clear and Engaging"
+  },
+  {
+   "public_owner_id": "e7ea900feea2f5559043791db48d52679e3f47abca446283a8a166e666a4a5dc",
+   "voice_id": "d3AXX0BlgJHYFCuH9X88",
+   "name": "FR cee_claire_b Emilie - Podcast Host"
+  },
+  {
+   "public_owner_id": "62f39f065c89fa538eaac4d03850a03a9d08432157c6e1e44cba858b9de3a697",
+   "voice_id": "kENkNtk0xyzG09WW40xE",
+   "name": "FR cee_julien_a Marcel - Warm and Conversational"
+  },
+  {
+   "public_owner_id": "08cb726069be6a0fae454156fe8898ed6fc29841598070e2ebbb516a219efc8a",
+   "voice_id": "5l4ttmr4SKNgi0HnOelT",
+   "name": "FR cee_julien_b Paul K — Deep French Narrator"
+  },
+  {
+   "public_owner_id": "8145b9c9efe434e6ba0cb3b90df975fd977f99ab3d423d028560c6bc892fe235",
+   "voice_id": "Ka6yOFdNGhzFuCVW6VyO",
+   "name": "FR cee_lea_a Emma - Vibrant and Friendly"
+  },
+  {
+   "public_owner_id": "469526c55385b371d11f57b5d59934c753901e36de103c1635671d9abe03e1d8",
+   "voice_id": "O31r762Gb3WFygrEOGh0",
+   "name": "FR cee_lea_b Victoria - Content Creator"
+  }
+ ],
+ "voices": {
+  "cee_claire_a": "or4EV8aZq78KWcXw48wd",
+  "cee_claire_b": "d3AXX0BlgJHYFCuH9X88",
+  "cee_julien_a": "kENkNtk0xyzG09WW40xE",
+  "cee_julien_b": "5l4ttmr4SKNgi0HnOelT",
+  "cee_lea_a": "Ka6yOFdNGhzFuCVW6VyO",
+  "cee_lea_b": "O31r762Gb3WFygrEOGh0"
+ },
+ "lines": [
+  {
+   "who": "cee_claire_a",
+   "t": "[Warm, natural, conversational tone, like a trusted presenter talking to one person] Bonjour ! Moi, c'est Claire, de C deux E point F.R. Dites-moi… votre chèque énergie, vous l'avez bien reçu, cette année ? Non ? Alors pas d'inquiétude : vous avez jusqu'au trente et un décembre pour le demander. Je vous explique comment faire, pas à pas."
+  },
+  {
+   "who": "cee_claire_b",
+   "t": "[Warm, natural, conversational tone, like a trusted presenter talking to one person] Bonjour ! Moi, c'est Claire, de C deux E point F.R. Dites-moi… votre chèque énergie, vous l'avez bien reçu, cette année ? Non ? Alors pas d'inquiétude : vous avez jusqu'au trente et un décembre pour le demander. Je vous explique comment faire, pas à pas."
+  },
+  {
+   "who": "cee_julien_a",
+   "t": "[Warm, relaxed, down-to-earth tone, like a neighbour giving friendly advice] Bonjour, c'est Julien, de C deux E point F.R. Bon… votre chèque énergie, il est arrivé chez vous, cette année ? Non ? Rien n'est perdu : vous avez jusqu'au trente et un décembre pour le demander. Allez, on regarde ça ensemble."
+  },
+  {
+   "who": "cee_julien_b",
+   "t": "[Warm, relaxed, down-to-earth tone, like a neighbour giving friendly advice] Bonjour, c'est Julien, de C deux E point F.R. Bon… votre chèque énergie, il est arrivé chez vous, cette année ? Non ? Rien n'est perdu : vous avez jusqu'au trente et un décembre pour le demander. Allez, on regarde ça ensemble."
+  },
+  {
+   "who": "cee_lea_a",
+   "t": "[Bright, friendly, natural tone, smiling] Bonjour, c'est Léa, de C deux E point F.R. ! Petite question : votre chèque énergie, il est bien arrivé, cette année ? Si la réponse est non… bonne nouvelle : vous avez jusqu'au trente et un décembre pour le demander. Je vous montre comment, tout de suite."
+  },
+  {
+   "who": "cee_lea_b",
+   "t": "[Bright, friendly, natural tone, smiling] Bonjour, c'est Léa, de C deux E point F.R. ! Petite question : votre chèque énergie, il est bien arrivé, cette année ? Si la réponse est non… bonne nouvelle : vous avez jusqu'au trente et un décembre pour le demander. Je vous montre comment, tout de suite."
+  },
+  {
+   "who": "cee_claire_a",
+   "t": "[Calm, clear] Test de prononciation. Première façon : C deux E point F.R. … Deuxième façon : Cé deux zeu point F.R."
+  }
+ ]
+}

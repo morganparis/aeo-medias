@@ -110,7 +110,7 @@ def tts(voice, text, model, vs, ctx):
 
 CAT = ('voice_id', 'public_owner_id', 'name', 'gender', 'age', 'accent', 'language', 'locale', 'category', 'use_case', 'descriptive',
        'description', 'usage_character_count_1y', 'usage_character_count_7d', 'cloned_by_count', 'featured', 'notice_period', 'rate',
-       'fiat_rate', 'free_users_allowed', 'live_moderation_enabled', 'date_unix', 'verified_languages')
+       'fiat_rate', 'free_users_allowed', 'live_moderation_enabled', 'date_unix')
 
 
 def catalogue(queries, out):
@@ -125,6 +125,8 @@ def catalogue(queries, out):
         print('catalogue :', params, '→', len(vs))
         for v in vs:
             d = seen.setdefault(v['voice_id'], {k: v.get(k) for k in CAT})
+            d['modeles_fr'] = sorted({x.get('model_id') for x in v.get('verified_languages') or [] if x.get('language') == 'fr'
+                                      and x.get('model_id') in ('eleven_v4', 'eleven_v3', 'eleven_multilingual_v2')})
             d.setdefault('tri', []).append(q.get('sort', ''))
     rows = sorted(seen.values(), key=lambda d: -(d.get('usage_character_count_1y') or 0))
     (out / 'catalogue.json').write_text(json.dumps(rows, indent=1, ensure_ascii=False))
