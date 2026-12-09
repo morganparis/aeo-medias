@@ -1,0 +1,17 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[curious] Demandez à Tchatte G.P.T.… pourquoi il recommande votre concurrent."
+  },
+  {
+   "who": "voix_off",
+   "t": "[excited] À copier-coller. Qui recommandes-tu pour mon métier, dans ma ville ? Pourquoi celui-là ? Et que faudrait-il pour me recommander ?"
+  },
+  {
+   "who": "voix_off",
+   "t": "[confident] Ses raisons ? C'est votre plan d'action. Refaites le test chaque mois."
+  }
+ ]
+}
