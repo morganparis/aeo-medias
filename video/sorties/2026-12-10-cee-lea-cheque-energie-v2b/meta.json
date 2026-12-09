@@ -1,0 +1,40 @@
+{
+ "demande": "2026-12-10-cee-lea-cheque-energie-v2b",
+ "images": [
+  {
+   "id": "cZzPkzbt8svYr6WgMkHx",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "lea-serieuse-calme.png",
+   "bytes": 7019438,
+   "mime": "image/png"
+  }
+ ],
+ "videos": [
+  {
+   "id": "XLgnm0j3bVpa3XAZx9IH",
+   "repris": true,
+   "status": "failed",
+   "failure_reason": "timeout",
+   "error_message": "Timed out while processing. You were not charged for this generation."
+  },
+  {
+   "id": "djqoIRGbRDK3QyH9CJkA",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "generating"
+  },
+  {
+   "id": "Qc90soQVlJ4nbjaSQdfY",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "generating"
+  }
+ ],
+ "credits": 15316,
+ "credits_total": 84295
+}
