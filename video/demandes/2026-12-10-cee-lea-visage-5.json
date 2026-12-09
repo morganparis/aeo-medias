@@ -1,0 +1,22 @@
+{
+ "images": [
+  {
+   "model_id": "gemini-3-pro-image",
+   "aspect_ratio": "3:4",
+   "params": {
+    "resolution": "2K"
+   },
+   "prompt": "Photorealistic studio portrait of a 22-year-old French woman, a young adult with a clearly youthful face: soft round cheeks, smooth fresh skin, bright brown eyes, light natural makeup, shoulder-length chestnut brown hair worn loose. She wears a soft sage-green knit sweater. Calm, attentive and friendly expression, mouth closed with a very faint hint of a smile, looking straight at the camera. Light grey seamless studio background, soft daylight, head-and-shoulders framing, 50mm lens, realistic skin texture, natural look without heavy retouching. A fictional person who does not resemble any real person or celebrity.",
+   "name": "lea-22-a"
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "aspect_ratio": "3:4",
+   "params": {
+    "resolution": "2K"
+   },
+   "prompt": "Photorealistic studio portrait of a 22-year-old French woman, a young adult with a clearly youthful face: soft round cheeks, smooth fresh skin, bright brown eyes, light natural makeup, shoulder-length chestnut brown hair worn loose. She wears a soft sage-green knit sweater. Calm, attentive and friendly expression, mouth closed with a very faint hint of a smile, looking straight at the camera. Light grey seamless studio background, soft daylight, head-and-shoulders framing, 50mm lens, realistic skin texture, natural look without heavy retouching. A fictional person who does not resemble any real person or celebrity. Her hair has a slight natural wave and she has a few light freckles.",
+   "name": "lea-22-b"
+  }
+ ]
+}
