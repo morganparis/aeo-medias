@@ -1,0 +1,18 @@
+{
+ "demande": "2026-12-10-cee-lea-cheque-energie",
+ "list": [],
+ "list_has_more": false,
+ "create": {
+  "id": "MIkZ8yWvv1jOUpFXX9zH",
+  "model_id": "creatify-aurora-2",
+  "params": {
+   "resolution": "720p"
+  },
+  "status": "completed",
+  "file": "lea-cheque-energie-720p.mp4",
+  "bytes": 8514100,
+  "mime": "video/mp4"
+ },
+ "credits": 13065,
+ "credits_total": 67617
+}
