@@ -1,0 +1,31 @@
+{
+ "demande": "2026-12-10-cee-julien-expressions",
+ "images": [
+  {
+   "id": "J1bMnTwKqUcmAiiUYPKm",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "julien-neutre.png",
+   "bytes": 6131375,
+   "mime": "image/png"
+  },
+  {
+   "id": "yObyXO3A1ToR7HvYFG0a",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "julien-serieux.png",
+   "bytes": 6248085,
+   "mime": "image/png"
+  },
+  {
+   "id": "f7HkOx6NC4hI4aezlSnD",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "julien-sourire.png",
+   "bytes": 6320666,
+   "mime": "image/png"
+  }
+ ],
+ "credits": 5481,
+ "credits_total": 98684
+}
