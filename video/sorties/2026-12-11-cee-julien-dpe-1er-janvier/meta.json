@@ -1,0 +1,40 @@
+{
+ "demande": "2026-12-11-cee-julien-dpe-1er-janvier",
+ "videos": [
+  {
+   "id": "iYlck518DPSQwUEGGBUA",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-1-explication.mp4",
+   "bytes": 4628050,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "FwWj7bTLVR7wMnvbIh5d",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-2-a-retenir.mp4",
+   "bytes": 3941914,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "qwfLw9jhbNSGM8dz8jDc",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-3-au-revoir.mp4",
+   "bytes": 1024339,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 20192,
+ "credits_total": 119229
+}
