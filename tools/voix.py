@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Génère les voix ElevenLabs des demandes en attente (voix/demandes/*.json sans meta.json en sortie).
 
-Demande : {"lines": [{"who": "ia"|"client"|"voix_off", "t": "texte à dire"}],
-           "model": "eleven_v3" (défaut), "voices": {...} (facultatif), "voice_settings": {...} (facultatif)}
+Demande : {"lines": [{"who": "ia"|"client"|"voix_off", "t": "texte à dire", "model": ... (facultatif)}],
+           "model": "eleven_v3" (défaut) ou "eleven_v4", "voices": {rôle: voice_id} (facultatif), "voice_settings": {...} (facultatif),
+           "add": [{"public_owner_id", "voice_id", "name"}] (voix de la bibliothèque à ajouter au compte, facultatif),
+           "catalogue": [{paramètres de /shared-voices}] (liste les voix candidates dans catalogue.json, sans crédit, facultatif)}
 Le texte arrive déjà « oralisé » (heures, sigles et nombres écrits en toutes lettres) et peut porter des
 balises d'expression eleven_v3 en tête ([excited], [warmly], [worried]…).
 Sortie  : voix/sorties/<id>/NN-<who>.mp3 + meta.json {"lines": [{"file", "who", "dur"}], "voices": {...}, "model"}
@@ -71,21 +73,72 @@ def pick(role, exclude=()):
     raise SystemExit('aucune voix française trouvée pour ' + role)
 
 
+def new_gen(model):
+    """Modèles pilotés par balises (v3, v4) : pas de texte de contexte, pas de style ni de vitesse."""
+    return model.startswith(('eleven_v3', 'eleven_v4'))
+
+
+def settings(model):
+    if model.startswith('eleven_v4'): return {'stability': 0.5, 'similarity_boost': 0.75}
+    if model.startswith('eleven_v3'): return {'stability': 0.5, 'similarity_boost': 0.8, 'use_speaker_boost': True}
+    return {'stability': 0.32, 'similarity_boost': 0.85, 'style': 0.5, 'use_speaker_boost': True, 'speed': 1.07}
+
+
 def tts(voice, text, model, vs, ctx):
     """Synthèse avec repli : si l'API refuse un paramètre facultatif, on réessaie sans lui."""
-    body = {'text': text, 'model_id': model, 'voice_settings': vs, 'language_code': 'fr', 'apply_text_normalization': 'on'}
-    if not model.startswith('eleven_v3'): body.update(ctx)
+    body = {'text': text, 'model_id': model, 'voice_settings': dict(vs), 'language_code': 'fr', 'apply_text_normalization': 'on'}
+    if not new_gen(model): body.update(ctx)
     opt = ['previous_text', 'next_text', 'apply_text_normalization', 'language_code']
     while True:
         try:
             return call(f'/text-to-speech/{voice}?output_format=mp3_44100_128', body, raw=True)
         except ApiError as e:
+            if e.code not in (400, 422): raise
             left = [k for k in opt if k in body]
-            if e.code in (400, 422) and left:
-                print('repli sans', left[0], ':', e); body.pop(left[0]); continue
-            if e.code in (400, 422) and 'speed' in body['voice_settings']:
-                body['voice_settings'] = {k: v for k, v in body['voice_settings'].items() if k != 'speed'}; continue
-            raise SystemExit(f'ElevenLabs {e}')
+            st = body.get('voice_settings')
+            if left:
+                print('repli sans', left[0], ':', e); body.pop(left[0])
+            elif st and 'speed' in st:
+                body['voice_settings'] = {k: v for k, v in st.items() if k != 'speed'}
+            elif st and set(st) - {'stability', 'similarity_boost'}:
+                print('repli réglages réduits :', e); body['voice_settings'] = {k: v for k, v in st.items() if k in ('stability', 'similarity_boost')}
+            elif st:
+                print('repli sans réglages :', e); body.pop('voice_settings')
+            else:
+                raise
+
+
+CAT = ('voice_id', 'public_owner_id', 'name', 'gender', 'age', 'accent', 'language', 'locale', 'category', 'use_case', 'descriptive',
+       'description', 'usage_character_count_1y', 'usage_character_count_7d', 'cloned_by_count', 'featured', 'notice_period', 'rate',
+       'fiat_rate', 'free_users_allowed', 'live_moderation_enabled', 'date_unix', 'verified_languages')
+
+
+def catalogue(queries, out):
+    """Liste des voix de la bibliothèque partagée pour plusieurs recherches (aucun crédit dépensé) → catalogue.json."""
+    seen = {}
+    for q in queries:
+        params = urllib.parse.urlencode({k: v for k, v in q.items() if v not in ('', None)}, doseq=True)
+        try:
+            vs = call('/shared-voices?' + params).get('voices', [])
+        except ApiError as e:
+            print('catalogue :', params, e); continue
+        print('catalogue :', params, '→', len(vs))
+        for v in vs:
+            d = seen.setdefault(v['voice_id'], {k: v.get(k) for k in CAT})
+            d.setdefault('tri', []).append(q.get('sort', ''))
+    rows = sorted(seen.values(), key=lambda d: -(d.get('usage_character_count_1y') or 0))
+    (out / 'catalogue.json').write_text(json.dumps(rows, indent=1, ensure_ascii=False))
+    return len(rows)
+
+
+def add_shared(items):
+    """Ajoute au compte des voix de la bibliothèque partagée choisies à la main (sinon la synthèse est refusée)."""
+    for a in items:
+        try:
+            call(f"/voices/add/{a['public_owner_id']}/{a['voice_id']}", {'new_name': a.get('name') or a['voice_id']})
+            print('voix ajoutée :', a.get('name'), a['voice_id'])
+        except ApiError as e:
+            print('ajout de voix :', a.get('name'), e)
 
 
 def main():
@@ -101,30 +154,42 @@ def main():
     voices = json.loads(vf.read_text()) if vf.exists() else {}
     todo = [p for p in sorted((VX / 'demandes').glob('*.json')) if not (VX / 'sorties' / p.stem / 'meta.json').exists()]
     for p in todo:
-        req = json.loads(p.read_text()); model = req.get('model', MODEL)
-        for role in sorted({ln['who'] for ln in req['lines']} | {'ia'}):
+        req = json.loads(p.read_text()); model = req.get('model', MODEL); lines = req.get('lines') or []
+        out = VX / 'sorties' / p.stem; out.mkdir(parents=True, exist_ok=True)
+        ncat = catalogue(req['catalogue'], out) if req.get('catalogue') else None
+        if req.get('add'): add_shared(req['add'])
+        for role in sorted({ln['who'] for ln in lines} | {'ia'}):
             if role in ROLES and role not in voices:
                 voices[role] = pick(role, exclude=set(voices.values()))
         vf.write_text(json.dumps(voices, indent=1))
         v = dict(voices); v.update(req.get('voices') or {})
-        out = VX / 'sorties' / p.stem; out.mkdir(parents=True, exist_ok=True)
         meta = []
-        for i, ln in enumerate(req['lines']):
+        for i, ln in enumerate(lines):
             f = out / f"{i:02d}-{ln['who']}.mp3"
-            if model.startswith('eleven_v3'):
-                vs = {'stability': 0.5, 'similarity_boost': 0.8, 'use_speaker_boost': True}
-            else:
-                vs = {'stability': 0.32, 'similarity_boost': 0.85, 'style': 0.5, 'use_speaker_boost': True, 'speed': 1.07}
-            vs.update(req.get('voice_settings') or {}); vs.update(ln.get('voice_settings') or {})
+            m = ln.get('model', model)
+            vs = settings(m); vs.update(req.get('voice_settings') or {}); vs.update(ln.get('voice_settings') or {})
             ctx = {}
-            if i > 0: ctx['previous_text'] = req['lines'][i - 1]['t'].replace(NBSP, ' ')
-            if i + 1 < len(req['lines']): ctx['next_text'] = req['lines'][i + 1]['t'].replace(NBSP, ' ')
-            f.write_bytes(tts(v.get(ln['who'], v['ia']), ln['t'].replace(NBSP, ' '), model, vs, ctx))
+            if i > 0: ctx['previous_text'] = lines[i - 1]['t'].replace(NBSP, ' ')
+            if i + 1 < len(lines): ctx['next_text'] = lines[i + 1]['t'].replace(NBSP, ' ')
+            voice, text = v.get(ln['who'], v['ia']), ln['t'].replace(NBSP, ' ')
+            try:
+                audio = tts(voice, text, m, vs, ctx)
+            except ApiError as e:
+                if m == MODEL: raise SystemExit(f'ElevenLabs {e}')
+                print('modèle', m, 'refusé, repli sur', MODEL, ':', e)  # un essai de modèle ne doit jamais bloquer la production
+                m = MODEL
+                try:
+                    audio = tts(voice, text, m, settings(m), ctx)
+                except ApiError as e2:
+                    raise SystemExit(f'ElevenLabs {e2}')
+            f.write_bytes(audio)
             d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(f)],
                                      capture_output=True, text=True).stdout)
-            meta.append({'file': f.name, 'who': ln['who'], 'dur': round(d, 3)})
-        (out / 'meta.json').write_text(json.dumps({'lines': meta, 'voices': v, 'model': model}, indent=1))
-        print(p.stem, ':', len(meta), 'répliques,', model)
+            meta.append({'file': f.name, 'who': ln['who'], 'dur': round(d, 3), 'model': m})
+        info = {'lines': meta, 'voices': v, 'model': model}
+        if ncat is not None: info['catalogue'] = ncat
+        (out / 'meta.json').write_text(json.dumps(info, indent=1))
+        print(p.stem, ':', len(meta), 'répliques,', model, '' if ncat is None else f'| catalogue {ncat} voix')
 
 
 if __name__ == '__main__':
