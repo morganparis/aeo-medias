@@ -71,10 +71,6 @@ def main():
                 r = call('/flows/video?page_size=50')
                 meta['list'] = [{k: g.get(k) for k in ('id', 'status', 'content_mime_type', 'failure_reason', 'error_message') if g.get(k)} for g in r.get('generations', [])]
                 meta['list_has_more'] = r.get('has_more')
-            for f in req.get('fetch') or []:
-                g = call('/flows/video/' + f['id']); item = {'id': f['id'], 'status': g.get('status')}
-                if g.get('status') == 'completed': item['file'] = f['name']; item['bytes'] = save(g, out / f['name']); item['mime'] = g.get('content_mime_type')
-                meta.setdefault('fetch', []).append(item)
             for im in req.get('images') or []:           # images d'abord : une image peut servir de référence aux suivantes et aux vidéos
                 body = {'model_id': im['model_id'], 'prompt': im['prompt']}
                 if im.get('aspect_ratio'): body['aspect_ratio'] = im['aspect_ratio']
@@ -87,15 +83,22 @@ def main():
                     dst = (out / im['name']).with_suffix(ext); item.update(file=dst.name, bytes=save(g, dst), mime=g.get('content_mime_type'))
                 else: item.update({k: g.get(k) for k in ('failure_reason', 'error_message') if g.get(k)})
                 meta.setdefault('images', []).append(item)
+            jobs = [(f['id'], f['name'], {'id': f['id'], 'repris': True}) for f in req.get('fetch') or []]   # générations déjà lancées, à récupérer
             cs = req.get('create') or []
             for c in ([cs] if isinstance(cs, dict) else cs):
                 body = {'model_id': c['model_id'], 'image': ref(c['image']), 'audio': ref(c['audio'])}; body.update(c.get('params') or {})
                 gid = call('/flows/video', body)['id']; print('génération créée :', gid, c['model_id'], c.get('params'), flush=True)
-                g = wait(gid, req.get('timeout', 1500))
-                item = {'id': gid, 'model_id': c['model_id'], 'params': c.get('params'), 'status': g.get('status')}
-                if g.get('status') == 'completed': item.update(file=c['name'], bytes=save(g, out / c['name']), mime=g.get('content_mime_type'))
-                else: item.update({k: g.get(k) for k in ('failure_reason', 'error_message') if g.get(k)})
-                meta.setdefault('videos', []).append(item)
+                jobs.append((gid, c['name'], {'id': gid, 'model_id': c['model_id'], 'params': c.get('params')}))
+            t0, todo, step = time.time(), list(jobs), 10
+            while todo:
+                for job in list(todo):
+                    gid, name, item = job; g = call('/flows/video/' + gid)
+                    if g.get('status') != item.get('status'): item['status'] = g.get('status'); print(f"{gid} : {item['status']} après {time.time() - t0:.0f} s", flush=True)
+                    if item['status'] == 'completed': item.update(file=name, bytes=save(g, out / name), mime=g.get('content_mime_type')); todo.remove(job)
+                    elif item['status'] == 'failed': item.update({k: g.get(k) for k in ('failure_reason', 'error_message') if g.get(k)}); todo.remove(job)
+                if not todo or time.time() - t0 > req.get('timeout', 1500): break
+                time.sleep(step); step = min(step + 5, 30)
+            if jobs: meta['videos'] = [j[2] for j in jobs]
         except ApiError as e:
             meta['error'] = str(e); print('erreur API :', e, flush=True)
         except Exception as e:  # réseau, fichier manquant… : on consigne et on passe à la demande suivante

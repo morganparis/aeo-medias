@@ -1,0 +1,43 @@
+{
+ "timeout": 1500,
+ "images": [
+  {
+   "model_id": "gemini-3-pro-image",
+   "aspect_ratio": "3:4",
+   "params": {
+    "resolution": "2K"
+   },
+   "refs": [
+    "video/sources/cee/lea-neutre.jpg"
+   ],
+   "name": "lea-serieuse-calme",
+   "prompt": "Edit this portrait: keep exactly the same young woman, the same age, the same hair, the same sage-green sweater, the same light grey studio background, the same framing and the same lighting. Only change her facial expression: serious, calm and composed, with no smile, a relaxed closed mouth and a steady, direct and kind look at the camera. Her forehead stays smooth: no frown, no furrowed eyebrows, no sadness, no anger. She looks like a trusted news presenter about to give an important warning. Photorealistic photo, natural skin texture."
+  }
+ ],
+ "fetch": [
+  {
+   "id": "XLgnm0j3bVpa3XAZx9IH",
+   "name": "plan-1-explication.mp4"
+  }
+ ],
+ "create": [
+  {
+   "model_id": "creatify-aurora-2",
+   "image": "video/sorties/2026-12-10-cee-lea-cheque-energie-v2b/lea-serieuse-calme.png",
+   "audio": "voix/sorties/2026-12-10-cee-lea-cheque-energie-v2/01-cee_lea.mp3",
+   "params": {
+    "resolution": "720p"
+   },
+   "name": "plan-2-mise-en-garde.mp4"
+  },
+  {
+   "model_id": "creatify-aurora-2",
+   "image": "video/sources/cee/lea-sourire.jpg",
+   "audio": "voix/sorties/2026-12-10-cee-lea-cheque-energie-v2/02-cee_lea.mp3",
+   "params": {
+    "resolution": "720p"
+   },
+   "name": "plan-3-au-revoir.mp4"
+  }
+ ]
+}
