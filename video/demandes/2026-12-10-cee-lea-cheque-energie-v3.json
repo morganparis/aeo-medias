@@ -1,0 +1,32 @@
+{
+ "timeout": 1500,
+ "create": [
+  {
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "image": "video/sources/cee/lea-22-a.jpg",
+   "audio": "voix/sorties/2026-12-10-cee-lea-cheque-energie-v2/00-cee_lea.mp3",
+   "name": "plan-1-explication.mp4"
+  },
+  {
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "image": "video/sources/cee/lea-22-a-serieuse.jpg",
+   "audio": "voix/sorties/2026-12-10-cee-lea-cheque-energie-v2/01-cee_lea.mp3",
+   "name": "plan-2-mise-en-garde.mp4"
+  },
+  {
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "image": "video/sources/cee/lea-22-a-sourire.jpg",
+   "audio": "voix/sorties/2026-12-10-cee-lea-cheque-energie-v2/02-cee_lea.mp3",
+   "name": "plan-3-au-revoir.mp4"
+  }
+ ]
+}
