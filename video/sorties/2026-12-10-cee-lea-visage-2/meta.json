@@ -1,0 +1,15 @@
+{
+ "demande": "2026-12-10-cee-lea-visage-2",
+ "images": [
+  {
+   "id": "jHM4TTOTCtIRuRli2cVo",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "lea-jeune-neutre.png",
+   "bytes": 6845927,
+   "mime": "image/png"
+  }
+ ],
+ "credits": 0,
+ "credits_total": 54285
+}
