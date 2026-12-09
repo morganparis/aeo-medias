@@ -4,6 +4,7 @@
 Demande : {"lines": [{"who": "ia"|"client"|"voix_off", "t": "texte à dire", "model": ... (facultatif)}],
            "model": "eleven_v3" (défaut) ou "eleven_v4", "voices": {rôle: voice_id} (facultatif), "voice_settings": {...} (facultatif),
            "add": [{"public_owner_id", "voice_id", "name"}] (voix de la bibliothèque à ajouter au compte, facultatif),
+           "timestamps": true (écrit aussi NN-<who>.json : horodatage de chaque caractère, facultatif),
            "catalogue": [{paramètres de /shared-voices}] (liste les voix candidates dans catalogue.json, sans crédit, facultatif)}
 Le texte arrive déjà « oralisé » (heures, sigles et nombres écrits en toutes lettres) et peut porter des
 balises d'expression eleven_v3 en tête ([excited], [warmly], [worried]…).
@@ -11,7 +12,7 @@ Sortie  : voix/sorties/<id>/NN-<who>.mp3 + meta.json {"lines": [{"file", "who", 
 Voix (mémorisées dans voix/voix.json) : françaises, accent parisien, choisies dans la bibliothèque partagée
 par usage (conversationnel pour l'agent et le client, réseaux sociaux / publicité pour la voix off).
 La clé vient du secret GitHub ELEVENLABS_API_KEY ; elle n'est jamais affichée."""
-import json, os, pathlib, subprocess, urllib.error, urllib.parse, urllib.request
+import base64, json, os, pathlib, subprocess, urllib.error, urllib.parse, urllib.request
 
 API = 'https://api.elevenlabs.io/v1'
 KEY = os.environ.get('ELEVENLABS_API_KEY')
@@ -106,6 +107,13 @@ def tts(voice, text, model, vs, ctx):
                 raise
 
 
+def tts_ts(voice, text, model, vs):
+    """Synthèse avec l'horodatage de chaque caractère (pour des sous-titres calés au mot près)."""
+    body = {'text': text, 'model_id': model, 'voice_settings': dict(vs), 'language_code': 'fr', 'apply_text_normalization': 'on'}
+    r = call(f'/text-to-speech/{voice}/with-timestamps?output_format=mp3_44100_128', body)
+    return base64.b64decode(r['audio_base64']), {'alignment': r.get('alignment'), 'normalized_alignment': r.get('normalized_alignment')}
+
+
 CAT = ('voice_id', 'public_owner_id', 'name', 'gender', 'age', 'accent', 'language', 'locale', 'category', 'use_case', 'descriptive',
        'description', 'usage_character_count_1y', 'usage_character_count_7d', 'cloned_by_count', 'featured', 'notice_period', 'rate',
        'fiat_rate', 'free_users_allowed', 'live_moderation_enabled', 'date_unix')
@@ -173,7 +181,14 @@ def main():
             if i + 1 < len(lines): ctx['next_text'] = lines[i + 1]['t'].replace(NBSP, ' ')
             voice, text = v.get(ln['who'], v['ia']), ln['t'].replace(NBSP, ' ')
             try:
-                audio = tts(voice, text, m, vs, ctx)
+                if req.get('timestamps') or ln.get('timestamps'):
+                    try:
+                        audio, al = tts_ts(voice, text, m, vs)
+                        f.with_suffix('.json').write_text(json.dumps(al, ensure_ascii=False))
+                    except (ApiError, KeyError) as e:
+                        print('horodatage refusé, synthèse simple :', e); audio = tts(voice, text, m, vs, ctx)
+                else:
+                    audio = tts(voice, text, m, vs, ctx)
             except ApiError as e:
                 if m == MODEL: raise SystemExit(f'ElevenLabs {e}')
                 print('modèle', m, 'refusé, repli sur', MODEL, ':', e)  # un essai de modèle ne doit jamais bloquer la production
