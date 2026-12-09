@@ -1,0 +1,16 @@
+{
+ "images": [
+  {
+   "model_id": "gemini-3-pro-image",
+   "aspect_ratio": "3:4",
+   "params": {
+    "resolution": "2K"
+   },
+   "refs": [
+    "video/sources/cee/lea-23-neutre.jpg"
+   ],
+   "name": "lea-21-neutre",
+   "prompt": "Edit this portrait: keep the same person in spirit (same brown eyes, same hair, same friendly look), but make her noticeably younger: she is a young adult woman aged 21, with a visibly more youthful face: rounder and fuller cheeks, a softer jawline, a smooth forehead, fresh dewy skin and bright lively eyes, like a university graduate starting her first job. Calm, attentive expression, mouth closed, with a very faint natural hint of a smile. Head-and-shoulders framing with the same amount of space above the head as a classic portrait. Keep the same light grey seamless studio background, the same soft daylight, the same sage-green knit sweater and the same chestnut hair colour and length. Photorealistic photo, natural skin texture, 50mm lens, she looks straight at the camera."
+  }
+ ]
+}
