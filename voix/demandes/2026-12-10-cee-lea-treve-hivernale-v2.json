@@ -1,0 +1,18 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "cee_lea",
+   "t": "[Friendly, warm, natural tone, gently reassuring] Une facture d'énergie en retard cet hiver ? Jusqu'au trente et un mars, c'est la trêve hivernale : pas de coupure d'électricité ni de gaz naturel pour impayé, dans votre résidence principale."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Serious, calm, firm tone, no smile in the voice] Attention : en électricité, la puissance peut être réduite, sauf si vous avez transmis l'attestation du chèque énergie. Et le fioul, le bois ou le gaz en citerne ne sont pas concernés."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Warm, friendly, light smile in the voice] Le bon réflexe : demandez vite un échéancier à votre fournisseur. C'était Léa, pour C deux E point F.R."
+  }
+ ]
+}
