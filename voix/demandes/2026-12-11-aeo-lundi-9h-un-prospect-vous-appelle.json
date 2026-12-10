@@ -1,0 +1,17 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[curious] Lundi, neuf heures. Un prospect vous appelle : je vous ai trouvé en demandant à une I.A."
+  },
+  {
+   "who": "voix_off",
+   "t": "[serious] Et si l'I.A. l'avait envoyé chez votre concurrent ? Sans que vous le sachiez."
+  },
+  {
+   "who": "voix_off",
+   "t": "[confident] Vérifiez trois choses. Qui est cité. Ce qui est dit de vous. Et quoi corriger."
+  }
+ ]
+}
