@@ -1,0 +1,21 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[curious] Dimanche, vingt heures. Plus de chauffage."
+  },
+  {
+   "who": "ia",
+   "t": "[cheerfully] Chauffage Bernard, bonsoir !"
+  },
+  {
+   "who": "client",
+   "t": "[worried] Ma chaudière est en panne, il fait froid chez moi !"
+  },
+  {
+   "who": "ia",
+   "t": "[warmly] Un technicien passe demain à huit heures. Confirmation par S.M.S. !"
+  }
+ ]
+}
