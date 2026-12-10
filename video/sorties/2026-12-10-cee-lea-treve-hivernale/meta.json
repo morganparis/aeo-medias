@@ -1,0 +1,40 @@
+{
+ "demande": "2026-12-10-cee-lea-treve-hivernale",
+ "videos": [
+  {
+   "id": "mmuayTRrtLio7eePtWCK",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-1-explication.mp4",
+   "bytes": 4499413,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "EB8Hc8MVJSRLRopHnMfa",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-2-mise-en-garde.mp4",
+   "bytes": 3634251,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "Yw52AN72NcuDLnJ8rdzC",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-3-au-revoir.mp4",
+   "bytes": 3301190,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 17223,
+ "credits_total": 137082
+}
