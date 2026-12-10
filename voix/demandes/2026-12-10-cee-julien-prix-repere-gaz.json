@@ -1,0 +1,18 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "cee_julien",
+   "t": "[Calm, warm, clear explanatory tone] Vous vous chauffez au gaz ? En décembre, le prix repère publié par la Commission de régulation de l'énergie, c'est près de dix-sept centimes le kilowattheure, toutes taxes comprises, plus environ trois cent soixante et un euros d'abonnement par an."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Serious, calm, firm tone, no smile in the voice] Attention : ce prix repère n'est pas une offre. C'est une boussole, pour comparer. Une offre à prix fixe peut s'en écarter nettement."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, friendly, light smile in the voice] Le bon réflexe : comparez votre prix du kilowattheure avec le comparateur du Médiateur national de l'énergie. C'était Julien, pour C deux E point F.R."
+  }
+ ]
+}
