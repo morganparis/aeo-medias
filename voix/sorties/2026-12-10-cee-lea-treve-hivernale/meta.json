@@ -1,0 +1,30 @@
+{
+ "lines": [
+  {
+   "file": "00-cee_lea.mp3",
+   "who": "cee_lea",
+   "dur": 11.92,
+   "model": "eleven_v4"
+  },
+  {
+   "file": "01-cee_lea.mp3",
+   "who": "cee_lea",
+   "dur": 11.76,
+   "model": "eleven_v4"
+  },
+  {
+   "file": "02-cee_lea.mp3",
+   "who": "cee_lea",
+   "dur": 6.72,
+   "model": "eleven_v4"
+  }
+ ],
+ "voices": {
+  "client": "1EmYoP3UnnnwhlJKovEy",
+  "ia": "3C1zYzXNXNzrB66ON8rj",
+  "voix_off": "3HZyQcLKlT0a3RDeXVsP",
+  "cee_julien": "kENkNtk0xyzG09WW40xE",
+  "cee_lea": "O31r762Gb3WFygrEOGh0"
+ },
+ "model": "eleven_v4"
+}
