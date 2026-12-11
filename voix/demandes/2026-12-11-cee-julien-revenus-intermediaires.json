@@ -1,0 +1,18 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "cee_julien",
+   "t": "[Warm, energetic, conversational tone, clear and informative] Propriétaire chauffé au gaz ou au fioul, et vous pensiez gagner trop pour les aides ? Depuis le onze décembre, une nouvelle catégorie existe : les ménages aux revenus intermédiaires. Exemple : une personne seule, jusqu'à trente et un mille cent quatre-vingt-cinq euros de revenu fiscal de référence, hors Île-de-France. Pour eux, la prime CEE d'une pompe à chaleur est désormais bonifiée."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Serious, calm, firm tone, no smile in the voice] Attention : l'offre de prime s'accepte avant de signer le devis. Et le démarchage est interdit."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, friendly, light smile in the voice] Votre cas ? Faites la simulation sur C deux E point F.R. C'était Julien."
+  }
+ ]
+}
