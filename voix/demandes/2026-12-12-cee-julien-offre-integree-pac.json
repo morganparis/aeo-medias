@@ -1,0 +1,18 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "cee_julien",
+   "t": "[Warm, calm, conversational tone, clear and informative] Vous êtes propriétaire d'une maison chauffée au gaz ou au fioul, avec des revenus modestes ? Depuis le dix-sept novembre, une offre intégrée réunit la pompe à chaleur, l'électricité à prix fixe pendant trois ans, l'entretien et le financement. Et votre mensualité ne doit pas dépasser votre dépense d'énergie d'avant les travaux."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Serious, calm, firm tone, no smile in the voice] Attention : cette offre n'est pas cumulable avec MaPrimeRénov'. Et les offres diffèrent : comparez-les sur la plateforme Électrifions la France."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, friendly, light smile in the voice] Toutes les conditions sont sur Service-Public. C'était Julien, pour C deux E point F.R."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "cee_lea",
+   "t": "[Friendly, warm, natural tone, clear and informative] Vous avez l'option heures creuses ? Vos horaires changent. Cet hiver, jusqu'au trente et un mars, elles sont surtout la nuit : au moins cinq heures d'affilée entre vingt-trois heures et sept heures. Les créneaux du matin et du soir disparaissent peu à peu. Aucune démarche à faire : votre fournisseur vous prévient au moins un mois avant. Et avec l'option Tempo, rien ne change."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Warm, friendly, light smile in the voice] Le bon réflexe : vérifiez vos horaires avant de programmer vos appareils. C'était Léa, pour C deux E point F.R."
+  }
+ ]
+}
