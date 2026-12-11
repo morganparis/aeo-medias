@@ -1,0 +1,17 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[curious] Samedi matin, dix minutes. Le test que vos concurrents n'ont pas fait."
+  },
+  {
+   "who": "voix_off",
+   "t": "[confident] Posez la question de vos clients à trois I.A. Notez qui est cité. Puis demandez pourquoi."
+  },
+  {
+   "who": "voix_off",
+   "t": "[confident] Cité ? Gardez la capture. Pas cité ? Vous savez quoi corriger."
+  }
+ ]
+}
