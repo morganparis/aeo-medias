@@ -1,0 +1,33 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[curious] Samedi, douze heures trente. Le cabinet est fermé."
+  },
+  {
+   "who": "ia",
+   "t": "[cheerfully] Cabinet de kinésithérapie Lambert, bonjour ! Que puis-je faire pour vous ?"
+  },
+  {
+   "who": "client",
+   "t": "[curious] Bonjour, j'ai une ordonnance pour des séances. Je voudrais commencer vite."
+  },
+  {
+   "who": "ia",
+   "t": "[warmly] Bien sûr. Je vous propose mardi à dix-huit heures. Cela vous convient ?"
+  },
+  {
+   "who": "client",
+   "t": "[curious] Parfait. Au nom de Robert."
+  },
+  {
+   "who": "ia",
+   "t": "[warmly] C'est noté, Monsieur Robert. Vous recevez la confirmation par S.M.S."
+  },
+  {
+   "who": "voix_off",
+   "t": "[cheerfully] Le rendez-vous est dans l'agenda. Le S.M.S. est parti."
+  }
+ ]
+}
