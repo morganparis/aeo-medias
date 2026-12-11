@@ -1,0 +1,32 @@
+{
+ "timeout": 1700,
+ "create": [
+  {
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "image": "video/sources/cee/julien-neutre.jpg",
+   "audio": "voix/sorties/2026-12-11-cee-julien-revenus-intermediaires/00-cee_julien.mp3",
+   "name": "plan-1-explication.mp4"
+  },
+  {
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "image": "video/sources/cee/julien-serieux.jpg",
+   "audio": "voix/sorties/2026-12-11-cee-julien-revenus-intermediaires/01-cee_julien.mp3",
+   "name": "plan-2-mise-en-garde.mp4"
+  },
+  {
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "image": "video/sources/cee/julien-sourire.jpg",
+   "audio": "voix/sorties/2026-12-11-cee-julien-revenus-intermediaires/02-cee_julien.mp3",
+   "name": "plan-3-au-revoir.mp4"
+  }
+ ]
+}
