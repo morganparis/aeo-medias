@@ -1,0 +1,23 @@
+{
+ "timeout": 1700,
+ "create": [
+  {
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "image": "video/sources/cee/lea-neutre.jpg",
+   "audio": "voix/sorties/2026-12-12-cee-lea-heures-creuses/00-cee_lea.mp3",
+   "name": "plan-1-explication.mp4"
+  },
+  {
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "image": "video/sources/cee/lea-sourire.jpg",
+   "audio": "voix/sorties/2026-12-12-cee-lea-heures-creuses/01-cee_lea.mp3",
+   "name": "plan-2-au-revoir.mp4"
+  }
+ ]
+}
