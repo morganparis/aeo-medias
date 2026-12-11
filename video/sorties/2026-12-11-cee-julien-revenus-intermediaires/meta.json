@@ -1,0 +1,40 @@
+{
+ "demande": "2026-12-11-cee-julien-revenus-intermediaires",
+ "videos": [
+  {
+   "id": "gbtvEn0GvKjwAywAFQ3A",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-1-explication.mp4",
+   "bytes": 6079863,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "aJAu2RuZRwAbTKlxc7F9",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-2-mise-en-garde.mp4",
+   "bytes": 1746872,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "l8ju1D4mVXlhxCiVTzLd",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-3-au-revoir.mp4",
+   "bytes": 1591082,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 19597,
+ "credits_total": 58515
+}
