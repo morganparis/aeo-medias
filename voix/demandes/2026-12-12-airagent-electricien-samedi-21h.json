@@ -1,0 +1,21 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[curious] Samedi, vingt et une heures. Plus de courant."
+  },
+  {
+   "who": "ia",
+   "t": "[cheerfully] Électricité Dubois, bonsoir !"
+  },
+  {
+   "who": "client",
+   "t": "[worried] Je n'ai plus de courant dans toute la maison !"
+  },
+  {
+   "who": "ia",
+   "t": "[warmly] Je vous passe tout de suite l'électricien d'astreinte."
+  }
+ ]
+}
