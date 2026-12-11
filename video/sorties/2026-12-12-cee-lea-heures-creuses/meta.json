@@ -1,0 +1,29 @@
+{
+ "demande": "2026-12-12-cee-lea-heures-creuses",
+ "videos": [
+  {
+   "id": "Xtf00DUDFEUAd7ETPsd9",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-1-explication.mp4",
+   "bytes": 8334855,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "B7LGocGML3y7X6sUmwu0",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-2-au-revoir.mp4",
+   "bytes": 3384951,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 16628,
+ "credits_total": 38576
+}

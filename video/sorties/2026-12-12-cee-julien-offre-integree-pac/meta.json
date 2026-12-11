@@ -1,0 +1,40 @@
+{
+ "demande": "2026-12-12-cee-julien-offre-integree-pac",
+ "videos": [
+  {
+   "id": "T2EBSF3TpvqliJdoiy1F",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-1-explication.mp4",
+   "bytes": 5002014,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "RMDJSXvvJLcKIBgMbih3",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-2-mise-en-garde.mp4",
+   "bytes": 1709622,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "GseRLZE3pc7vEMGr0tcc",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-3-au-revoir.mp4",
+   "bytes": 1569350,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 18409,
+ "credits_total": 21948
+}
