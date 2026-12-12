@@ -1,0 +1,17 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[curious] Dimanche soir. Votre prochain client prépare sa semaine, et demande à une I.A. qui appeler lundi."
+  },
+  {
+   "who": "voix_off",
+   "t": "[serious] Lundi matin, il appelle qui ? Vous, ou un concurrent ?"
+  },
+  {
+   "who": "voix_off",
+   "t": "[confident] Quand un client demande à une I.A. qui appeler, trois choses peuvent peser : votre site, vos avis, et ce qu'on dit de vous ailleurs."
+  }
+ ]
+}
