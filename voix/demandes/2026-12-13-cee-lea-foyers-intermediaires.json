@@ -1,0 +1,18 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "cee_lea",
+   "t": "[Friendly, warm, natural tone, clear and informative] Propriétaire chauffé au gaz ou au fioul ? Vous pensiez gagner trop pour les aides ? Depuis le onze décembre, un couple avec un revenu fiscal de référence jusqu'à quarante-cinq mille huit cent quarante-deux euros entre dans une nouvelle catégorie : les revenus intermédiaires. Avec deux enfants, c'est jusqu'à soixante-quatre mille cinq cent cinquante euros, hors Île-de-France. Et la prime C deux E pour remplacer la chaudière par une pompe à chaleur est bonifiée."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Serious, calm, firm tone, no smile in the voice] Attention : l'offre de prime s'accepte avant de signer le devis. Et le démarchage est interdit pour ces travaux."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Warm, friendly, light smile in the voice] Votre cas ? Faites la simulation sur C deux E point F.R. C'était Léa."
+  }
+ ]
+}
