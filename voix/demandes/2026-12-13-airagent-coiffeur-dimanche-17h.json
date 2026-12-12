@@ -1,0 +1,33 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[curious] Dimanche, dix-sept heures. Le salon est fermé."
+  },
+  {
+   "who": "ia",
+   "t": "[cheerfully] Salon Élise Coiffure, bonjour ! Que puis-je faire pour vous ?"
+  },
+  {
+   "who": "client",
+   "t": "[curious] Bonjour, je voudrais une coupe mardi, en fin de journée."
+  },
+  {
+   "who": "ia",
+   "t": "[warmly] Bien sûr ! Mardi à dix-huit heures trente, cela vous convient ?"
+  },
+  {
+   "who": "client",
+   "t": "[curious] Parfait. Au nom de Martin."
+  },
+  {
+   "who": "ia",
+   "t": "[warmly] C'est noté, Monsieur Martin. Vous recevez la confirmation par S.M.S."
+  },
+  {
+   "who": "voix_off",
+   "t": "[cheerfully] Le rendez-vous est dans l'agenda. Le S.M.S. est parti."
+  }
+ ]
+}
