@@ -1,0 +1,40 @@
+{
+ "demande": "2026-12-13-cee-lea-foyers-v2",
+ "videos": [
+  {
+   "id": "aC9GV8DNQqNpEhOrCzw0",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-1-explication.mp4",
+   "bytes": 5946301,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "Jd4im1FQUrsnnaZjJFZV",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-2-mise-en-garde.mp4",
+   "bytes": 1995213,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "PtMKKCJN1Rf50uosoA57",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-3-au-revoir.mp4",
+   "bytes": 2270274,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 39787,
+ "credits_total": 100500
+}
