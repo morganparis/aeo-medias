@@ -1,0 +1,40 @@
+{
+ "demande": "2026-12-13-cee-julien-erreurs-prime",
+ "videos": [
+  {
+   "id": "DnjHCIK986Ll6J0lcwdF",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-1-explication.mp4",
+   "bytes": 6479318,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "KTQ1t1GA644xZ4vWoSVY",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-2-mise-en-garde.mp4",
+   "bytes": 2108371,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "3ROMx0KHe3XFX0UFXW6T",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-3-au-revoir.mp4",
+   "bytes": 1997656,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 39787,
+ "credits_total": 100500
+}
