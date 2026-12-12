@@ -1,0 +1,18 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "cee_julien",
+   "t": "[Warm, calm, conversational, clear and confident] Pompe à chaleur : trois erreurs qui font perdre la prime Coup de pouce. Un : signer le devis avant d'avoir accepté l'offre de prime. Elle s'accepte avant, jamais après. Deux : choisir un modèle qui n'est pas agréé par l'État. Depuis le premier septembre, pas d'agrément, pas de prime. Trois : un devis qui n'est pas signé avec un professionnel R.G.E."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Serious, calm, firm tone, no smile in the voice] Et si on vous démarche par téléphone, par SMS ou sur les réseaux sociaux pour ces travaux : c'est interdit. Ne signez rien."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, reassuring, light smile in the voice] Un doute ? Un conseiller France Rénov' vous aide gratuitement. C'était Julien, pour C deux E point F.R."
+  }
+ ]
+}
