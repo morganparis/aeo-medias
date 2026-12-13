@@ -1,0 +1,17 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[curious] Et si mon client veut parler à un humain ?"
+  },
+  {
+   "who": "voix_off",
+   "t": "[confident] Il l'a, tout de suite : l'agent vocal transfère l'appel dès que le client le demande."
+  },
+  {
+   "who": "voix_off",
+   "t": "[cheerfully] Et sinon, vous recevez un message clair, par S.M.S. et par e-mail."
+  }
+ ]
+}
