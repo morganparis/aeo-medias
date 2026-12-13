@@ -1,0 +1,17 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[curious] Le vingt-quatre décembre, votre client vérifie vos horaires. Il voit lesquels ?"
+  },
+  {
+   "who": "voix_off",
+   "t": "[confident] Dans votre fiche Google, saisissez vos horaires exceptionnels des fêtes. Google conseille de les confirmer, même s'ils ne changent pas. Et si vous fermez sept jours ou plus, indiquez fermé temporairement."
+  },
+  {
+   "who": "voix_off",
+   "t": "[serious] Puis les mêmes horaires partout : site, fiche et annuaires."
+  }
+ ]
+}
