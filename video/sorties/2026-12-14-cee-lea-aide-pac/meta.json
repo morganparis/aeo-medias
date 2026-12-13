@@ -1,0 +1,40 @@
+{
+ "demande": "2026-12-14-cee-lea-aide-pac",
+ "videos": [
+  {
+   "id": "aykySXjdR735e8V3eRoe",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-1-explication.mp4",
+   "bytes": 6564067,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "ln1mYAExcx9T49CmTpW4",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-2-mise-en-garde.mp4",
+   "bytes": 3012074,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "ECJySuKt9suhwcIf1oNH",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-3-au-revoir.mp4",
+   "bytes": 2226379,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 15440,
+ "credits_total": 132489
+}

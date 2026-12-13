@@ -1,0 +1,40 @@
+{
+ "demande": "2026-12-14-cee-julien-gaz-renovation",
+ "videos": [
+  {
+   "id": "c4pEYziwGDvS0IrrFg2G",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-1-explication.mp4",
+   "bytes": 3162657,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "RCpr4VH9d2nIE7YnMwwJ",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-2-mise-en-garde.mp4",
+   "bytes": 3025184,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "HXawF1NCWq3ltuGcFyOu",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-3-au-revoir.mp4",
+   "bytes": 1741310,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 15439,
+ "credits_total": 117049
+}
