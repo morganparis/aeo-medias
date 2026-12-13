@@ -1,0 +1,18 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "cee_lea",
+   "t": "[Friendly, warm, natural tone, clear and informative] Vous voulez remplacer votre chaudière au gaz ou au fioul par une pompe à chaleur ? Depuis le premier septembre, MaPrimeRénov' par geste ne finance plus le chauffage. L'aide qui reste, c'est la prime Coup de pouce Chauffage. Tous les ménages y ont droit, et son montant dépend de vos revenus."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Serious, calm, firm tone, no smile in the voice] Deux règles : une pompe à chaleur agréée, et l'offre de prime acceptée avant de signer le devis."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Warm, friendly, light smile in the voice] Votre cas ? Faites la simulation sur C deux E point F.R. C'était Léa."
+  }
+ ]
+}
