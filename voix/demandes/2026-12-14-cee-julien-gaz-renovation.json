@@ -1,0 +1,18 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "cee_julien",
+   "t": "[Calm, warm, confident tone, clear and direct] Vous rénovez votre maison en gardant le gaz ? Depuis le premier septembre, MaPrimeRénov' ne finance plus cette rénovation d'ampleur. Le but affiché : sortir des énergies fossiles."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Serious, calm, firm tone, no smile in the voice] Et par geste, MaPrimeRénov' ne finance plus ni l'isolation, ni le chauffage. Si on vous promet le contraire au téléphone, raccrochez : le démarchage est interdit."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, friendly, light smile in the voice] Vous passez à la pompe à chaleur ? Simulez votre prime sur C deux E point F.R. C'était Julien."
+  }
+ ]
+}
