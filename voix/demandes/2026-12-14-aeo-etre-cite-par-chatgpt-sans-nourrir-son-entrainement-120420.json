@@ -1,0 +1,17 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[curious] Être cité par Tchatte G.P.T., sans nourrir son entraînement ? C'est possible."
+  },
+  {
+   "who": "voix_off",
+   "t": "[confident] OpenAI a deux robots. OAI-SearchBot fait apparaître votre site dans Tchatte G.P.T. search. GPTBot sert à l'entraînement de ses modèles."
+  },
+  {
+   "who": "voix_off",
+   "t": "[serious] Chacun se règle à part. Bloquer GPTBot ne vous retire pas des réponses."
+  }
+ ]
+}
