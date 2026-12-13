@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[curious] Ouvrez votre robots.txt et cherchez OAI-SearchBot. S'il est bloqué, votre site n'apparaît pas dans Tchatte G.P.T. search."
+  }
+ ]
+}
