@@ -1,0 +1,40 @@
+{
+ "demande": "2026-12-15-cee-lea-prime-cee",
+ "videos": [
+  {
+   "id": "2fUWxm6AVrQ14s5y7NeV",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-1-explication.mp4",
+   "bytes": 6281949,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "5PFeA9636xyUUjaPN80G",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-2-mise-en-garde.mp4",
+   "bytes": 3955867,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "beeVAhF5lXCiPom64NvC",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-3-au-revoir.mp4",
+   "bytes": 3427218,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 17816,
+ "credits_total": 170517
+}
