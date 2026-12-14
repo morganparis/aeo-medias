@@ -1,0 +1,29 @@
+{
+ "demande": "2026-12-21-ceepub-lea-pub-bareme",
+ "videos": [
+  {
+   "id": "M7phB30BAIHIDu9VGuoo",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-1-explication.mp4",
+   "bytes": 6001069,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "ZOePdMQptOtToPm2VwmZ",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-2-appel.mp4",
+   "bytes": 3204383,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 11283,
+ "credits_total": 199752
+}

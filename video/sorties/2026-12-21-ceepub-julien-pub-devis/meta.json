@@ -1,0 +1,29 @@
+{
+ "demande": "2026-12-21-ceepub-julien-pub-devis",
+ "videos": [
+  {
+   "id": "lx37Q1MC6UEBSQUW5Ihp",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-1-mise-en-garde.mp4",
+   "bytes": 2869359,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "9bnd6ORPV3oMfOb1NWLB",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-2-appel.mp4",
+   "bytes": 3758192,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 13578,
+ "credits_total": 188469
+}
