@@ -1,0 +1,29 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[excited] Quiz ! Les recherches de plus de quinze mots ont doublé, triplé ou décuplé ?"
+  },
+  {
+   "who": "voix_off",
+   "t": "[excited] Triplé !"
+  },
+  {
+   "who": "voix_off",
+   "t": "[curious] Voix, photo ou document : c'est une recherche sur vingt, sur dix, ou sur cinq ?"
+  },
+  {
+   "who": "voix_off",
+   "t": "[excited] Une sur cinq !"
+  },
+  {
+   "who": "voix_off",
+   "t": "[curious] Les recherches « comme d'habitude » ont été multipliées par deux, trois, ou plus de cinq ?"
+  },
+  {
+   "who": "voix_off",
+   "t": "[excited] Plus de cinq ! Votre score en commentaire."
+  }
+ ]
+}
