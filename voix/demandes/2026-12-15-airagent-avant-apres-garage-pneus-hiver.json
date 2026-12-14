@@ -1,0 +1,37 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[curious] Mardi, dix-neuf heures. Le garage est fermé."
+  },
+  {
+   "who": "voix_off",
+   "t": "[worried] Avant : la messagerie. Le client raccroche."
+  },
+  {
+   "who": "voix_off",
+   "t": "[cheerfully] Après : même appel, et votre agent I.A. décroche."
+  },
+  {
+   "who": "ia",
+   "t": "[cheerfully] Garage Moreau, bonsoir ! Que puis-je faire pour vous ?"
+  },
+  {
+   "who": "client",
+   "t": "[curious] Bonsoir, je voudrais faire monter mes pneus hiver cette semaine."
+  },
+  {
+   "who": "ia",
+   "t": "[warmly] Bien sûr ! Jeudi à huit heures, ça vous convient ?"
+  },
+  {
+   "who": "client",
+   "t": "[curious] Parfait, jeudi huit heures."
+  },
+  {
+   "who": "voix_off",
+   "t": "[cheerfully] Le rendez-vous est dans l'agenda. Le S.M.S. est parti."
+  }
+ ]
+}
