@@ -1,0 +1,37 @@
+{
+ "model": "eleven_v4",
+ "lines": [
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, natural tone, smiling] Trois idées reçues sur la prime pompe à chaleur. Vrai ou faux ?"
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, natural tone, smiling] Vrai ou faux : la prime pompe à chaleur, c'est seulement pour les petits revenus ?"
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, natural tone, smiling] Faux ! Les revenus intermédiaires ont le plus gros bonus."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, natural tone, smiling] Avec des revenus élevés, on n'a droit à rien ?"
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, natural tone, smiling] Faux ! La prime reste ouverte, au calcul d'avant."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, natural tone, smiling] On peut signer le devis avant de demander la prime ?"
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, natural tone, smiling] Faux ! La demande se fait avant toute signature."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, natural tone, smiling] Votre cas en deux questions, sur C deux E point F.R."
+  }
+ ]
+}
