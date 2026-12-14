@@ -1,0 +1,33 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[excited] Trois chiffres de Google sur deux mille vingt-six. Vous les devinez ?"
+  },
+  {
+   "who": "voix_off",
+   "t": "[curious] Les recherches de plus de quinze mots ont… doublé, triplé, ou décuplé ?"
+  },
+  {
+   "who": "voix_off",
+   "t": "[excited] Triplé !"
+  },
+  {
+   "who": "voix_off",
+   "t": "[curious] Voix, photo ou document : quelle part des recherches ? Une sur vingt, une sur dix, ou une sur cinq ?"
+  },
+  {
+   "who": "voix_off",
+   "t": "[excited] Une sur cinq !"
+  },
+  {
+   "who": "voix_off",
+   "t": "[curious] « Comme d'habitude », « comme la dernière fois » : ces recherches ont été multipliées par… deux, trois, ou plus de cinq ?"
+  },
+  {
+   "who": "voix_off",
+   "t": "[excited] Plus de cinq ! Votre score ? Dites-le en commentaire."
+  }
+ ]
+}
