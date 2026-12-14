@@ -1,0 +1,33 @@
+{
+ "model": "eleven_v4",
+ "lines": [
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Vrai ou faux : la prime pompe à chaleur, c'est seulement pour les petits revenus ?"
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Faux ! Les revenus intermédiaires ont le plus gros bonus."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Avec des revenus élevés, on n'a droit à rien ?"
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Faux ! La prime reste ouverte, au calcul d'avant."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] On peut signer le devis avant de demander la prime ?"
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Faux ! La demande se fait avant toute signature."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Faites le point en deux questions : bouton juste en dessous."
+  }
+ ]
+}
