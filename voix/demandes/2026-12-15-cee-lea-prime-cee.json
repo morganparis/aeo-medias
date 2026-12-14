@@ -1,0 +1,18 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "cee_lea",
+   "t": "[Friendly, warm, natural tone, clear and informative] C'est quoi, une prime C deux E ? Depuis deux mille cinq, l'État oblige les vendeurs d'énergie, gaz, fioul ou électricité, à financer une partie des travaux d'économies d'énergie des particuliers. Ça peut être une prime, un bon d'achat ou une réduction. Et le montant dépend de vos revenus."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Serious, calm, firm tone, no smile in the voice] Attention : le logo C deux E n'est pas un label de qualité. Il faut un artisan R.G.E., et la demande se fait avec le devis des travaux."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Warm, friendly, light smile in the voice] Bonne nouvelle : elle se cumule avec MaPrimeRénov'. Votre cas ? Faites la simulation sur C deux E point F.R. C'était Léa."
+  }
+ ]
+}
