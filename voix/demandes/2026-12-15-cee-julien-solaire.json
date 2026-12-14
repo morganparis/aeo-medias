@@ -1,0 +1,18 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "cee_julien",
+   "t": "[Calm, warm, confident tone, clear and direct] Des panneaux solaires sur votre toit, ça vaut le coup ? Avant d'écouter un vendeur, testez Mon Parcours Solaire : un outil gratuit, neutre et indépendant, soutenu par l'ADEME. Il évalue le potentiel de votre toiture et compare trois choix : tout consommer, vendre le surplus, ou tout vendre."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Serious, calm, firm tone, no smile in the voice] Attention : aucun outil en ligne ne remplace une étude technique. Il sert à juger les offres commerciales qu'on vous fait, avant de signer quoi que ce soit."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, friendly, light smile in the voice] Cherchez Mon Parcours Solaire, c'est gratuit. C'était Julien."
+  }
+ ]
+}
