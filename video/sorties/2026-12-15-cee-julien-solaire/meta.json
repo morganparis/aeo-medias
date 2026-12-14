@@ -1,0 +1,40 @@
+{
+ "demande": "2026-12-15-cee-julien-solaire",
+ "videos": [
+  {
+   "id": "LBFD6iElRpR6eO3FHsFL",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-1-explication.mp4",
+   "bytes": 4728142,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "DxfSPb7snVHaGniYFFCj",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-2-mise-en-garde.mp4",
+   "bytes": 2410618,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "ua04oYxCwHztLRWPKIjX",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "plan-3-au-revoir.mp4",
+   "bytes": 1156748,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 18021,
+ "credits_total": 152701
+}
