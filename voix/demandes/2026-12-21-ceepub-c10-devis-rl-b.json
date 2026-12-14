@@ -1,0 +1,21 @@
+{
+ "model": "eleven_v4",
+ "lines": [
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Devis signé trop tôt ? C'est l'erreur qui peut coûter la prime."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Un : demander la prime et accepter l'offre. Deux : signer le devis. Trois : les travaux. Quatre : la facture, et la prime est versée."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Devis signé avant la demande ? La prime est en danger."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Faites le point en deux questions : bouton juste en dessous."
+  }
+ ]
+}
