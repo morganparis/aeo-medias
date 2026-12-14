@@ -1,0 +1,17 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[curious] Vos clients peuvent vous mettre en Favori sur Google."
+  },
+  {
+   "who": "voix_off",
+   "t": "[confident] L'astuce : ajoutez le bouton Favori à votre site."
+  },
+  {
+   "who": "voix_off",
+   "t": "[warmly] Pour ceux qui l'utilisent, vous aurez plus de chances d'apparaître dans les réponses I.A. de Google."
+  }
+ ]
+}
