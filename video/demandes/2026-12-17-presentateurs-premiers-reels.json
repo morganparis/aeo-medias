@@ -1,0 +1,41 @@
+{
+ "create": [
+  {
+   "model_id": "creatify-aurora-2",
+   "image": "video/sources/aeo/ines.jpg",
+   "audio": "voix/sorties/2026-12-17-aeo-ines-test-chatgpt/00-aeo_ines.mp3",
+   "params": {
+    "resolution": "720p"
+   },
+   "name": "ines.mp4"
+  },
+  {
+   "model_id": "creatify-aurora-2",
+   "image": "video/sources/aeo/theo.jpg",
+   "audio": "voix/sorties/2026-12-17-aeo-theo-test-chatgpt/00-aeo_theo.mp3",
+   "params": {
+    "resolution": "720p"
+   },
+   "name": "theo.mp4"
+  },
+  {
+   "model_id": "creatify-aurora-2",
+   "image": "video/sources/airagent/nadia.jpg",
+   "audio": "voix/sorties/2026-12-17-aa-nadia-qui-decroche/00-aa_nadia.mp3",
+   "params": {
+    "resolution": "720p"
+   },
+   "name": "nadia.mp4"
+  },
+  {
+   "model_id": "creatify-aurora-2",
+   "image": "video/sources/airagent/marc.jpg",
+   "audio": "voix/sorties/2026-12-17-aa-marc-qui-decroche/00-aa_marc.mp3",
+   "params": {
+    "resolution": "720p"
+   },
+   "name": "marc.mp4"
+  }
+ ],
+ "timeout": 2400
+}
