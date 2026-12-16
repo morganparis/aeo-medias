@@ -1,0 +1,18 @@
+{
+ "model": "eleven_v4",
+ "lines": [
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Des travaux à faire, mais pas l'apport ? Un prêt à zéro pour cent existe pour ça, et son plafond dépend d'un seul détail. Jusqu'à cinquante mille euros, sans condition de revenus : voici qui y a droit.",
+   "timestamps": true
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Vous êtes propriétaire, occupant ou bailleur, d'une résidence principale de plus de deux ans, et une entreprise RGE fait les travaux."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Le détail, ce sont vos travaux : quinze mille euros pour une action, trente mille pour trois ou plus, cinquante mille pour une rénovation globale."
+  }
+ ]
+}
