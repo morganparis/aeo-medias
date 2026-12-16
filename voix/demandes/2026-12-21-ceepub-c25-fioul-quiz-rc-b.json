@@ -1,0 +1,21 @@
+{
+ "model": "eleven_v4",
+ "lines": [
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Chaudière au fioul et revenus supérieurs : droit à la prime pompe à chaleur ? Non, oui jusqu'à cinq cents euros, ou oui jusqu'à quatre mille sept cents euros ?"
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Oui : jusqu'à quatre mille sept cents euros !"
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Et pour les revenus intermédiaires : jusqu'à neuf mille huit cents euros. Modestes : jusqu'à dix mille cent."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Faites le point en deux questions : bouton juste en dessous."
+  }
+ ]
+}
