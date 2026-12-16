@@ -1,0 +1,34 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[curious] Traiteur, vos commandes de Noël arrivent le soir ? Voici ce qui se passe à vingt et une heures, quand personne ne décroche. La commande finit notée, avec un S.M.S. au client.",
+   "timestamps": true
+  },
+  {
+   "who": "ia",
+   "t": "[cheerfully] Traiteur Delmas, bonsoir ! Que puis-je faire pour vous ?"
+  },
+  {
+   "who": "client",
+   "t": "[curious] Bonsoir, je voudrais commander un plateau pour le vingt-quatre décembre."
+  },
+  {
+   "who": "ia",
+   "t": "[warmly] Avec plaisir. Pour combien de personnes, et à quel nom ?"
+  },
+  {
+   "who": "client",
+   "t": "[curious] Six personnes, au nom de Laurent."
+  },
+  {
+   "who": "ia",
+   "t": "[cheerfully] C'est noté. Je transmets votre commande au traiteur, et vous recevez un S.M.S. de confirmation."
+  },
+  {
+   "who": "voix_off",
+   "t": "[cheerfully] Résultat : la commande est notée, même à vingt et une heures."
+  }
+ ]
+}
