@@ -1,0 +1,39 @@
+{
+ "demande": "2026-12-16-presentateurs-aeo-airagent",
+ "images": [
+  {
+   "id": "gf2o23yBWpTCNr6VwL0X",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "aeo-ines.png",
+   "bytes": 5169090,
+   "mime": "image/png"
+  },
+  {
+   "id": "mc6J5o5dxBM2xRysOIV9",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "aeo-theo.png",
+   "bytes": 6677780,
+   "mime": "image/png"
+  },
+  {
+   "id": "EVQ29300dr0LcB0jbhzq",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "airagent-nadia.png",
+   "bytes": 6809568,
+   "mime": "image/png"
+  },
+  {
+   "id": "GjWKNSjdLBGWO66QXpT6",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "airagent-marc.png",
+   "bytes": 6920621,
+   "mime": "image/png"
+  }
+ ],
+ "credits": 3654,
+ "credits_total": 218347
+}
