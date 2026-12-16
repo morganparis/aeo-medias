@@ -1,0 +1,51 @@
+{
+ "demande": "2026-12-17-presentateurs-premiers-reels",
+ "videos": [
+  {
+   "id": "O8tnTsbJgmK5AEcG9L2r",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "ines.mp4",
+   "bytes": 3814830,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "uqhx2zcZTFbyB8I4cM2f",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "theo.mp4",
+   "bytes": 5365169,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "EF43P48wiHZHUEZByBzY",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "nadia.mp4",
+   "bytes": 5476622,
+   "mime": "video/mp4"
+  },
+  {
+   "id": "jZdOj9eTH1qKdrjz3vZK",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "720p"
+   },
+   "status": "completed",
+   "file": "marc.mp4",
+   "bytes": 10050195,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 49883,
+ "credits_total": 277250
+}
