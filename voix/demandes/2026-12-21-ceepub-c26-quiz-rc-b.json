@@ -1,0 +1,21 @@
+{
+ "model": "eleven_v4",
+ "lines": [
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Revenus très modestes, pompe à chaleur dans une maison : combien de prime ? Deux mille, cinq mille, ou dix mille huit cents euros ?"
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Jusqu'à dix mille huit cents euros !"
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Et pour les revenus modestes : jusqu'à dix mille cent euros."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Faites le point en deux questions : bouton juste en dessous."
+  }
+ ]
+}
