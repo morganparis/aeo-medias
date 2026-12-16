@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "Photorealistic full-frame vertical portrait photo taken from the person's own front camera at arm's length (selfie perspective). The phone itself is NOT visible: no device, no phone frame, no screen border, no user interface, no hands holding anything. Natural daylight, shallow depth of field, authentic social-media creator look, looking straight into the lens, relaxed friendly expression, mouth closed, head and shoulders centered with space above the head. No text, no logo, no watermark. Fictional person who does not resemble any real person. French woman, 29 years old, long dark brown hair tied in a low ponytail, light olive skin, small gold hoop earrings, beige blazer over a white t-shirt, bright modern open-space office softly blurred behind her.",
+   "aspect_ratio": "3:4",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "aeo-ines-2"
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "Photorealistic full-frame vertical portrait photo taken from the person's own front camera at arm's length (selfie perspective). The phone itself is NOT visible: no device, no phone frame, no screen border, no user interface, no hands holding anything. Natural daylight, shallow depth of field, authentic social-media creator look, looking straight into the lens, relaxed friendly expression, mouth closed, head and shoulders centered with space above the head. No text, no logo, no watermark. Fictional person who does not resemble any real person. French man, 33 years old, short wavy brown hair, neatly trimmed short beard, thin black rectangular glasses, navy crew-neck sweater, bright modern coworking space with plants softly blurred behind him.",
+   "aspect_ratio": "3:4",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "aeo-theo-2"
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "Photorealistic full-frame vertical portrait photo taken from the person's own front camera at arm's length (selfie perspective). The phone itself is NOT visible: no device, no phone frame, no screen border, no user interface, no hands holding anything. Natural daylight, shallow depth of field, authentic social-media creator look, looking straight into the lens, relaxed friendly expression, mouth closed, head and shoulders centered with space above the head. No text, no logo, no watermark. Fictional person who does not resemble any real person. French man, 45 years old, shaved head, light stubble, grey fleece zip jacket over a dark t-shirt, standing in a tidy carpentry workshop with tools on the wall softly blurred behind him, both arms relaxed out of frame.",
+   "aspect_ratio": "3:4",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "airagent-marc-2"
+  }
+ ],
+ "timeout": 900
+}
