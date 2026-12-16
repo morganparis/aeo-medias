@@ -1,0 +1,18 @@
+{
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "who": "voix_off",
+   "t": "[curious] Vos clients vous appellent pour savoir si un produit est en stock ? Google a déjà commencé à le faire à leur place. Voici ce qu'il a annoncé le neuf décembre, et ce que vous devez vérifier.",
+   "timestamps": true
+  },
+  {
+   "who": "voix_off",
+   "t": "[confident] Selon Google, ses outils aident déjà à acheter des billets, à réserver un restaurant, et même à appeler un commerce pour vérifier un stock."
+  },
+  {
+   "who": "voix_off",
+   "t": "[warmly] Donc vérifiez vos horaires, votre téléphone et vos produits : ils doivent être à jour partout où une I.A. peut les lire."
+  }
+ ]
+}
