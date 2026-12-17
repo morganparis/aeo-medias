@@ -1,0 +1,29 @@
+{
+ "images": [
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "Same photo, same person, same face, same outfit, same shop, same light and same framing. Only change: remove every camera, camera rig and tripod from the frame and fill that area naturally with the shop counter and background. No camera, no tripod, no phone on a stand anywhere in the image. Keep the authentic photo look (real skin texture, no retouching). No text, no logo, no watermark.",
+   "refs": [
+    "video/sorties/2026-12-17-presentateurs-par-marque/aa-stephane.png"
+   ],
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "aa-stephane-2"
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "Same photo, same person, same face, same outfit, same shop, same light and same framing. Only change: remove every camera, camera rig and tripod from the frame and fill that area naturally with the shop counter and background. No camera, no tripod, no phone on a stand anywhere in the image. Keep the authentic photo look (real skin texture, no retouching). No text, no logo, no watermark.",
+   "refs": [
+    "video/sorties/2026-12-17-presentateurs-par-marque/aa-aurelie.png"
+   ],
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "aa-aurelie-2"
+  }
+ ],
+ "timeout": 900
+}
