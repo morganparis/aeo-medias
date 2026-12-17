@@ -1,0 +1,18 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "aa_stephane",
+   "t": "[Friendly, direct, like a small-business coach talking to a shop owner] Vous avez un commerce ? Faites ce test ce soir. Appelez votre propre numéro, après la fermeture. Et écoutez jusqu'au bout. [curious] Une sonnerie dans le vide ? Une messagerie pleine ? C'est exactement ce qu'entendent vos clients. [warm] Dites-moi en commentaire ce que vous avez entendu."
+  },
+  {
+   "who": "aa_aurelie",
+   "t": "[Warm, lively storyteller] Qui décroche ? Épisode deux : le plombier. Mardi, vingt heures, une fuite sous l'évier. Le client appelle. Exemple d'appel : l'agent IA décroche. [cheerfully] « Plomberie Martin, bonsoir ! » [informative] Il note l'adresse, propose un créneau demain matin dans l'agenda, et le plombier reçoit le message par SMS. [smile] Votre métier en commentaire : c'est peut-être le prochain épisode."
+  },
+  {
+   "who": "aa_patrick",
+   "t": "[Amused, experienced, like a seasoned shopkeeper] Trois phrases que vos clients ne veulent plus entendre au téléphone. Un : « Tapez un. » Deux : « Rappelez aux heures d'ouverture. » Trois : « La messagerie est pleine. » [informative] Un agent vocal IA, lui, décroche, répond, prend le rendez-vous, et vous envoie le message. [warm] Laquelle vous agace le plus ? Dites-le en commentaire."
+  }
+ ]
+}
