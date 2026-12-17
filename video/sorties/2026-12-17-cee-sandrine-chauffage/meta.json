@@ -1,0 +1,23 @@
+{
+ "demande": "2026-12-17-cee-sandrine-chauffage",
+ "videos": [
+  {
+   "id": "4KH2yOgLaHzcfUtHivzt",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "1080p"
+   },
+   "status": "completed",
+   "file": "sandrine-chauffage.mp4",
+   "bytes": 11129877,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 20191,
+ "credits_total": 360567,
+ "formule": {
+  "tier": "growing_business",
+  "character_limit": 2253690,
+  "next_character_count_reset_unix": 1799571708
+ }
+}
