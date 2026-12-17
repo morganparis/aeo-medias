@@ -116,6 +116,9 @@ def main():
             meta['error'] = f'{type(e).__name__}: {e}'[:600]; print('erreur :', meta['error'], flush=True)
         c1 = credits()
         if c0 is not None and c1 is not None: meta['credits'] = c1 - c0; meta['credits_total'] = c1
+        try:
+            sub = call('/user/subscription'); meta['formule'] = {k: sub.get(k) for k in ('tier', 'character_limit', 'next_character_count_reset_unix')}
+        except ApiError: pass
         (out / 'meta.json').write_text(json.dumps(meta, indent=1, ensure_ascii=False)); print(p.stem, ':', {k: v for k, v in meta.items() if k != 'list'}, flush=True)
 
 
