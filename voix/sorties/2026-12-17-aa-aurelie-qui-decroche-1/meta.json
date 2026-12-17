@@ -1,0 +1,38 @@
+{
+ "lines": [
+  {
+   "file": "00-aa_aurelie.mp3",
+   "who": "aa_aurelie",
+   "dur": 17.44,
+   "model": "eleven_v4"
+  }
+ ],
+ "voices": {
+  "client": "1EmYoP3UnnnwhlJKovEy",
+  "ia": "3C1zYzXNXNzrB66ON8rj",
+  "voix_off": "3HZyQcLKlT0a3RDeXVsP",
+  "cee_julien": "kENkNtk0xyzG09WW40xE",
+  "cee_lea": "O31r762Gb3WFygrEOGh0",
+  "aeo_ines": "nVPCtAFzgyMX3FZKNzH0",
+  "aeo_theo": "Jrq4GqCKqYpigdQsZRkP",
+  "aa_nadia": "Hy28BjVfgieDVMiyQpQe",
+  "aa_marc": "necQJzI1X0vLpdnJteap",
+  "av_camille": "nVPCtAFzgyMX3FZKNzH0",
+  "av_hugo": "Jrq4GqCKqYpigdQsZRkP",
+  "av_sandrine": "Hy28BjVfgieDVMiyQpQe",
+  "av_karim": "IbbR6Av0dWuQJS0b8JVT",
+  "av_elodie": "Pipj99NMS7t8dQEzyxgB",
+  "cee_camille": "BewlJwjEWiFLWoXrbGMf",
+  "cee_hugo": "EmZGlxI7QPvCEMOkFhB9",
+  "cee_sandrine": "5OnMHwgTFgvPVwE8jP6B",
+  "cee_karim": "TGAegA0zNRi8I6nUdq3i",
+  "cee_elodie": "sANWqF1bCMzR6eyZbCGw",
+  "aeo_lena": "m5U7XCsc8v988k2RJAqN",
+  "aeo_mehdi": "R89ZQJowZAEgiPNyC3dQ",
+  "aeo_clara": "nVPCtAFzgyMX3FZKNzH0",
+  "aa_stephane": "AfbuxQ9DVtS4azaxN1W7",
+  "aa_aurelie": "d3AXX0BlgJHYFCuH9X88",
+  "aa_patrick": "necQJzI1X0vLpdnJteap"
+ },
+ "model": "eleven_v4"
+}
