@@ -1,0 +1,119 @@
+{
+ "images": [
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "Same person as in the reference photo: keep exactly the same face, age, skin, hair and identity. Change only the outfit and the setting. The person is now an energy-renovation expert presenting an explainer for a respected French news media: calm, credible, warm editorial studio set, soft key light and gentle rim light, shallow depth of field, behind them softly blurred wooden bookshelves with books and binders, a few green plants and a matte deep-green wall. Smart-casual expert outfit, no tie, no suit: navy unstructured blazer over a cream fine-knit top, small gold earrings. Authentic photo, real skin texture with pores and small imperfections, no retouching, no beauty filter, slight sensor grain, natural colors. Vertical 9:16 frame from the waist up with headroom, both hands visible in the lower part of the frame, relaxed mid-gesture as if explaining, lips gently closed between two sentences, eyes on the lens, camera on a tripod at chest height. No text, no logo, no brand, no watermark, no microphone visible. Fictional person who does not resemble any real or famous person.",
+   "refs": [
+    "video/sources/avatars/camille.jpg"
+   ],
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "cee-camille"
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "Same person as in the reference photo: keep exactly the same face, age, skin, hair and identity. Change only the outfit and the setting. The person is now an energy-renovation expert presenting an explainer for a respected French news media: calm, credible, warm editorial studio set, soft key light and gentle rim light, shallow depth of field, behind them softly blurred wooden bookshelves with books and binders, a few green plants and a matte deep-green wall. Smart-casual expert outfit, no tie, no suit: charcoal fine-knit merino sweater over a light blue open-collar shirt. Authentic photo, real skin texture with pores and small imperfections, no retouching, no beauty filter, slight sensor grain, natural colors. Vertical 9:16 frame from the waist up with headroom, both hands visible in the lower part of the frame, relaxed mid-gesture as if explaining, lips gently closed between two sentences, eyes on the lens, camera on a tripod at chest height. No text, no logo, no brand, no watermark, no microphone visible. Fictional person who does not resemble any real or famous person.",
+   "refs": [
+    "video/sources/avatars/hugo.jpg"
+   ],
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "cee-hugo"
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "Same person as in the reference photo: keep exactly the same face, age, skin, hair and identity. Change only the outfit and the setting. The person is now an energy-renovation expert presenting an explainer for a respected French news media: calm, credible, warm editorial studio set, soft key light and gentle rim light, shallow depth of field, behind them softly blurred wooden bookshelves with books and binders, a few green plants and a matte deep-green wall. Smart-casual expert outfit, no tie, no suit: camel unstructured blazer over a white fine-knit top, reading glasses folded in the blazer pocket. Authentic photo, real skin texture with pores and small imperfections, no retouching, no beauty filter, slight sensor grain, natural colors. Vertical 9:16 frame from the waist up with headroom, both hands visible in the lower part of the frame, relaxed mid-gesture as if explaining, lips gently closed between two sentences, eyes on the lens, camera on a tripod at chest height. No text, no logo, no brand, no watermark, no microphone visible. Fictional person who does not resemble any real or famous person.",
+   "refs": [
+    "video/sources/avatars/sandrine.jpg"
+   ],
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "cee-sandrine"
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "Same person as in the reference photo: keep exactly the same face, age, skin, hair and identity. Change only the outfit and the setting. The person is now an energy-renovation expert presenting an explainer for a respected French news media: calm, credible, warm editorial studio set, soft key light and gentle rim light, shallow depth of field, behind them softly blurred wooden bookshelves with books and binders, a few green plants and a matte deep-green wall. Smart-casual expert outfit, no tie, no suit: navy overshirt jacket over a white open-collar shirt. Authentic photo, real skin texture with pores and small imperfections, no retouching, no beauty filter, slight sensor grain, natural colors. Vertical 9:16 frame from the waist up with headroom, both hands visible in the lower part of the frame, relaxed mid-gesture as if explaining, lips gently closed between two sentences, eyes on the lens, camera on a tripod at chest height. No text, no logo, no brand, no watermark, no microphone visible. Fictional person who does not resemble any real or famous person.",
+   "refs": [
+    "video/sources/avatars/karim.jpg"
+   ],
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "cee-karim"
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "Same person as in the reference photo: keep exactly the same face, age, skin, hair and identity. Change only the outfit and the setting. The person is now an energy-renovation expert presenting an explainer for a respected French news media: calm, credible, warm editorial studio set, soft key light and gentle rim light, shallow depth of field, behind them softly blurred wooden bookshelves with books and binders, a few green plants and a matte deep-green wall. Smart-casual expert outfit, no tie, no suit: sage-green fine-knit cardigan over a white blouse. Authentic photo, real skin texture with pores and small imperfections, no retouching, no beauty filter, slight sensor grain, natural colors. Vertical 9:16 frame from the waist up with headroom, both hands visible in the lower part of the frame, relaxed mid-gesture as if explaining, lips gently closed between two sentences, eyes on the lens, camera on a tripod at chest height. No text, no logo, no brand, no watermark, no microphone visible. Fictional person who does not resemble any real or famous person.",
+   "refs": [
+    "video/sources/avatars/elodie.jpg"
+   ],
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "cee-elodie"
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "Vietnamese-French woman, 29, sleek black hair to the shoulders, A French tech creator and AI-visibility analyst filming an explainer for a sharp French tech media channel, in a modern bright loft office with large windows and daylight, a desk with a laptop and a monitor showing softly blurred abstract charts with no readable text, indoor plants, cool white and blue tones. Smart streetwear: olive overshirt over a white quality t-shirt, thin silver necklace. Authentic photo, real skin texture with pores and small imperfections, no retouching, no beauty filter, slight sensor grain, natural colors. Vertical 9:16 frame from the waist up with headroom, both hands visible in the lower part of the frame, relaxed mid-gesture as if explaining, lips gently closed between two sentences, eyes on the lens, camera on a tripod at chest height. No text, no logo, no brand, no watermark, no microphone visible. Fictional person who does not resemble any real or famous person.",
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "aeo-lena"
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "French man of Maghrebi descent, 31, short curly dark hair, light stubble, A French tech creator and AI-visibility analyst filming an explainer for a sharp French tech media channel, in a modern bright loft office with large windows and daylight, a desk with a laptop and a monitor showing softly blurred abstract charts with no readable text, indoor plants, cool white and blue tones. Smart streetwear: black knit polo, minimal watch. Authentic photo, real skin texture with pores and small imperfections, no retouching, no beauty filter, slight sensor grain, natural colors. Vertical 9:16 frame from the waist up with headroom, both hands visible in the lower part of the frame, relaxed mid-gesture as if explaining, lips gently closed between two sentences, eyes on the lens, camera on a tripod at chest height. No text, no logo, no brand, no watermark, no microphone visible. Fictional person who does not resemble any real or famous person.",
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "aeo-mehdi"
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "French woman, 38, short ash-blonde bob, light freckles, A French tech creator and AI-visibility analyst filming an explainer for a sharp French tech media channel, in a modern bright loft office with large windows and daylight, a desk with a laptop and a monitor showing softly blurred abstract charts with no readable text, indoor plants, cool white and blue tones. Smart streetwear: denim overshirt over a grey t-shirt, small hoop earrings. Authentic photo, real skin texture with pores and small imperfections, no retouching, no beauty filter, slight sensor grain, natural colors. Vertical 9:16 frame from the waist up with headroom, both hands visible in the lower part of the frame, relaxed mid-gesture as if explaining, lips gently closed between two sentences, eyes on the lens, camera on a tripod at chest height. No text, no logo, no brand, no watermark, no microphone visible. Fictional person who does not resemble any real or famous person.",
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "aeo-clara"
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "French man, 46, greying short hair, warm crow's feet, A friendly French small-business advisor filming a short video for business owners, in a warm and bright independent neighbourhood shop counter area with a landline phone and a card terminal on the counter, shelves softly blurred behind, natural morning light. Casual-professional outfit: navy quarter-zip sweater over a white t-shirt. Authentic photo, real skin texture with pores and small imperfections, no retouching, no beauty filter, slight sensor grain, natural colors. Vertical 9:16 frame from the waist up with headroom, both hands visible in the lower part of the frame, relaxed mid-gesture as if explaining, lips gently closed between two sentences, eyes on the lens, camera on a tripod at chest height. No text, no logo, no brand, no watermark, no microphone visible. Fictional person who does not resemble any real or famous person.",
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "aa-stephane"
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "French woman, 36, dark brown wavy hair in a half-up style, A friendly French small-business advisor filming a short video for business owners, in a warm and bright independent neighbourhood shop counter area with a landline phone and a card terminal on the counter, shelves softly blurred behind, natural morning light. Casual-professional outfit: burgundy cardigan over a striped shirt. Authentic photo, real skin texture with pores and small imperfections, no retouching, no beauty filter, slight sensor grain, natural colors. Vertical 9:16 frame from the waist up with headroom, both hands visible in the lower part of the frame, relaxed mid-gesture as if explaining, lips gently closed between two sentences, eyes on the lens, camera on a tripod at chest height. No text, no logo, no brand, no watermark, no microphone visible. Fictional person who does not resemble any real or famous person.",
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "aa-aurelie"
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "French man, 53, bald with a short grey beard, A friendly French small-business advisor filming a short video for business owners, in a warm and bright independent neighbourhood shop counter area with a landline phone and a card terminal on the counter, shelves softly blurred behind, natural morning light. Casual-professional outfit: light blue denim shirt with rolled sleeves. Authentic photo, real skin texture with pores and small imperfections, no retouching, no beauty filter, slight sensor grain, natural colors. Vertical 9:16 frame from the waist up with headroom, both hands visible in the lower part of the frame, relaxed mid-gesture as if explaining, lips gently closed between two sentences, eyes on the lens, camera on a tripod at chest height. No text, no logo, no brand, no watermark, no microphone visible. Fictional person who does not resemble any real or famous person.",
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "aa-patrick"
+  }
+ ],
+ "timeout": 1200
+}
