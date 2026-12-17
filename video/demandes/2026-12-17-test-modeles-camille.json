@@ -1,0 +1,31 @@
+{
+ "create": [
+  {
+   "model_id": "creatify-aurora-2",
+   "image": "video/sources/avatars/camille.jpg",
+   "audio": "voix/sorties/2026-12-17-test-avatar-camille/00-av_camille.mp3",
+   "params": {
+    "resolution": "1080p"
+   },
+   "name": "camille-aurora2-1080p.mp4"
+  },
+  {
+   "model_id": "bytedance-seedance-v2.5",
+   "prompt": "The woman from the reference image talks directly to the camera in French; her lips follow the reference audio exactly. Authentic talking-head video of a real creator filmed on a phone standing on a tripod: natural micro head movements, regular blinks, eyebrow raises, small expressive hand gestures that match the meaning of the speech, a short pause with a slight smile at the end. Same person, same clothes, same room and light as the reference image. One continuous shot, no camera cut, no zoom, no text, no subtitles, no music.",
+   "images": [
+    "video/sources/avatars/camille.jpg"
+   ],
+   "audios": [
+    "voix/sorties/2026-12-17-test-avatar-camille/00-av_camille.mp3"
+   ],
+   "params": {
+    "resolution": "1080p",
+    "aspect_ratio": "9:16",
+    "duration_secs": 12,
+    "generate_audio": false
+   },
+   "name": "camille-seedance25-1080p.mp4"
+  }
+ ],
+ "timeout": 2400
+}
