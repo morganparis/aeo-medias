@@ -1,0 +1,46 @@
+{
+ "demande": "2026-12-17-avatars-ultra-realistes",
+ "images": [
+  {
+   "id": "cUzk7adoywpCdHiNqqFV",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "camille.png",
+   "bytes": 7266207,
+   "mime": "image/png"
+  },
+  {
+   "id": "3srd5l1YlSKDjllthzkA",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "hugo.png",
+   "bytes": 6298585,
+   "mime": "image/png"
+  },
+  {
+   "id": "GH4wWYWfdaB6v2ok3ltG",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "sandrine.png",
+   "bytes": 7229234,
+   "mime": "image/png"
+  },
+  {
+   "id": "FuLGrpQYpH5KDdOVD8dj",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "karim.png",
+   "bytes": 6198123,
+   "mime": "image/png"
+  },
+  {
+   "id": "EIvtKSEzSqGiYKCEWAFs",
+   "model_id": "gemini-3-pro-image",
+   "status": "failed",
+   "failure_reason": "moderated",
+   "error_message": "This content was blocked by the model's safety filters. Try a different prompt or reference image. You were not charged for this generation."
+  }
+ ],
+ "credits": 6090,
+ "credits_total": 283340
+}
