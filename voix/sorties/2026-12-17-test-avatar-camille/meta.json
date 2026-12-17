@@ -1,0 +1,27 @@
+{
+ "lines": [
+  {
+   "file": "00-av_camille.mp3",
+   "who": "av_camille",
+   "dur": 12.08,
+   "model": "eleven_v4"
+  }
+ ],
+ "voices": {
+  "client": "1EmYoP3UnnnwhlJKovEy",
+  "ia": "3C1zYzXNXNzrB66ON8rj",
+  "voix_off": "3HZyQcLKlT0a3RDeXVsP",
+  "cee_julien": "kENkNtk0xyzG09WW40xE",
+  "cee_lea": "O31r762Gb3WFygrEOGh0",
+  "aeo_ines": "nVPCtAFzgyMX3FZKNzH0",
+  "aeo_theo": "Jrq4GqCKqYpigdQsZRkP",
+  "aa_nadia": "Hy28BjVfgieDVMiyQpQe",
+  "aa_marc": "necQJzI1X0vLpdnJteap",
+  "av_camille": "nVPCtAFzgyMX3FZKNzH0",
+  "av_hugo": "Jrq4GqCKqYpigdQsZRkP",
+  "av_sandrine": "Hy28BjVfgieDVMiyQpQe",
+  "av_karim": "IbbR6Av0dWuQJS0b8JVT",
+  "av_elodie": "Pipj99NMS7t8dQEzyxgB"
+ },
+ "model": "eleven_v4"
+}
