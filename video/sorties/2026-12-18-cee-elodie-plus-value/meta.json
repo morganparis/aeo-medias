@@ -1,0 +1,23 @@
+{
+ "demande": "2026-12-18-cee-elodie-plus-value",
+ "videos": [
+  {
+   "id": "TsNYzXaxfnpWR3Fq6Ei6",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "1080p"
+   },
+   "status": "completed",
+   "file": "elodie-plus-value.mp4",
+   "bytes": 12052536,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 22566,
+ "credits_total": 383848,
+ "formule": {
+  "tier": "growing_business",
+  "character_limit": 2253690,
+  "next_character_count_reset_unix": 1799571708
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "demande": "2026-12-18-cee-karim-mediateur",
+ "videos": [
+  {
+   "id": "GMS6ZOGI1Mqy0QCphTsc",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "1080p"
+   },
+   "status": "completed",
+   "file": "karim-mediateur.mp4",
+   "bytes": 11747113,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 26129,
+ "credits_total": 433731,
+ "formule": {
+  "tier": "growing_business",
+  "character_limit": 2253690,
+  "next_character_count_reset_unix": 1799571708
+ }
+}
