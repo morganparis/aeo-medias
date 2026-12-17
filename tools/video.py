@@ -5,6 +5,8 @@ Sert d'abord aux présentateurs virtuels : une image du personnage + sa voix (mp
 Une demande = un fichier video/demandes/<id>.json poussé dans ce dépôt :
  {"create": {"model_id": "creatify-aurora-2", "image": "video/sources/cee/lea.jpg", "audio": "voix/sorties/<id>/00-cee_lea.mp3",
              "params": {"resolution": "720p"}, "name": "lea.mp4"},     image + voix → vidéo parlante
+  {"create": {"model_id": "bytedance-seedance-v2.5", "prompt": "…", "images": ["…jpg"], "audios": ["…mp3"],
+             "params": {"resolution": "1080p", "aspect_ratio": "9:16", "duration_secs": 10, "generate_audio": false}, "name": "x.mp4"}}
   ("create" accepte aussi une liste : une vidéo par plan, chacune avec son image et son extrait de voix)
   "images": [{"model_id": "gemini-3-pro-image", "prompt": "…", "aspect_ratio": "3:4", "params": {"resolution": "2K"},
               "refs": ["video/sources/cee/lea.jpg"], "name": "lea-a"}],   images générées ou retouchées (POST /v1/flows/image), faites avant les vidéos
@@ -88,7 +90,14 @@ def main():
             jobs = [(f['id'], f['name'], {'id': f['id'], 'repris': True}) for f in req.get('fetch') or []]   # générations déjà lancées, à récupérer
             cs = req.get('create') or []
             for c in ([cs] if isinstance(cs, dict) else cs):
-                body = {'model_id': c['model_id'], 'image': ref(c['image']), 'audio': ref(c['audio'])}; body.update(c.get('params') or {})
+                if 'image' in c:   # portrait + voix (Creatify Aurora)
+                    body = {'model_id': c['model_id'], 'image': ref(c['image']), 'audio': ref(c['audio'])}
+                else:              # modèles à consigne (Seedance, Veo) : "prompt", listes "images" / "audios" / "videos", "start_frame"
+                    body = {'model_id': c['model_id'], 'prompt': c['prompt']}
+                    for k in ('images', 'audios', 'videos'):
+                        if c.get(k): body[k] = [ref(x) for x in c[k]]
+                    if c.get('start_frame'): body['start_frame'] = ref(c['start_frame'])
+                body.update(c.get('params') or {})
                 gid = call('/flows/video', body)['id']; print('génération créée :', gid, c['model_id'], c.get('params'), flush=True)
                 jobs.append((gid, c['name'], {'id': gid, 'model_id': c['model_id'], 'params': c.get('params')}))
             t0, todo, step = time.time(), list(jobs), 10

@@ -1,0 +1,50 @@
+{
+ "images": [
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "Candid still frame from a vertical 9:16 talking-head video filmed with a smartphone front camera at arm's length, the way real French creators film themselves for TikTok or Instagram Reels. The phone is NOT visible. Natural, slightly uneven real-world light, true-to-life skin texture with visible pores, fine lines, tiny imperfections and flyaway hairs, no retouching, no beauty filter, no makeup glam, slight sensor grain, realistic lived-in background slightly out of focus, eye contact with the lens, relaxed natural face with lips gently closed as between two sentences, framed from mid-chest up with a little headroom, arms out of frame. Looks exactly like an authentic photo of a real person, not a model shoot. No text, no logo, no brand, no watermark. Fictional person who does not resemble any real or famous person. French woman, 27 years old, wavy light-brown shoulder-length hair, a few freckles, small silver nose stud, oversized heather-grey hoodie, sitting on the couch in her small Paris apartment in the evening, warm table lamp and a bookshelf behind her.",
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "camille"
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "Candid still frame from a vertical 9:16 talking-head video filmed with a smartphone front camera at arm's length, the way real French creators film themselves for TikTok or Instagram Reels. The phone is NOT visible. Natural, slightly uneven real-world light, true-to-life skin texture with visible pores, fine lines, tiny imperfections and flyaway hairs, no retouching, no beauty filter, no makeup glam, slight sensor grain, realistic lived-in background slightly out of focus, eye contact with the lens, relaxed natural face with lips gently closed as between two sentences, framed from mid-chest up with a little headroom, arms out of frame. Looks exactly like an authentic photo of a real person, not a model shoot. No text, no logo, no brand, no watermark. Fictional person who does not resemble any real or famous person. French man, 33 years old, short dark hair slightly messy, short beard, dark green crew-neck sweatshirt, sitting in the driver seat of his parked car during daytime, seatbelt off, soft daylight through the side window, car interior and a street visible behind him.",
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "hugo"
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "Candid still frame from a vertical 9:16 talking-head video filmed with a smartphone front camera at arm's length, the way real French creators film themselves for TikTok or Instagram Reels. The phone is NOT visible. Natural, slightly uneven real-world light, true-to-life skin texture with visible pores, fine lines, tiny imperfections and flyaway hairs, no retouching, no beauty filter, no makeup glam, slight sensor grain, realistic lived-in background slightly out of focus, eye contact with the lens, relaxed natural face with lips gently closed as between two sentences, framed from mid-chest up with a little headroom, arms out of frame. Looks exactly like an authentic photo of a real person, not a model shoot. No text, no logo, no brand, no watermark. Fictional person who does not resemble any real or famous person. French woman, 44 years old, chestnut hair in a loose bun, reading glasses pushed up on her head, linen apron over a striped long-sleeve top, standing in her small neighbourhood flower shop with buckets of flowers and a wooden counter behind her, morning light.",
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "sandrine"
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "Candid still frame from a vertical 9:16 talking-head video filmed with a smartphone front camera at arm's length, the way real French creators film themselves for TikTok or Instagram Reels. The phone is NOT visible. Natural, slightly uneven real-world light, true-to-life skin texture with visible pores, fine lines, tiny imperfections and flyaway hairs, no retouching, no beauty filter, no makeup glam, slight sensor grain, realistic lived-in background slightly out of focus, eye contact with the lens, relaxed natural face with lips gently closed as between two sentences, framed from mid-chest up with a little headroom, arms out of frame. Looks exactly like an authentic photo of a real person, not a model shoot. No text, no logo, no brand, no watermark. Fictional person who does not resemble any real or famous person. French man, 39 years old of North African descent, short black hair with a fade, short well-groomed beard, navy work jacket over a grey t-shirt, standing next to the open back of his white work van on a residential street, cable reels and tool cases visible behind him, overcast daylight.",
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "karim"
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "Candid still frame from a vertical 9:16 talking-head video filmed with a smartphone front camera at arm's length, the way real French creators film themselves for TikTok or Instagram Reels. The phone is NOT visible. Natural, slightly uneven real-world light, true-to-life skin texture with visible pores, fine lines, tiny imperfections and flyaway hairs, no retouching, no beauty filter, no makeup glam, slight sensor grain, realistic lived-in background slightly out of focus, eye contact with the lens, relaxed natural face with lips gently closed as between two sentences, framed from mid-chest up with a little headroom, arms out of frame. Looks exactly like an authentic photo of a real person, not a model shoot. No text, no logo, no brand, no watermark. Fictional person who does not resemble any real or famous person. French woman, 35 years old, dark blonde hair in a low ponytail, no makeup, chunky cream wool sweater, standing in her home kitchen in winter, a white radiator and a window with grey winter sky behind her, a mug on the counter.",
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "elodie"
+  }
+ ],
+ "timeout": 900
+}
