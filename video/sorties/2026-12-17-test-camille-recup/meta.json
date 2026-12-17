@@ -1,0 +1,15 @@
+{
+ "demande": "2026-12-17-test-camille-recup",
+ "videos": [
+  {
+   "id": "NnfRR33lpyoFFcebhdOH",
+   "repris": true,
+   "status": "completed",
+   "file": "camille-aurora2-1080p.mp4",
+   "bytes": 10824818,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 0,
+ "credits_total": 306240
+}
