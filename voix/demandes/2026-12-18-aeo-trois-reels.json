@@ -1,0 +1,18 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "aeo_mehdi",
+   "t": "[Confident, friendly tech journalist, quick pace] Vous avez un site internet ? Microsoft vous montre combien de fois ses IA le citent. Et sur quelles recherches. [informative] Ouvrez Bing Webmaster Tools, rubrique A.I. Performance : vos citations dans Copilot et dans les résumés IA de Bing, page par page. [warm] Vous avez un commerce ? Inscrivez-le aussi sur Bing Places : adresse, horaires, téléphone. Enregistrez cette vidéo pour ce week-end."
+  },
+  {
+   "who": "aeo_clara",
+   "t": "[Curious, lively, like a reporter sharing a live test] Le test ChatGPT, épisode deux. J'ai demandé à ChatGPT : « Je cherche un plombier à Nantes pour une fuite ce soir. Qui me recommandes-tu ? » Il m'a donné quatre noms. [intrigued] Leur point commun ? Tous annoncés vingt-quatre heures sur vingt-quatre, tous notés au moins quatre virgule cinq sur cinq, avec un numéro direct. [warm] Votre métier et votre ville en commentaire : je fais le test pour vous."
+  },
+  {
+   "who": "aeo_lena",
+   "t": "[Playful, energetic quiz host] Le quiz IA du vendredi ! Deux nouveautés de ChatGPT cette semaine. Vrai ou faux ? Un : ChatGPT peut écrire à des commerces pour comparer leurs prix. [short pause] Vrai. Depuis le quinze décembre, pour les abonnés, en cours de déploiement. Deux : pour travailler, il faut passer par un onglet à part. [short pause] Faux. Depuis le quatorze, Chat et Work ne font plus qu'un. [warm] Votre score ? Dites-le en commentaire."
+  }
+ ]
+}
