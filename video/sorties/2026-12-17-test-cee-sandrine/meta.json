@@ -1,0 +1,23 @@
+{
+ "demande": "2026-12-17-test-cee-sandrine",
+ "videos": [
+  {
+   "id": "iSjt549zolKtNSeZp08i",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "1080p"
+   },
+   "status": "completed",
+   "file": "sandrine.mp4",
+   "bytes": 7871273,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 13064,
+ "credits_total": 339717,
+ "formule": {
+  "tier": "growing_business",
+  "character_limit": 2253690,
+  "next_character_count_reset_unix": 1799571708
+ }
+}
