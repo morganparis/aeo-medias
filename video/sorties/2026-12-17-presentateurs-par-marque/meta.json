@@ -1,0 +1,100 @@
+{
+ "demande": "2026-12-17-presentateurs-par-marque",
+ "images": [
+  {
+   "id": "2JkGbGoN8XCzMe2fT8By",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "cee-camille.png",
+   "bytes": 6750098,
+   "mime": "image/png"
+  },
+  {
+   "id": "B2D9sEwkXy9tmsbTD1XZ",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "cee-hugo.png",
+   "bytes": 6577392,
+   "mime": "image/png"
+  },
+  {
+   "id": "wDzpr6eokvelGGzwuM6F",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "cee-sandrine.png",
+   "bytes": 7159499,
+   "mime": "image/png"
+  },
+  {
+   "id": "pO7qmko2tkRG7fnmy79F",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "cee-karim.png",
+   "bytes": 5995294,
+   "mime": "image/png"
+  },
+  {
+   "id": "9K4X4eFmeOiG6DYdMnOo",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "cee-elodie.png",
+   "bytes": 6333010,
+   "mime": "image/png"
+  },
+  {
+   "id": "j8Ri0mjr7r1GOqgLS4IH",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "aeo-lena.png",
+   "bytes": 6393232,
+   "mime": "image/png"
+  },
+  {
+   "id": "ywz2bPT5zdz6RCgQwfFe",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "aeo-mehdi.png",
+   "bytes": 6476332,
+   "mime": "image/png"
+  },
+  {
+   "id": "HhvSEgPUJUvaBinXfUr3",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "aeo-clara.png",
+   "bytes": 7537764,
+   "mime": "image/png"
+  },
+  {
+   "id": "G3AAsUZn7JGovEDFetfl",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "aa-stephane.png",
+   "bytes": 6748886,
+   "mime": "image/png"
+  },
+  {
+   "id": "Mm9Px6Rni327tgkfAT9h",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "aa-aurelie.png",
+   "bytes": 6679741,
+   "mime": "image/png"
+  },
+  {
+   "id": "ksATB29boIHAGeJodheG",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "aa-patrick.png",
+   "bytes": 7353307,
+   "mime": "image/png"
+  }
+ ],
+ "credits": 15225,
+ "credits_total": 321465,
+ "formule": {
+  "tier": "growing_business",
+  "character_limit": 2253690,
+  "next_character_count_reset_unix": 1799571708
+ }
+}
