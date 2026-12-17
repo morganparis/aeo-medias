@@ -1,0 +1,10 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "aeo_lena",
+   "t": "[Natural, confident, conversational, like a tech creator talking to her audience] Hier, je vous ai demandé de taper votre métier et votre ville dans ChatGPT. [curious] Beaucoup d'entre vous m'ont dit la même chose : il recommande toujours les mêmes noms. [slightly serious] Ce n'est pas un hasard. [warm] Demain, je vous montre d'où viennent ces noms."
+  }
+ ]
+}
