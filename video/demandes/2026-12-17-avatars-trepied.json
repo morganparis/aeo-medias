@@ -1,0 +1,62 @@
+{
+ "images": [
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "Same person as in the reference photo (same face, same hair, same clothes, same place, same light), now filmed for a talking-head video with the phone standing on a small tripod about one meter away at chest height. Vertical 9:16 frame from the waist up with some headroom, both hands visible in the lower part of the frame, relaxed and slightly raised mid-gesture as if explaining something to a friend, lips gently closed between two sentences, eyes on the lens. Authentic real-world photo: natural uneven light, real skin texture with pores and small imperfections, no retouching, no beauty filter, slight sensor grain. No phone visible, no screen, no user interface, no status bar, no text, no logo, no watermark. Fictional person who does not resemble any real or famous person.",
+   "refs": [
+    "video/sources/avatars/camille-selfie.jpg"
+   ],
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "camille-trepied"
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "Same person as in the reference photo (same face, same hair, same clothes, same place, same light), now filmed for a talking-head video with the phone standing on a small tripod about one meter away at chest height. Vertical 9:16 frame from the waist up with some headroom, both hands visible in the lower part of the frame, relaxed and slightly raised mid-gesture as if explaining something to a friend, lips gently closed between two sentences, eyes on the lens. Authentic real-world photo: natural uneven light, real skin texture with pores and small imperfections, no retouching, no beauty filter, slight sensor grain. No phone visible, no screen, no user interface, no status bar, no text, no logo, no watermark. Fictional person who does not resemble any real or famous person.",
+   "refs": [
+    "video/sources/avatars/hugo-selfie.jpg"
+   ],
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "hugo-trepied"
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "Same person as in the reference photo (same face, same hair, same clothes, same place, same light), now filmed for a talking-head video with the phone standing on a small tripod about one meter away at chest height. Vertical 9:16 frame from the waist up with some headroom, both hands visible in the lower part of the frame, relaxed and slightly raised mid-gesture as if explaining something to a friend, lips gently closed between two sentences, eyes on the lens. Authentic real-world photo: natural uneven light, real skin texture with pores and small imperfections, no retouching, no beauty filter, slight sensor grain. No phone visible, no screen, no user interface, no status bar, no text, no logo, no watermark. Fictional person who does not resemble any real or famous person.",
+   "refs": [
+    "video/sources/avatars/sandrine-selfie.jpg"
+   ],
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "sandrine-trepied"
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "prompt": "Same person as in the reference photo (same face, same hair, same clothes, same place, same light), now filmed for a talking-head video with the phone standing on a small tripod about one meter away at chest height. Vertical 9:16 frame from the waist up with some headroom, both hands visible in the lower part of the frame, relaxed and slightly raised mid-gesture as if explaining something to a friend, lips gently closed between two sentences, eyes on the lens. Authentic real-world photo: natural uneven light, real skin texture with pores and small imperfections, no retouching, no beauty filter, slight sensor grain. No phone visible, no screen, no user interface, no status bar, no text, no logo, no watermark. Fictional person who does not resemble any real or famous person.",
+   "refs": [
+    "video/sources/avatars/karim-selfie.jpg"
+   ],
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "karim-trepied"
+  },
+  {
+   "model_id": "gemini-3-pro-image",
+   "aspect_ratio": "9:16",
+   "params": {
+    "resolution": "2K"
+   },
+   "name": "elodie-trepied",
+   "prompt": "Authentic vertical 9:16 frame from a talking-head video filmed by a French woman at home, phone standing on a small tripod about one meter away at chest height. French woman, around 35, dark blonde hair in a low ponytail, natural face, cream cable-knit wool sweater, in her bright home kitchen on a winter morning, white radiator and window with a grey winter sky softly blurred behind her, a coffee mug on the counter. Framed from the waist up with some headroom, both hands visible in the lower part of the frame, relaxed and slightly raised mid-gesture as if explaining something to a friend, lips gently closed between two sentences, eyes on the lens. Natural uneven light, real skin texture with pores and small imperfections, no retouching, no beauty filter, slight sensor grain. No phone visible, no text, no logo, no watermark. Fictional person who does not resemble any real or famous person."
+  }
+ ],
+ "timeout": 900
+}
