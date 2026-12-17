@@ -1,0 +1,6 @@
+{
+ "demande": "2026-12-17-test-modeles-camille",
+ "error": "403 '{\"detail\":{\"type\":\"authorization_error\",\"code\":\"model_access_denied\",\"message\":\"ByteDance models are disabled by default and require explicit approval before use. Contact support to request access.\",\"status\":\"model_access_denied\",\"request_id\":\"3db6dbc93e32dca628c9b3ef0fe09406\",\"param\":\"model_id\"}}'",
+ "credits": 0,
+ "credits_total": 290800
+}
