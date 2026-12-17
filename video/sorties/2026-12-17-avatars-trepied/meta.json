@@ -1,0 +1,47 @@
+{
+ "demande": "2026-12-17-avatars-trepied",
+ "images": [
+  {
+   "id": "gdxmTSPShNsPy4RDUyzM",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "camille-trepied.png",
+   "bytes": 7271532,
+   "mime": "image/png"
+  },
+  {
+   "id": "rti2UYMiETrWlOyF9M0G",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "hugo-trepied.png",
+   "bytes": 6195738,
+   "mime": "image/png"
+  },
+  {
+   "id": "y5sUyjzu2qGxL9cYCWH5",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "sandrine-trepied.png",
+   "bytes": 7151406,
+   "mime": "image/png"
+  },
+  {
+   "id": "mmHiPQWjkwOOKlwXfyru",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "karim-trepied.png",
+   "bytes": 5617420,
+   "mime": "image/png"
+  },
+  {
+   "id": "z8Sd4JNMZqP6qTzYqjsD",
+   "model_id": "gemini-3-pro-image",
+   "status": "completed",
+   "file": "elodie-trepied.png",
+   "bytes": 5844440,
+   "mime": "image/png"
+  }
+ ],
+ "credits": 7460,
+ "credits_total": 289582
+}
