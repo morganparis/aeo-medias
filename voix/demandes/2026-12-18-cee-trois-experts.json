@@ -1,0 +1,18 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "cee_elodie",
+   "t": "[Warm, curious, like a TV journalist revealing a finding] Vous êtes propriétaire ? Combien vaudrait votre maison après des travaux ? On a fait le test avec la calculette officielle de France Rénov'. [informative, clear] Une maison à Limoges, estimée deux cent mille euros, classée F. Rénovée jusqu'en C : environ deux cent quatre-vingt-cinq mille euros, selon l'estimation. [warm, light smile] Faites le test chez vous, et dites-nous votre résultat en commentaire."
+  },
+  {
+   "who": "cee_karim",
+   "t": "[Calm, credible expert tone, like a consumer-rights journalist] Un litige sur votre facture d'énergie ? Il existe un recours gratuit. En vingt ans, il a fait obtenir plus de quatre-vingts millions d'euros aux consommateurs. [informative, clear] Étape un : une réclamation écrite à votre fournisseur. Un courriel suffit. Étape deux : sans réponse sous deux mois, ou si elle ne vous convient pas, saisissez le médiateur national de l'énergie. C'est gratuit, en ligne ou par courrier. [warm] Enregistrez cette vidéo : elle peut vous servir cet hiver."
+  },
+  {
+   "who": "cee_hugo",
+   "t": "[Confident, clear, like a TV explainer] Propriétaires : un thermostat sera obligatoire chez vous au premier janvier ? Vrai ou faux ? [informative] Pour votre logement actuel : faux. L'obligation a été reportée à deux mille trente. Pour le neuf, c'est vrai : dès les permis déposés à partir du premier janvier. Et un thermostat peut faire économiser jusqu'à quinze pour cent de chauffage, selon l'Adème. [warm, light smile] Vous en avez un chez vous ? Dites-le en commentaire."
+  }
+ ]
+}
