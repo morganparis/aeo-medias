@@ -1,0 +1,10 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "aa_aurelie",
+   "t": "[Friendly, direct, like a shop owner talking to other business owners] Vous tenez un commerce ? Quand vous êtes avec un client, qui répond au téléphone ? Souvent, personne. Et l'appel part ailleurs. [confident, reassuring] Un agent vocal IA, lui, décroche vingt-quatre heures sur vingt-quatre, prend le rendez-vous dans votre agenda, et vous envoie le message par SMS. [warm, light smile] Dites-moi votre métier en commentaire : je vous montre comment il répondrait."
+  }
+ ]
+}

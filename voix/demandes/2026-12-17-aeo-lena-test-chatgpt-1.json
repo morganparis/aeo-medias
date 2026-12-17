@@ -1,0 +1,10 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "aeo_lena",
+   "t": "[Natural, confident, conversational, like a tech creator talking to her audience] Vous avez une entreprise ? Faites ce test ce soir. Ouvrez ChatGPT, et tapez : qui me recommandes-tu comme plombier à Lyon ? Avec votre métier, et votre ville. [slightly serious] Si votre nom n'apparaît pas, ceux qui posent la question ne vous trouveront pas. [warm, light smile] Écrivez votre métier et votre ville en commentaire : je fais le test pour vous."
+  }
+ ]
+}
