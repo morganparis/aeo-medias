@@ -1,0 +1,18 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "aa_aurelie",
+   "t": "[Warm, lively storyteller] Samedi avant Noël. Votre boucherie est pleine, et le téléphone sonne sans arrêt. [curious] Qui prend les commandes du réveillon ? [cheerfully] Avec Air Agent : « Boucherie Durand, bonjour ! » [informative] L'agent répond aux questions sur les horaires, note la demande du client, et vous l'envoie par SMS, bien rangée. [warm] Vous servez au comptoir, il décroche. Votre métier en commentaire !"
+  },
+  {
+   "who": "aa_stephane",
+   "t": "[Direct, calm, like a small-business coach] Samedi, dix-neuf heures. Une chaudière tombe en panne, en plein froid. Chez le chauffagiste, deux scénarios. [flat] Sans Air Agent : la messagerie. Le client raccroche et cherche un autre numéro. [confident] Avec Air Agent : l'agent vocal IA décroche, note l'adresse et la panne, vous envoie tout par SMS, et vous passe l'appel si le client le demande. [warm] Plus jamais un appel raté."
+  },
+  {
+   "who": "aa_patrick",
+   "t": "[Amused, experienced, like a seasoned shopkeeper] « Un agent vocal IA ? Pas le temps d'installer ça. » [knowing smile] Bonne nouvelle : avec Air Agent, c'est prêt en trois minutes. [informative] Vous gardez votre numéro, avec un simple renvoi d'appel. Ou vous prenez une ligne dédiée. [confident] Et vous testez sept jours, gratuitement, sans carte bancaire. [warm] Et vous, quelle objection vous retient ? Dites-la en commentaire."
+  }
+ ]
+}
