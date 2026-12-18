@@ -1,0 +1,18 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "cee_camille",
+   "t": "[Warm, direct, like a TV consumer journalist] Vous n'avez pas reçu votre chèque énergie cette année ? Ce n'est peut-être pas trop tard. Mais il faut agir avant le trente et un décembre. [informative, clear] Si vous pensez y avoir droit, faites la demande sur chèque énergie point gouv point F R, ou par courrier. En deux mille vingt-six, il allait de quarante-huit à deux cent soixante-dix-sept euros, selon les revenus. [warm] Envoyez cette vidéo à quelqu'un qui en a besoin."
+  },
+  {
+   "who": "cee_sandrine",
+   "t": "[Friendly, energetic, like a TV consumer expert] Vous achetez un frigo ou un lave-linge aux soldes ? Ne regardez pas que le prix. Deux informations sur l'étiquette vous font économiser. [informative, clear] Un : la lettre, de A à G. Depuis deux mille vingt et un, le A plus plus plus a disparu sur ces appareils. Deux : la consommation, en kilowattheures par an. C'est elle qui pèse sur votre facture : comparez-la entre deux modèles. [warm, light smile] Les soldes commencent le six janvier. Enregistrez cette vidéo pour le jour J."
+  },
+  {
+   "who": "cee_hugo",
+   "t": "[Firm, calm, serious tone, no smile in the voice] Quelqu'un vous appelle pour isoler votre maison ou poser une pompe à chaleur ? Vous pouvez raccrocher. Ce démarchage est interdit par la loi. [informative, clear] Par téléphone, et aussi par SMS, par mail et sur les réseaux sociaux. En deux mille vingt-cinq, la Répression des fraudes a contrôlé près de mille entreprises de rénovation. [calm, helpful] Signalez l'appel sur SignalConso. Et envoyez cette vidéo à vos parents."
+  }
+ ]
+}
