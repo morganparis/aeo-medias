@@ -1,0 +1,18 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "aeo_clara",
+   "t": "[Clear, energetic tech journalist] Votre site a bougé sur Google ces jours-ci ? [informative] Google vient de le confirmer : une grande mise à jour tourne depuis le 2 décembre. Et une autre est déjà annoncée pour janvier. [reassuring] Ce n'est pas une sanction. Attendez une semaine après la fin avant de comparer vos chiffres. [curious] Et chez vous, ça a bougé ?"
+  },
+  {
+   "who": "aeo_lena",
+   "t": "[Bright, friendly explainer] Votre client pose une longue question à Google, en mode IA. Il se passe quoi ? [explaining] Google découpe la question en petites questions, et lance une recherche pour chacune, en même temps. Puis il assemble une seule réponse, avec des liens. [confident] Notre conseil : que chaque page de votre site réponde à une vraie question précise. [warm] Laquelle de vos pages fait ça le mieux ?"
+  },
+  {
+   "who": "aeo_mehdi",
+   "t": "[Playful, punchy] Un défi pour ce week-end. Trente secondes. [direct] Demandez à ChatGPT ou à Gemini : « Que sais-tu de… », puis le nom de votre entreprise et votre ville. [curious] Notez ce qui est juste, ce qui est faux, et ce qui manque. [warm] Racontez-nous le résultat en commentaire : on vous dit quoi corriger."
+  }
+ ]
+}
