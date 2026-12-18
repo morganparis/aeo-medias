@@ -1,0 +1,23 @@
+{
+ "demande": "2026-12-19-cee-camille-cheque-energie",
+ "videos": [
+  {
+   "id": "Uy9kaSAcV9dnmEAisrcU",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "1080p"
+   },
+   "status": "completed",
+   "file": "camille-cheque-energie.mp4",
+   "bytes": 13933512,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 22566,
+ "credits_total": 459017,
+ "formule": {
+  "tier": "growing_business",
+  "character_limit": 2253690,
+  "next_character_count_reset_unix": 1799571708
+ }
+}

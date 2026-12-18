@@ -1,0 +1,23 @@
+{
+ "demande": "2026-12-19-cee-sandrine-etiquette-energie",
+ "videos": [
+  {
+   "id": "wNb1Wt3s7ypdzNuBdTwt",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "1080p"
+   },
+   "status": "completed",
+   "file": "sandrine-etiquette-energie.mp4",
+   "bytes": 13986467,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 24941,
+ "credits_total": 506524,
+ "formule": {
+  "tier": "growing_business",
+  "character_limit": 2253690,
+  "next_character_count_reset_unix": 1799571708
+ }
+}
