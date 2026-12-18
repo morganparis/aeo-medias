@@ -1,0 +1,11 @@
+{
+ "create": {
+  "model_id": "creatify-aurora-2",
+  "image": "presentateurs/cee-camille.jpg",
+  "audio": "voix/sorties/2026-12-19-cee-trois-experts/00-cee_camille-rapide.mp3",
+  "params": {
+   "resolution": "1080p"
+  },
+  "name": "camille-cheque-energie.mp4"
+ }
+}
