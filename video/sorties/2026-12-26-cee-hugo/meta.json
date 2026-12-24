@@ -1,0 +1,23 @@
+{
+ "demande": "2026-12-26-cee-hugo",
+ "videos": [
+  {
+   "id": "UlSRrWrtmjV9Q9VlhRN8",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "1080p"
+   },
+   "status": "completed",
+   "file": "2026-12-26-cee-hugo.mp4",
+   "bytes": 17238860,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 23754,
+ "credits_total": 571089,
+ "formule": {
+  "tier": "growing_business",
+  "character_limit": 2253690,
+  "next_character_count_reset_unix": 1799571708
+ }
+}
