@@ -1,0 +1,12 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "cee_karim", "t": "[Friendly, practical instructor] Vous partez pour les fêtes : vous coupez le chauffage ? [firm but kind] Mieux vaut pas. [explaining] Pour une absence de plusieurs jours, l'ADEME conseille le mode hors gel, souvent un petit flocon sur le thermostat. Et elle conseille aussi de couper le chauffe-eau si vous partez plus de deux ou trois jours. [warm] Et vous, vous partez combien de temps ?"},
+  {"who": "cee_elodie", "t": "[Warm, cheerful] Votre guirlande de Noël, vous l'éteignez avant d'aller dormir ? [informative] Selon l'ADEME, les guirlandes restent allumées 178 heures en moyenne pendant les fêtes. Et celles du dehors consomment près de trois fois plus que celles du sapin. [practical] Son conseil : un minuteur intégré, et on éteint avant d'aller se coucher. [warm] Joyeux Noël à vous !"},
+  {"who": "aa_patrick", "t": "[Warm, experienced shopkeeper] 24 décembre, 16 heures. La boutique ferme, et le téléphone continue de sonner. [curious] Qui répond aux clients ? [cheerfully] Avec Air Agent : « Fleurs Margaux, bonjour ! » [informative] L'agent répond que vous rouvrez le 26, note la demande du client, et vous l'envoie par SMS. [warm] Vous fêtez Noël, il décroche. Plus jamais un appel raté."},
+  {"who": "aa_aurelie", "t": "[Playful, warm] C'est Noël, et votre téléphone pro sonne. Vous décrochez ? [light] Oui ? Non ? Ça dépend ? [confident] Avec Air Agent, plus besoin de choisir : l'agent vocal IA décroche, répond, et vous laisse un message clair pour le lendemain. [warm] Dites-nous en commentaire : vous répondez, vous, le jour de Noël ?"},
+  {"who": "aeo_lena", "t": "[Bright, friendly explainer] Le 26 décembre, vous êtes ouvert ? Et votre fiche Google, elle le sait ? [explaining] Il y a une case pour ça : les horaires exceptionnels. Google conseille même de confirmer vos horaires des jours fériés, quand ils ne changent pas. [confident] Deux minutes, et vos clients ne trouvent pas porte close. [warm] C'est fait, chez vous ?"},
+  {"who": "aeo_mehdi", "t": "[Punchy, friendly] Un client vous laisse un avis pendant les fêtes. Vous répondez ? [explaining] Google l'écrit dans son aide : répondre de façon utile et positive montre que vous êtes à l'écoute. Et le client reçoit une notification quand vous répondez. [direct] Petit défi : répondez aujourd'hui à vos trois derniers avis. [warm] Vous le faites déjà ?"}
+ ]
+}
