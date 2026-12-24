@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "cee_hugo", "t": "[Curious, direct] Votre logement est chauffé à l'électricité ? [clear, informative] Le premier janvier, son étiquette DPE peut s'améliorer, sans travaux. Le coefficient de l'électricité passe de un virgule neuf à un virgule sept. [reassuring] Pas besoin de refaire le diagnostic : selon le ministère, la mise à jour sera gratuite sur l'Observatoire DPE de l'ADEME, sans nouvelle visite. [practical] Gardez le numéro de votre DPE sous la main. Vous l'avez retrouvé ?"},
+  {"who": "aa_stephane", "t": "[Energetic, slightly teasing] Vous rouvrez aujourd'hui ? Et votre répondeur, il est plein ? [matter-of-fact] Sans Air Agent : des messages à réécouter un par un. [upbeat] Avec Air Agent : chaque appel des fêtes a été décroché. Pour chacun, un message clair par SMS ou e-mail : qui a appelé, pour quoi, quand rappeler. [warm] Vous rappelez dans l'ordre, café en main. [confident] Plus jamais un appel raté."},
+  {"who": "aeo_clara", "t": "[Calm, reassuring] Votre trafic Google a bougé en décembre ? Pas de panique. [informative] La mise à jour principale de décembre est terminée depuis le dix-huit. Google conseille d'attendre au moins une semaine complète après la fin, puis de comparer cette semaine à celle d'avant le déploiement, dans la Search Console. [encouraging] Cette semaine-là vient de se terminer. Vous avez regardé vos chiffres ?"}
+ ]
+}
