@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "cee_sandrine", "t": "[Direct, slightly urgent] Vous n'avez pas reçu votre chèque énergie cette année ? [clear] Il vous reste jusqu'à jeudi, trente et un décembre, pour le demander. En ligne, sur le site officiel du chèque énergie, ou par courrier. [serious] Après, ce sera trop tard pour 2026. [warm] Vous connaissez quelqu'un qui ne l'a pas reçu ? Envoyez-lui cette vidéo."},
+  {"who": "cee_camille", "t": "[Curious, gentle] L'hiver dernier, vous avez eu froid chez vous, au moins une journée entière ? [informative] Vous n'êtes pas seul. Selon le baromètre du Médiateur national de l'énergie, c'est le cas de trente-cinq pour cent des foyers. Et soixante-douze pour cent disent avoir limité leur chauffage, pour éviter des factures trop élevées. [engaging] Et chez vous, cet hiver : oui ou non ? Répondez en commentaire."},
+  {"who": "cee_karim", "t": "[Direct, serious] Vous allez remplacer votre chaudière par une pompe à chaleur ? [warning] Ne signez pas le devis tout de suite. [clear] Pour toucher la prime CEE, il faut d'abord accepter l'offre de prime, et seulement ensuite signer le devis. Dans cet ordre-là, pas l'inverse. [helpful] Avant de signer, estimez votre prime : le lien est sous la vidéo."}
+ ]
+}
