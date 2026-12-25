@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "aeo_lena", "t": "[Curious, direct] Votre entreprise, ChatGPT en parle déjà ? [confident, explaining] Vous pouvez demander à la revendiquer. Dans ChatGPT, ouvrez Business Hub, cherchez votre nom, puis prouvez que c'est vous : téléphone pro, e-mail pro ou nom de domaine. Après validation, vous voyez vos mentions et vos clics, sur vingt-huit jours. [serious] Commerce ou restaurant local ? Pour l'instant, c'est réservé aux États-Unis. [warm] Enregistrez cette vidéo."},
+  {"who": "aeo_mehdi", "t": "[Punchy, curious] L'IA de Google vous envoie des clients ? [confident] Vérifiez-le en trente secondes. Search Console, Performances, rapport IA générative : il affiche maintenant les clics, en plus des impressions. Les aperçus IA et le mode IA y sont comptés ensemble. [explaining] Le rapport n'apparaît pas ? Votre site n'a peut-être pas encore assez d'impressions dans l'IA. [warm] Abonnez-vous pour la suite."},
+  {"who": "aeo_clara", "t": "[Playful, curious] Vous tapez encore trois mots dans Google ? [informative] Vos clients, eux, écrivent des phrases. Selon Google, les recherches de plus de quinze mots ont triplé cette année. Et dans le mode IA, on pose plus de deux fois plus de questions de relance qu'en début d'année. [encouraging] Sur votre site, répondez aux vraies questions de vos clients. [warm] Et vous, quelle est la dernière question que vous avez posée à Google ? Dites-le en commentaire."}
+ ]
+}
