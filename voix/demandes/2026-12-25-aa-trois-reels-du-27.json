@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "aa_aurelie", "t": "[Concerned, quick] Dimanche, votre chien a avalé un ruban de cadeau. Vous appelez la clinique : quelqu'un décroche ? [calm] Exemple d'appel avec Air Agent. « Clinique vétérinaire des Tilleuls, bonjour ! Que se passe-t-il ? » L'agent vocal IA écoute, note l'urgence, et transfère l'appel au vétérinaire de garde. [confident] Le dimanche aussi : plus jamais un appel raté. [warm] Et vous, quel est votre métier ? Dites-le en commentaire, on vous montre l'appel."},
+  {"who": "aa_patrick", "t": "[Teasing] Vous êtes en pleine coupe, et le téléphone sonne : vous décrochez, les mains pleines de mousse ? [matter-of-fact] Avec Air Agent, pas besoin. L'agent vocal IA décroche, propose un créneau libre, et le rendez-vous arrive directement dans votre agenda Google, Microsoft ou Calendly. [confident] Vous finissez la coupe, le planning se remplit. Plus jamais un appel raté."},
+  {"who": "aa_stephane", "t": "[Direct, energetic] Votre téléphone est prêt pour la reprise de janvier ? [clear] Air Agent se met en place en trois minutes : avec un renvoi d'appel depuis votre numéro, ou une ligne dédiée. Il décroche vingt-quatre heures sur vingt-quatre, sept jours sur sept, et vos données restent en France. [upbeat] Essayez-le cette semaine : sept jours gratuits, sans carte bancaire. Plus jamais un appel raté."}
+ ]
+}
