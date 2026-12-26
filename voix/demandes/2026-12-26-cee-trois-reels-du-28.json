@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "cee_hugo", "t": "[Direct, curious] Votre contrat de gaz suit le prix repère ? [informative] Ce qui change cette semaine : le premier janvier, ce prix repère augmente de trois virgule neuf pour cent. Selon la CRE, c'est douze euros de plus, en moyenne, sur la facture de janvier. Seules les offres indexées sur ce prix sont concernées. [helpful] Pour comparer, le Médiateur national de l'énergie propose un comparateur gratuit. [warm] Abonnez-vous : chaque lundi, ce qui change chez vous."},
+  {"who": "cee_sandrine", "t": "[Playful, curious] Votre congélateur déborde de restes de Noël ? [clear] Regardez d'abord le givre. L'ADEME conseille de dégivrer dès que la couche dépasse trois millimètres, ou au moins tous les six mois. Et réglez-le à moins dix-huit degrés, pas plus froid. [informative] À la clé, selon l'ADEME : environ dix euros d'économie par an. [warm] Envoyez cette vidéo à celui qui a rangé les restes."},
+  {"who": "cee_elodie", "t": "[Playful] En hiver, vous gardez les fenêtres fermées pour ne pas gaspiller le chauffage ? [confident] Mauvaise idée, selon l'ADEME. Ouvrez grand cinq à dix minutes par jour : c'est la façon la plus efficace de renouveler l'air sans refroidir la maison. [helpful] Pendant ce temps, éteignez le radiateur de la pièce. Et si vous ouvrez deux fenêtres opposées, deux à cinq minutes suffisent. [warm] Et vous, vous aérez combien de temps ? Dites-le en commentaire."}
+ ]
+}
