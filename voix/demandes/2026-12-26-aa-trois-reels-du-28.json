@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "aa_aurelie", "t": "[Curious, direct] Vous tenez un restaurant ? En plein service, le téléphone sonne : une réservation pour le 31. [warm] Exemple d'appel avec Air Agent : « Restaurant La Table d'Anna, bonsoir ! » L'agent vocal répond aux questions sur le menu du réveillon, note la demande de réservation, et vous l'envoie par SMS. [confident] Vous restez en cuisine. Plus jamais un appel raté. [warm] Votre métier en commentaire : on vous montre l'appel."},
+  {"who": "aa_patrick", "t": "[Direct] Vos clients veulent parler à un humain ? [confident] Normal. Avec Air Agent, ils ne restent jamais sans réponse : l'agent vocal décroche, répond aux questions simples, et quand il le faut, il transfère l'appel vers vous ou votre équipe. [warm] Personne de disponible ? Vous recevez un message clair, par SMS ou par e-mail. Plus jamais un appel raté. Essai gratuit sept jours, sans carte bancaire."},
+  {"who": "aa_stephane", "t": "[Serious, direct] Confier vos appels à une IA, ça vous inquiète ? [explaining] Posez une seule question : où vont les données ? Avec Air Agent, elles sont hébergées en France, dans le respect du RGPD. L'agent vocal décroche vingt-quatre heures sur vingt-quatre, et vous gardez la main : il transfère vers vous quand il le faut. [warm] Essayez sept jours, gratuitement, sans carte bancaire. Plus jamais un appel raté."}
+ ]
+}
