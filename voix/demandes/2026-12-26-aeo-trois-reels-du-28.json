@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "aeo_lena", "t": "[Curious, direct] Vous voulez que ChatGPT montre votre site ? [confident, explaining] OpenAI vient de publier comment sa recherche classe les pages. Trois critères. La pertinence : votre page colle-t-elle au sujet ? La fraîcheur : pour une info qui change vite, le récent peut peser plus. L'intention : votre page aide-t-elle à faire ce que la personne veut faire ? [serious] Et une seule question peut devenir plusieurs recherches. [warm] Notre conseil : une page claire par question de vos clients. Enregistrez cette vidéo."},
+  {"who": "aeo_mehdi", "t": "[Punchy, curious] Vous vendez en ligne ? [confident] Dans ChatGPT, les produits affichés ne sont pas des pubs. Pour classer les marchands, OpenAI cite quatre critères : la disponibilité, le prix, la qualité, et le fait d'être le fabricant ou le vendeur principal. [explaining] Attention : le premier prix affiché n'est pas forcément le plus bas. [warm] Sur Shopify, vos données produits sont déjà reliées. Sinon, vous pouvez demander à envoyer votre catalogue. Abonnez-vous pour la suite."},
+  {"who": "aeo_clara", "t": "[Playful, curious] Vrai ou faux : sans fichier L-L-M-S point T-X-T, l'IA de Google vous ignore ? [informative] Faux. Dans son guide, mis à jour le deux décembre, Google l'écrit : sa recherche ignore ces fichiers. Ni bonus, ni pénalité. Même chose pour vos textes découpés en petits morceaux, ou réécrits pour l'IA : inutile. [encouraging] Ce qui compte : un contenu utile et unique, pour de vrais lecteurs. [warm] Et vous, vous en avez un ? Oui ou non, en commentaire."}
+ ]
+}
