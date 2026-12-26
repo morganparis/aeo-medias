@@ -1,0 +1,23 @@
+{
+ "demande": "2026-12-28-cee-elodie",
+ "videos": [
+  {
+   "id": "OSxdEWfWXEypqlsVgOmQ",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "1080p"
+   },
+   "status": "completed",
+   "file": "2026-12-28-cee-elodie.mp4",
+   "bytes": 13714897,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 26129,
+ "credits_total": 657825,
+ "formule": {
+  "tier": "growing_business",
+  "character_limit": 2253690,
+  "next_character_count_reset_unix": 1799571708
+ }
+}
