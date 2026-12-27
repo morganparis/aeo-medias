@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "aa_stephane", "t": "[Direct] Vous tenez un garage ? Un matin de grand froid, le téléphone ne s'arrête plus ? [confident] Avec Air Agent, chaque appel est décroché. L'agent vocal répond aux questions, note la panne et la plaque, propose un créneau dans votre agenda, et vous envoie un message clair par SMS. [warm] Vous restez sous le capot. Plus jamais un appel raté. Essai gratuit sept jours, sans carte bancaire."},
+  {"who": "aa_aurelie", "t": "[Playful, curious] Vrai ou faux : un agent vocal, c'est juste un répondeur ? [confident] Faux. Un répondeur enregistre. Air Agent, lui, décroche, répond aux questions de vos clients, prend les rendez-vous dans votre agenda, et vous transfère l'appel quand il le faut. [warm] Après chaque appel, un message clair par SMS ou par e-mail. Plus jamais un appel raté. Et vous, vous avez encore un répondeur ? Dites-le en commentaire."},
+  {"who": "aa_patrick", "t": "[Direct] Vous êtes fermé entre Noël et le Nouvel An ? [explaining] Trois appels que vous risquez de rater cette semaine. Un : la demande de devis. Air Agent la note et vous l'envoie par SMS. Deux : le rendez-vous de janvier. Il le cale directement dans votre agenda. Trois : l'urgence. Il vous transfère l'appel. [warm] Plus jamais un appel raté. Essai gratuit sept jours, sans carte bancaire."}
+ ]
+}
