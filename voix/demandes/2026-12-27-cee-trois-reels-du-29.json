@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "cee_camille", "t": "[Direct, curious] Chez vous, le chauffage est réglé au-dessus de dix-neuf degrés ? [informative] Le chiffre du jour : sept pour cent. Selon le gouvernement, baisser le chauffage d'un seul degré, c'est sept pour cent d'énergie économisée sur l'année. [helpful] L'ADEME conseille dix-neuf degrés dans les pièces de vie, et seize à dix-sept degrés quand vous vous absentez la journée. [warm] Testez un degré de moins cette semaine, et dites-nous en commentaire si vous l'avez senti."},
+  {"who": "cee_karim", "t": "[Direct] Vous partez pour le Nouvel An ? Et votre chauffe-eau, vous le coupez ? [clear] L'ADEME conseille de le couper si vous partez plus de deux ou trois jours : faire remonter l'eau en température consomme moins que la garder chaude pour rien. [helpful] Et au quotidien, réglez-le à cinquante-cinq degrés : c'est suffisant, selon l'ADEME. [informative] Selon le gouvernement, l'eau chaude, c'est jusqu'à vingt pour cent de l'énergie d'un ménage. [warm] Enregistrez cette vidéo avant de faire vos valises."},
+  {"who": "cee_hugo", "t": "[Playful, curious] Votre box internet reste allumée jour et nuit ? [teasing] Devinez combien elle peut consommer par an. [confident] Selon l'ADEME, elle peut dépasser deux cents kilowattheures : autant qu'un lave-linge. [helpful] L'éteindre la nuit, c'est environ vingt-cinq pour cent de sa consommation en moins. Sauf si vous en avez besoin la nuit, pour le téléphone ou une alarme. [warm] Et vous, vous l'éteignez ? Oui ou non, en commentaire."}
+ ]
+}
