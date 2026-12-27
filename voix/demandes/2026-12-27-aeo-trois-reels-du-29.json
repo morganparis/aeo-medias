@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "aeo_lena", "t": "[Curious, direct] Vos clients ont un iPhone ? Votre entreprise apparaît bien dans Apple Plans ? [explaining] Apple Business, l'outil gratuit d'Apple, vous laisse gérer votre fiche. Selon Apple, elle apparaît de Plans à Siri, en passant par Calendrier et Messages. [helpful] Trois réflexes : vérifiez votre établissement, mettez vos horaires à jour, et ajoutez vos horaires des jours fériés. [serious] Si un client trouve porte close, il peut le signaler à Apple, qui peut modifier vos horaires. [warm] Enregistrez cette vidéo avant le premier janvier."},
+  {"who": "aeo_mehdi", "t": "[Punchy, curious] Vous avez changé vos prix ou vos horaires sur votre site ? [confident] Bing et Copilot ne le savent peut-être pas encore. [explaining] Selon Bing, la fraîcheur joue directement sur la vitesse à laquelle vos changements apparaissent dans les résultats, et dans les réponses de l'IA. [helpful] L'outil s'appelle Index Now : il prévient Bing tout de suite quand une page est ajoutée, modifiée ou supprimée. Et dans votre plan de site, mettez une vraie date de mise à jour. [warm] Abonnez-vous pour l'astuce de demain."},
+  {"who": "aeo_clara", "t": "[Warm, curious] Vos derniers clients, ils vous ont trouvé comment ? [playful] Google ? Le bouche-à-oreille ? Les réseaux ? Ou déjà ChatGPT ? [helpful] Notre astuce : posez-leur la question. Ajoutez « Comment nous avez-vous connus ? » à votre formulaire de contact, avec une case « une IA ». [encouraging] En quelques semaines, vous saurez si les IA vous envoient déjà des clients. [warm] Et chez vous ? Répondez en commentaire : Google, IA ou bouche-à-oreille ?"}
+ ]
+}
