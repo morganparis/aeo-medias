@@ -1,0 +1,23 @@
+{
+ "demande": "2026-12-29-cee-camille",
+ "videos": [
+  {
+   "id": "z3uk6tI5pnR8Za2Cvjt5",
+   "model_id": "creatify-aurora-2",
+   "params": {
+    "resolution": "1080p"
+   },
+   "status": "completed",
+   "file": "2026-12-29-cee-camille.mp4",
+   "bytes": 14552710,
+   "mime": "video/mp4"
+  }
+ ],
+ "credits": 23754,
+ "credits_total": 729906,
+ "formule": {
+  "tier": "growing_business",
+  "character_limit": 2253690,
+  "next_character_count_reset_unix": 1799571708
+ }
+}
