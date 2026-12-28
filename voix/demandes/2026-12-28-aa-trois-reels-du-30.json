@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "aa_aurelie", "t": "[Direct, curious] Porte claquée à vingt-deux heures : votre serrurier décroche ? [playful] Qui décroche, épisode quatre. [clear] Exemple d'appel : Air Agent décroche. « Serrurerie Dubois, bonsoir ! Que se passe-t-il ? » [calm] L'agent vocal note l'adresse et l'urgence, puis transfère l'appel au serrurier de garde. [warm] Le soir aussi : plus jamais un appel raté. Votre métier en commentaire, on vous montre l'appel."},
+  {"who": "aa_patrick", "t": "[Direct] Vous êtes ostéopathe ? Le deux janvier, les patients rappellent pour un rendez-vous. [serious] Avant : la messagerie est pleine, et vous rappelez le soir. [upbeat] Après, avec Air Agent : l'agent vocal décroche, propose un créneau libre, et le rendez-vous arrive dans votre agenda Google, Microsoft ou Calendly. [clear] Vous recevez le récapitulatif par SMS ou par e-mail. [warm] Plus jamais un appel raté. Essai gratuit sept jours, sans carte bancaire."},
+  {"who": "aa_stephane", "t": "[Direct, curious] Ce soir, après la fermeture, vous appelez votre propre numéro pro ? [playful] Faites le test. [serious] Vous tombez sur quoi ? Une messagerie ? C'est ce qu'entendent vos clients. [upbeat] Avec Air Agent, un agent vocal décroche vingt-quatre heures sur vingt-quatre, répond aux questions, prend le rendez-vous ou vous transfère l'appel. [clear] Mise en place en trois minutes, avec un renvoi d'appel. [warm] Essai gratuit sept jours, sans carte bancaire. Plus jamais un appel raté."}
+ ]
+}
