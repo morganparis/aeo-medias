@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "aeo_clara", "t": "[Direct, concerned] Un avis négatif sur votre fiche Google ? [calm] Trois conseils, tirés de l'aide officielle de Google. [clear] Un : pas d'attaque, et aucune information privée. Proposez plutôt de reprendre contact, par téléphone ou par e-mail. Deux : soyez honnête. Reconnaissez l'erreur s'il y en a une, et expliquez ce que vous pouvez faire. Trois : signez de votre nom, et répondez vite. [warm] Votre réponse est publique : beaucoup de clients la liront."},
+  {"who": "aeo_lena", "t": "[Direct, curious] Vous gérez votre fiche Google tout seul ? [upbeat] Désormais, vous pouvez la gérer en parlant à Gemini. [clear] Selon l'aide de Google, Gemini peut modifier vos horaires, même les horaires exceptionnels des jours fériés, rédiger vos réponses aux avis, et résumer ce que disent vos clients. [informative] Il faut une seule fiche validée, un compte Google personnel, et passer par le site de Gemini sur ordinateur. [warm] Pratique pour le premier janvier. Le mode d'emploi est en légende."},
+  {"who": "aeo_mehdi", "t": "[Direct, playful] Vous savez si ChatGPT recommande votre entreprise ? [excited] C'est le défi du Nouvel An. [clear] Ouvrez ChatGPT, et demandez : quel est le meilleur, votre métier, dans votre ville ? [curious] Vous êtes cité ? Et vos concurrents ? [warm] Dites-nous en commentaire ce que vous avez trouvé. Et pour mesurer votre visibilité dans ChatGPT, Gemini et Perplexity : l'audit gratuit est en lien."}
+ ]
+}
