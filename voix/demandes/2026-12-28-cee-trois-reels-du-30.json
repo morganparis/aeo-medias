@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "cee_sandrine", "t": "[Direct, concerned] Vous avez déposé un dossier MaPrimeRénov' pour votre pompe à chaleur ? [serious, calm] Attention : selon le ministère, ce dossier bloque la prime Coup de pouce. Sauf si l'Anah l'a refusé, ou si vous l'avez retiré. [clear] Vos travaux n'étaient pas engagés le onze décembre ? Le ministère vous invite à retirer votre demande. Sinon, aucune bonification. [helpful] Avant de retirer quoi que ce soit, demandez une offre de prime écrite, et comparez. [warm] Le pas-à-pas est dans notre guide, lien en description."},
+  {"who": "cee_elodie", "t": "[Cheerful, direct] Demain soir, vous cuisinez pour le réveillon ? [playful] Trois réflexes, selon le ministère de l'Économie. [informative] Un : un couvercle sur la casserole, jusqu'à vingt-cinq pour cent d'énergie en moins. Deux : éteignez le four avant la fin de la cuisson, jusqu'à dix pour cent d'électricité en moins. Trois : pour la vaisselle, le programme éco consomme jusqu'à quarante-cinq pour cent d'électricité en moins qu'un programme intensif. [warm] Bon réveillon, et gardez cette vidéo pour demain."},
+  {"who": "cee_camille", "t": "[Direct, curious] On vous a dit que le thermostat serait obligatoire chez vous au premier janvier ? [playful] Vrai ou faux ? [confident] Faux, pour un logement existant. [clear] Selon le ministère de l'Économie, au premier janvier deux mille vingt-sept, la régulation automatique du chauffage devient obligatoire dans les logements neufs, quand le permis est déposé à partir de cette date. [informative] Pour les logements existants, l'obligation est reportée au premier janvier deux mille trente. [warm] Envoyez cette vidéo à un proche qui prépare des travaux."}
+ ]
+}
