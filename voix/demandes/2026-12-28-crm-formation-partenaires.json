@@ -1,0 +1,134 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Dans cette formation, vous allez faire avancer un prospect de bout en bout : le créer, le qualifier, puis l'envoyer à un installateur."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Suivons le projet d'Alice Martin, qui veut remplacer sa chaudière au fioul par une pompe à chaleur."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Première étape : créer le prospect."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Dans votre espace partenaire, cliquez sur « Ajouter un prospect »."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Le plus rapide : collez le message reçu, puis cliquez sur « Préparer le brouillon »."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] L'assistant remplit le formulaire. Chaque valeur trouvée est marquée « Proposé » : relisez-la."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Bloc un, les travaux : choisissez la fiche C.E.E. visée, ici la pompe à chaleur air-eau."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Bloc deux, la personne : prénom, nom, un téléphone ou un email, et l'adresse du chantier."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Bloc trois, l'attribution. Pour qualifier vous-même le projet, choisissez « Je le garde et je le traite »."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Aucun message ne part encore. Vous pourriez aussi l'envoyer tout de suite à un installateur sous accord."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Ajoutez la source si vous la connaissez, puis enregistrez le prospect."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Deuxième étape : qualifier le prospect."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Alice apparaît dans l'onglet « À traiter », avec la prochaine action à faire."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Sur sa fiche, la prime estimée et les arguments vous aident à préparer l'appel."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Appelez-la, puis notez l'appel : choisissez l'issue, ajoutez un commentaire et, si besoin, un rappel."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Complétez ensuite la fiche de qualification. Ses questions s'adaptent au type de bâtiment."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Pour un particulier, cinq réponses sont essentielles : logement, occupation, chauffage, revenus du foyer et délai du projet."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Chaque réponse met à jour la fiche. Quand elle est complète, passez le prospect en « Qualifié »."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] S'il n'est pas intéressé, marquez-le perdu, avec son motif."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Troisième étape : l'envoyer à un installateur."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Cliquez sur « Envoyer à un installateur »."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Seules les entreprises sous accord qui couvrent ces travaux et ce territoire vous sont proposées. Choisissez la vôtre."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Puis choisissez comment le confier."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] « Devis à envoyer » : l'installateur prépare et envoie directement son devis."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] « À confirmer » : il confirme le projet avec le client avant le devis."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] « À traiter » : il reprend tout, l'invitation, les relances et le rendez-vous."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Confirmez. L'installateur reçoit la fiche et vos éléments partagés ; vous pouvez encore la compléter."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Dernière étape : suivre jusqu'à la signature."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Dans votre pipeline, le dossier avance de colonne en colonne : rendez-vous, devis, signature, chantier."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Sans rendez-vous après les relances, le prospect vous revient dans « À relancer », avec tout l'historique."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Et votre rémunération se calcule à chaque étape, de la signature au versement de la prime."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, clear, calm tone] Créer, qualifier, confier : c'est tout le travail du partenaire. À vous de jouer."
+  }
+ ]
+}
