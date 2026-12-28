@@ -1,0 +1,117 @@
+{
+ "model": "eleven_v4",
+ "lines": [
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, natural tone, smiling] Maison chauffée au gaz, au fioul ou au charbon ? La prime pompe à chaleur a changé."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Maison chauffée au gaz, au fioul ou au charbon ? La prime pompe à chaleur a changé."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, natural tone, smiling] Un devis de pompe à chaleur à signer ? Regardez ça avant."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Un devis de pompe à chaleur à signer ? Regardez ça avant."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, natural tone, smiling] Jusqu'à dix mille huit cents euros de prime pour une pompe à chaleur. Sous conditions."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Jusqu'à dix mille huit cents euros de prime pour une pompe à chaleur. Sous conditions."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, natural tone, smiling] La prime pompe à chaleur n'est pas réservée aux petits revenus."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] La prime pompe à chaleur n'est pas réservée aux petits revenus."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, natural tone, smiling] Sa prime pompe à chaleur en deux questions : c'est possible."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Sa prime pompe à chaleur en deux questions : c'est possible."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, natural tone, smiling] La prime pompe à chaleur dépend-elle des revenus du foyer ?"
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] La prime pompe à chaleur dépend-elle des revenus du foyer ?"
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, natural tone, smiling] Une vieille chaudière à remplacer ? La prime n'est plus la même."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Une vieille chaudière à remplacer ? La prime n'est plus la même."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, natural tone, smiling] Pompe à chaleur en deux mille vingt-sept : ce qu'il faut savoir sur la prime."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Pompe à chaleur en deux mille vingt-sept : ce qu'il faut savoir sur la prime."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, natural tone, smiling] Même maison, même pompe à chaleur : la prime peut aller du simple au double."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Même maison, même pompe à chaleur : la prime peut aller du simple au double."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, natural tone, smiling] Propriétaire d'une maison ? Dix secondes pour comprendre la nouvelle prime pompe à chaleur."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Propriétaire d'une maison ? Dix secondes pour comprendre la nouvelle prime pompe à chaleur."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, natural tone, smiling] Combien de prime pour une pompe à chaleur ? Tout dépend de trois choses."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Combien de prime pour une pompe à chaleur ? Tout dépend de trois choses."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, natural tone, smiling] L'erreur à éviter : signer le devis avant d'avoir demandé la prime."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] L'erreur à éviter : signer le devis avant d'avoir demandé la prime."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, natural tone, smiling] Dans le nord ou dans le sud, la prime pompe à chaleur n'est pas la même."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Dans le nord ou dans le sud, la prime pompe à chaleur n'est pas la même."
+  },
+  {
+   "who": "cee_lea",
+   "t": "[Bright, friendly, natural tone, smiling] Petite ou grande maison : la prime pompe à chaleur n'est pas la même."
+  },
+  {
+   "who": "cee_julien",
+   "t": "[Warm, relaxed, down-to-earth tone] Petite ou grande maison : la prime pompe à chaleur n'est pas la même."
+  }
+ ]
+}
