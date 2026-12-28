@@ -1,0 +1,8 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "cee_sandrine", "t": "[Direct, concerned] Vous avez déposé un dossier MaPrimeRénov' pour votre pompe à chaleur ? [playful] Vrai ou faux : vous aurez aussi la nouvelle prime Coup de pouce. [confident] Faux, selon le ministère. Ce dossier bloque la prime, sauf si l'Anah l'a refusé, ou si vous l'avez retiré. [clear] Vos travaux n'étaient pas engagés le onze décembre ? Le ministère vous invite à retirer votre demande. [helpful] Mais avant, demandez une offre de prime écrite, et comparez. [warm] Le pas-à-pas est dans notre guide, lien en description."},
+  {"who": "cee_camille", "t": "[Direct, curious] Le soir, chez vous, les volets restent ouverts ? [playful] Petit défi pour cette semaine. [clear] Selon le ministère de l'Économie, fermer volets et rideaux la nuit évite de perdre de la chaleur par les vitres. Et le chauffage, c'est soixante-six pour cent de l'énergie consommée à la maison. [helpful] Le défi : sept soirs de suite, à la tombée de la nuit, on ferme volets et rideaux. [warm] Défi relevé ? Écrivez « fait » en commentaire."}
+ ]
+}
