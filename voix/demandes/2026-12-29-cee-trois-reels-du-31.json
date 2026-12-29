@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "cee_karim", "t": "[Direct, serious] Votre pompe à chaleur vient d'être installée ? [clear] Vérifiez trois mentions sur la facture, selon le ministère. [informative] Un : la dépose de l'ancienne chaudière. Deux : l'énergie de chauffage remplacée, fioul, gaz ou charbon, et le type d'équipement déposé. Trois : la performance de la pompe à chaleur, avec son type d'application, basse, moyenne ou haute température. [helpful] Il en manque une ? Demandez une facture corrigée avant d'envoyer votre dossier de prime. [warm] Le simulateur est en lien."},
+  {"who": "cee_hugo", "t": "[Direct, firm] Un appel, un SMS ou un message pour des travaux d'énergie ? [serious] Ne donnez pas suite. [clear] Selon le ministère de l'Économie, ce démarchage est interdit : par téléphone, SMS, e-mail ou sur les réseaux sociaux. [informative] Et les services publics ne démarchent jamais. [helpful] Vous avez signé chez vous, après un démarchage ? Vous avez quatorze jours pour changer d'avis. [warm] Envoyez cette vidéo à un proche."},
+  {"who": "cee_sandrine", "t": "[Playful, curious] Ce soir, votre frigo est plein ? [playful] Petit quiz : quel appareil consomme le plus dans une maison ? [curious] Le four ? La télé ? Le lave-vaisselle ? [informative] Selon une étude de l'ADEME, citée par le ministère de l'Économie, c'est le combiné réfrigérateur-congélateur : environ trois cent vingt-huit kilowattheures par an. Devant le congélateur seul, et le réfrigérateur seul. [warm] Vous aviez trouvé ? Bonne soirée, et bonne année !"}
+ ]
+}
