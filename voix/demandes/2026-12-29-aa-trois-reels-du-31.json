@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "aa_stephane", "t": "[Direct, curious] Vous êtes chauffeur de taxi ? Ce soir, vous conduisez, et le téléphone sonne. [clear] Exemple d'appel : Air Agent décroche. « Taxi Martin, bonsoir ! Où et à quelle heure ? » [calm] L'agent vocal note l'adresse, l'heure et le nombre de passagers. Vous recevez la demande par SMS, prête pour la prochaine course. [warm] La nuit du réveillon aussi : plus jamais un appel raté."},
+  {"who": "aa_aurelie", "t": "[Direct, curious] Vous êtes boulanger ? Les galettes des rois arrivent, et le téléphone sonne en pleine fournée. [clear] Trois choses qu'Air Agent fait à chaque appel. Un : il décroche et répond aux questions, comme vos horaires. Deux : il note le nom, la galette choisie et l'heure de retrait. Trois : il vous envoie la commande par SMS. [warm] Plus jamais un appel raté. Essai gratuit sept jours, sans carte bancaire."},
+  {"who": "aa_patrick", "t": "[Direct, curious] Vous gérez une salle de sport ? Le deux janvier, les bonnes résolutions appellent. [playful] Petit défi : ce jour-là, comptez les appels que personne ne prend. [serious] Chaque appel manqué, c'est peut-être une inscription qui ne se fera pas. [upbeat] Avec Air Agent, l'agent vocal décroche, répond aux questions, et inscrit la séance d'essai dans votre agenda Google, Microsoft ou Calendly. [warm] Plus jamais un appel raté."}
+ ]
+}
