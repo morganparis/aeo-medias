@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "aeo_lena", "t": "[Direct, curious] Vous découpez vos pages en petits blocs pour plaire à l'IA ? [serious] C'est un mythe. [clear] Dans son guide officiel sur l'IA générative, Google le dit : inutile de segmenter votre contenu en petits morceaux. Ses systèmes comprennent plusieurs sujets sur une même page, et il n'y a pas de longueur de page idéale. [warm] Écrivez pour vos lecteurs : c'est ce que Google recommande. Le lien du guide est en légende."},
+  {"who": "aeo_mehdi", "t": "[Direct, curious] Votre site bloque ChatGPT dans son fichier robots.txt ? [serious] Attention, OpenAI utilise deux robots différents. [clear] GPTBot sert à l'entraînement des modèles. OAI-SearchBot sert à la recherche de ChatGPT. [serious] Si vous bloquez OAI-SearchBot, votre site n'apparaît pas dans les réponses de recherche de ChatGPT. [warm] Chaque réglage est indépendant : vous pouvez autoriser l'un et bloquer l'autre. Vérifiez votre fichier aujourd'hui."},
+  {"who": "aeo_clara", "t": "[Direct, curious] Vous savez si l'IA de Google cite votre site ? [playful] Petit quiz. Dans la Search Console, quel chiffre le dit ? Le taux de clics, la position moyenne, ou le taux d'impressions ? [clear] Réponse : le taux d'impressions. Selon Google, il indique à quelle fréquence les réponses de l'IA, pour un groupe de requêtes, incluent un lien vers votre site. [warm] Vous aviez trouvé ? Dites-le en commentaire."}
+ ]
+}
