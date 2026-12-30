@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "aa_aurelie", "t": "[Direct, curious] Le 1er janvier, votre téléphone sonne, et vous êtes fermé ? [clear] Qui décroche, épisode cinq : la chambre d'hôtes. Exemple d'appel : Air Agent décroche. « Le Clos des Vignes, bonjour ! Que puis-je faire pour vous ? » [calm] Une cliente veut deux nuits ce week-end : l'agent vocal répond à ses questions, note sa demande et vous l'envoie par SMS. [warm] Même un jour férié : plus jamais un appel raté. Quel métier pour l'épisode six ?"},
+  {"who": "aa_patrick", "t": "[Direct, curious] Le 2 janvier, votre téléphone va sonner sans arrêt ? [clear] Voici ce qui change si Air Agent décroche pour vous. Un : il répond vingt-quatre heures sur vingt-quatre, sept jours sur sept. Deux : il inscrit les rendez-vous dans votre agenda Google, Microsoft ou Calendly. Trois : vous recevez un message clair, par SMS ou par e-mail. [upbeat] Prêt en trois minutes, essai gratuit sept jours, sans carte bancaire. Plus jamais un appel raté."},
+  {"who": "aa_stephane", "t": "[Direct, curious] Vous êtes agent immobilier ? Ce soir, un acheteur appelle pour une visite, et l'agence est fermée. [clear] Avec Air Agent, l'agent vocal décroche, répond aux questions que vous avez préparées sur le bien, et inscrit la visite dans votre agenda Google, Microsoft ou Calendly. [calm] Demain matin, vous trouvez le rendez-vous, et un message clair par SMS. [warm] Plus jamais un appel raté."}
+ ]
+}
