@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "cee_camille", "t": "[Direct, curious] Vous pensez installer une pompe à chaleur cette année ? [clear] Depuis le 1er janvier, le parcours change. Selon le ministère de l'Économie, c'est la fin du double guichet MaPrimeRénov' et certificats d'économies d'énergie. Résultat : fin du délai d'instruction de trois mois, pour les pompes à chaleur air-eau et géothermiques. [warm] Vous avez déjà un dossier MaPrimeRénov' en cours ? Notre guide est en légende."},
+  {"who": "cee_elodie", "t": "[Direct, curious] Vous recevez le chèque énergie ? [clear] Le chèque énergie 2027 arrive : les premiers envois débutent le 14 janvier. [calm] Il est envoyé automatiquement aux bénéficiaires identifiés. Pas reçu ? Vous pourrez faire une demande en ligne sur le site officiel du chèque énergie, ou par courrier. [warm] Il sert à payer l'électricité, le gaz, le fioul, le bois, et certaines charges locatives. Partagez à un proche qui en a besoin."},
+  {"who": "cee_karim", "t": "[Direct, playful] Vous faites construire ? Petite devinette. [curious] Depuis le 1er janvier, quelle énergie est interdite dans les logements neufs, même en appoint ? [clear] Réponse : le gaz. Place aux pompes à chaleur, à la géothermie, aux réseaux de chaleur ou aux chauffe-eau thermodynamiques. [warm] Et les thermostats programmables deviennent obligatoires dans le neuf. Vous aviez trouvé ?"}
+ ]
+}
