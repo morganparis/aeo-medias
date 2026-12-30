@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "aeo_lena", "t": "[Direct, curious] L'IA de Google cite mal votre site ? [clear] Google explique quoi faire, dans trois cas. Un : le lien est mal attribué ? Cliquez sur « Commentaires », juste sous la réponse de l'IA. Deux : l'erreur vient de votre page ? Corrigez-la, puis demandez à Google de l'explorer à nouveau. Trois : un autre site est crédité pour votre texte ? Si c'est un partenaire qui le republie, demandez-lui d'en bloquer l'indexation. [warm] Tout est dans la documentation de Google : le lien est en légende."},
+  {"who": "aeo_mehdi", "t": "[Direct, curious] Une partie de votre page ne doit pas apparaître dans l'IA de Google ? [playful] Vrai ou faux : on peut la cacher. [clear] Vrai. Selon Google, la balise « no snippet » empêche l'affichage d'un extrait de la page, y compris dans les Aperçus IA et le Mode IA. Pour un seul passage, il existe l'attribut « data no snippet ». [serious] Attention : sur une page entière, c'est radical. Elle ne peut plus servir de lien dans les réponses de l'IA. [warm] Vérifiez vos pages importantes."},
+  {"who": "aeo_clara", "t": "[Direct, curious] Vous pensez que l'IA de Google fait une seule recherche pour vous répondre ? [playful] Petite devinette : combien peut-elle en lancer ? [clear] Réponse : plusieurs. Selon Google, le modèle peut exécuter des recherches associées : c'est le « query fan-out ». Chacune couvre une partie de votre question. Puis l'IA cite les pages qui étayent sa réponse. [warm] Votre page peut donc être citée pour une seule partie de la question. Vous aviez deviné ? Dites-le en commentaire."}
+ ]
+}
