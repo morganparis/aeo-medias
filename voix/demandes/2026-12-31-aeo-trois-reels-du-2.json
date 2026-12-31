@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "aeo_mehdi", "t": "[Direct, curious] Ce matin, vous passez vos pages en « mis à jour le 2 janvier » ? [playful] Mythe : une nouvelle date rend la page plus fraîche. [clear] Google écrit l'inverse : évitez de modifier la date d'une page, sauf si son contenu a changé de manière significative. Une virgule. Une photo. L'année du titre. Ce n'est pas un vrai changement. [warm] Corrigez les erreurs, mettez à jour quand l'information change, et là, changez la date. Le lien vers Google est en légende."},
+  {"who": "aeo_clara", "t": "[Direct, curious] Votre page démarre avec « no index », et un script doit l'enlever ? [serious] Selon Google, ça peut ne pas marcher. Quand Google voit « no index », il peut ne pas exécuter le JavaScript. Le script ne tourne pas. La balise reste. La page n'est pas indexée. Et l'IA de Google ne peut pas la citer. [clear] La règle de Google : si vous voulez que la page soit indexée, pas de « no index » dans le code d'origine. [warm] Demandez à votre développeur de vérifier. La source est en légende."},
+  {"who": "aeo_lena", "t": "[Direct, curious] Ce soir, un client cherche votre marque sur Google. Il peut discuter avec elle ? [clear] Aux États-Unis, oui : c'est l'Agent commercial de Google. Il répond aux questions sur vos produits, avec le ton de votre marque. Les conditions : une boutique en ligne basée aux États-Unis. Un compte Merchant Center validé. Cinquante fiches gratuites approuvées. Un profil de marque revendiqué. Et il lit votre site pour répondre. [warm] Votre site dit-il clairement ce que vous vendez ? Le lien vers l'aide de Google est en légende."}
+ ]
+}
