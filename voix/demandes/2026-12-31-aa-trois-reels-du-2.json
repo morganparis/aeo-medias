@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "aa_stephane", "t": "[Direct, curious] Vous êtes chauffagiste ? Samedi, 8 heures, une chaudière tombe en panne. Vous êtes déjà sur un chantier. [clear] Exemple d'appel : « Chauffage Durand, bonjour ! Que puis-je faire pour vous ? » Le client explique. La panne. L'adresse. Son numéro. [serious] Vous, vous ne décrochez pas. [warm] Air Agent, si. Il note tout, et vous envoie un message clair par SMS. Plus jamais un appel raté."},
+  {"who": "aa_aurelie", "t": "[Direct, curious] Vous êtes coiffeuse ? Samedi midi, salon plein, et le téléphone sonne ? [playful] Vous faites quoi ? A : vous décrochez quand même. B : vous rappelez ce soir. C : la messagerie. [clear] Ou D. Air Agent décroche pour vous, répond aux questions, et inscrit le rendez-vous dans votre agenda Google, Microsoft ou Calendly. [warm] Répondez en commentaire : A, B, C ou D ? Plus jamais un appel raté."},
+  {"who": "aa_patrick", "t": "[Direct, curious] Vous êtes kiné ? Votre numéro est partout : vos cartes, votre site, votre fiche Google. [playful] Vrai ou faux : pour avoir Air Agent, il faut changer de numéro ? [clear] Faux. Vous gardez votre numéro, avec un renvoi d'appel. Ou vous prenez une ligne dédiée. [warm] Prêt en trois minutes. Essai gratuit sept jours, sans carte bancaire. Plus jamais un appel raté."}
+ ]
+}
