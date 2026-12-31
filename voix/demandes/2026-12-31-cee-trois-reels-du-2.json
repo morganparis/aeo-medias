@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "cee_hugo", "t": "[Direct, curious] Votre pompe à chaleur se verra depuis la rue ? [clear] Selon Service Public : boîtier visible de la rue, ou d'un immeuble voisin, aspect de la maison modifié ? Déclaration préalable en mairie. Boîtier invisible ? Aucune autorisation. Sauf en secteur protégé : monument historique, site patrimonial. Là, déclaration préalable. [serious] En copropriété : vote en assemblée générale. [warm] Avant la pose, un détour par la mairie."},
+  {"who": "cee_sandrine", "t": "[Direct, curious] Votre radiateur d'appoint tourne trois heures chaque soir ? [clear] Calcul. Deux mille watts. Trois heures. Six kilowattheures par soir. Trente soirs : cent quatre-vingts kilowattheures. [serious] C'est presque la consommation d'un réfrigérateur en un an. [clear] Environ deux cent un kilowattheures, selon le ministère de l'Économie. [warm] Votre radiateur, combien de watts ? Regardez son étiquette."},
+  {"who": "cee_camille", "t": "[Direct, worried] Ce soir, un chauffage d'appoint au gaz tourne chez vous ? [serious] Maux de tête. Nausées. Vomissements. C'est peut-être le monoxyde de carbone. [clear] Selon le ministère de la Santé : aérez. Arrêtez l'appareil. Sortez. Appelez le 112, le 18 ou le 15. [calm] Et un chauffage d'appoint ne tourne jamais en continu."}
+ ]
+}
