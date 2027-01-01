@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "cee_karim", "t": "[Direct, serious] Vous signez un devis de pompe à chaleur ce mois-ci ? Vérifiez une chose. [clear] Selon Service Public, depuis le 1er septembre 2026, la prime Coup de pouce chauffage n'est accordée que si le modèle de pompe à chaleur a reçu un agrément de l'État. Deux conditions : une certification européenne. Et une fabrication dans l'Espace économique européen. La liste des modèles agréés est fixée par un arrêté du 6 octobre 2026. Pas sur la liste ? Pas de prime. [warm] Demandez la référence exacte du modèle, avant de signer. Le simulateur cee.fr est en lien."},
+  {"who": "cee_elodie", "t": "[Direct, curious] Vos heures creuses commencent à 22 heures ? Elles vont probablement changer. [clear] Selon le médiateur national de l'énergie, depuis le 1er décembre, 9,3 millions de foyers de plus sont concernés. Vous gardez huit heures creuses par jour. En hiver : surtout la nuit, entre 23 heures et 7 heures. En été : deux à trois heures l'après-midi, entre 11 heures et 17 heures. Votre fournisseur doit vous prévenir par écrit, au moins un mois avant. Chauffe-eau. Lave-linge. Voiture électrique. Pensez à reprogrammer. [warm] Vos horaires sont sur votre facture. La source est en légende."},
+  {"who": "cee_sandrine", "t": "[Direct, serious] Une facture d'électricité impayée en janvier ? [clear] Vrai ou faux : votre fournisseur peut couper le courant. Faux, selon le médiateur national de l'énergie. Du 1er novembre au 31 mars, c'est la trêve hivernale : pas de coupure d'électricité ni de gaz naturel, dans votre résidence principale. Mais attention. Il peut réduire la puissance. Sauf si vous avez le chèque énergie, et que vous avez envoyé l'attestation à votre fournisseur. Le fioul, le bois, le gaz en citerne : pas concernés. [warm] Une lettre de relance ? Appelez votre fournisseur maintenant, pour un échéancier. La source est en légende."}
+ ]
+}
