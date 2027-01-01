@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "aa_aurelie", "t": "[Direct, curious] Dimanche, 9 heures 40 : une fuite. 11 heures 15 : un devis. 14 heures : un rendez-vous. 17 heures 30 : une urgence. Vous êtes plombier, et vous êtes en famille. Qui a décroché ? Air Agent. Quatre appels, quatre messages clairs par SMS. Et le rendez-vous est déjà dans votre agenda. [warm] Plus jamais un appel raté."},
+  {"who": "aa_patrick", "t": "[Direct] Samedi, trois appels manqués pendant vos soins. Vous êtes esthéticienne ? Et vous pensez : un agent vocal, c'est compliqué. Air Agent est prêt en trois minutes. Il répond aux questions de vos clientes, et inscrit les rendez-vous dans votre agenda Google, Microsoft ou Calendly. Essai gratuit sept jours, sans carte bancaire. [warm] Plus jamais un appel raté."},
+  {"who": "aa_stephane", "t": "[Direct, serious] Dimanche, 20 heures. Une vitre cassée, et il pleut dans le salon. Vous êtes vitrier ? Air Agent décroche. C'est urgent ? Il peut vous transférer l'appel. Ça peut attendre ? Il note tout, et vous envoie un message clair par SMS. Lundi matin, vous savez par où commencer. [warm] Plus jamais un appel raté."}
+ ]
+}
