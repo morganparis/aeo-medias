@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "aeo_clara", "t": "[Direct, curious] Dans votre Search Console, vous avez déjà ouvert ce réglage : « IA générative dans la Recherche » ? [clear] Trois choix. Inclure. Exclure. Hériter. Par défaut : inclure. [serious] Exclure, c'est zéro lien et zéro trafic dans les Aperçus IA et le Mode IA. Et l'entraînement de l'IA ? Ce réglage n'y change rien. [warm] Vérifiez-le ce matin. La source est en légende."},
+  {"who": "aeo_lena", "t": "[Direct, curious] Vous avez bloqué ClaudeBot dans votre robots.txt ? [playful] Petit quiz : combien de robots Anthropic utilise pour Claude ? Un, deux, ou trois ? Trois. [clear] ClaudeBot, pour l'entraînement. Claude-User, quand quelqu'un pose une question à Claude. Claude-SearchBot, pour la recherche. [serious] Bloquer ClaudeBot ne bloque pas les deux autres. Et bloquer Claude-SearchBot peut réduire votre visibilité. [warm] La source est en légende."},
+  {"who": "aeo_mehdi", "t": "[Direct, curious] Vous avez déjà ouvert le rapport AI Performance de Bing Webmaster Tools ? [clear] Il montre quand Copilot et Bing citent votre site. Quatre nouveautés : intentions, thèmes, part de citations, comparer. Le plus utile en janvier ? Comparer : les trente derniers jours contre les trente précédents. [warm] Puis la part de citations, requête par requête. La source est en légende."}
+ ]
+}
