@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "aeo_lena", "t": "[Direct, curious] « Sept conseils aux primo-accédants. » Votre article ressemble à ça ? Google le cite comme exemple de contenu générique. [clear] Avant : des conseils que tout le monde peut écrire. Après : votre expérience. Votre avis d'expert. Ce que vous seul savez. [serious] Selon Google, c'est sans doute ce qui pèse le plus, à long terme, pour être visible dans son IA. [warm] La source est en légende."},
+  {"who": "aeo_mehdi", "t": "[Direct, curious] Vous ajoutez du balisage schema.org pour plaire à l'IA de Google ? Vrai ou faux : il en faut un spécial. Faux. [clear] Google l'écrit : les données structurées ne sont pas une obligation pour son IA, et aucun balisage spécial n'est nécessaire. [serious] Mais ne les supprimez pas : elles rendent votre page éligible aux résultats enrichis. [warm] La source est en légende."},
+  {"who": "aeo_clara", "t": "[warm] Ce soir, faites ce test : tapez le nom de votre entreprise sur Google. Votre fiche apparaît ? Horaires de janvier ? Téléphone ? Photos ? [clear] Google l'écrit : votre fiche d'établissement peut améliorer votre visibilité, dans les réponses de l'IA comme dans la recherche. [direct] Cinq minutes ce soir, et c'est fait. [warm] La source est en légende."}
+ ]
+}
