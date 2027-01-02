@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "cee_camille", "t": "[Direct, curious] Vous vendez ou louez ce mois-ci, avec un DPE fait avant 2027 ? [clear] Depuis le premier janvier, l'électricité compte moins dans le calcul. Aucune étiquette ne baisse. Chauffage électrique : elle peut monter. Chaudière remplacée par une pompe à chaleur : le gain est plus grand. [serious] Faut-il refaire le diagnostic ? Non. [warm] Mise à jour gratuite sur l'Observatoire de l'ADEME."},
+  {"who": "cee_hugo", "t": "[Direct, curious] Votre pompe à chaleur a été posée en janvier 2025 ? [clear] Son premier entretien doit être fait au plus tard deux ans après. Donc ce mois-ci. Ensuite, un entretien une année sur deux, par un professionnel qualifié. [serious] Et qui le commande ? Vous, l'occupant. Même locataire. [warm] Gardez l'attestation. Source : ministère de la Transition écologique."},
+  {"who": "cee_karim", "t": "[Direct, curious] Un vendeur d'électricité a sonné chez vous ce week-end, et vous avez signé ? [clear] Vous avez quatorze jours pour vous rétracter. Sans justification. Sans pénalité. [serious] Comment ? Le formulaire détachable du vendeur, en lettre recommandée avec accusé de réception. Et après quatorze jours ? Vous pouvez quand même changer de fournisseur, sans frais. [warm] Source : médiateur national de l'énergie."}
+ ]
+}
