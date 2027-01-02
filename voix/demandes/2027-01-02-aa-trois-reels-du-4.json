@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "timestamps": true,
+ "lines": [
+  {"who": "aa_stephane", "t": "[Direct] Lundi, 8 heures 30, le cabinet rouvre. Sur le répondeur : une rage de dents samedi. Un rendez-vous à décaler. Une question sur un devis. Vous êtes dentiste ? L'erreur : tout rappeler entre deux patients. Avec Air Agent, ces appels ont déjà eu une réponse, et les rendez-vous sont dans votre agenda. [warm] Plus jamais un appel raté."},
+  {"who": "aa_aurelie", "t": "[Direct, curious] Lundi, 12 heures 10. Le moniteur est en leçon. Son téléphone sonne : un élève veut une heure de conduite. Vous gérez une auto-école ? Qui répond ? La messagerie ? Le moniteur, au volant ? Ou Air Agent ? Réponse : Air Agent. Il répond à l'élève, et inscrit la leçon dans votre agenda Google, Microsoft ou Calendly. [warm] Plus jamais un appel raté."},
+  {"who": "aa_patrick", "t": "[Direct, serious] Lundi, 18 heures 45. Un client appelle son cabinet : « Mes factures de décembre, je les envoie comment ? » Vous êtes expert-comptable ? Le mythe : une IA au téléphone, et vos données partent n'importe où. La réalité : avec Air Agent, elles sont hébergées en France, conformes au RGPD. Il répond, et transfère à un humain. [warm] Plus jamais un appel raté."}
+ ]
+}
