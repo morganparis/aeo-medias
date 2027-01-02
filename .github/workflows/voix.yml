@@ -15,7 +15,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
+      # Le dépôt pèse plusieurs Go de vidéos : ne récupérer que voix/ et tools/ (le 2 janv. 2027, la copie complète prenait plus de 6 min).
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            voix
+            tools
       # ffmpeg ne sert qu'à mesurer les durées : jamais plus de 90 s d'attente (le 9 décembre 2026, apt est resté bloqué 10 min).
       - run: command -v ffprobe > /dev/null || timeout 90 sudo apt-get install -y -qq ffmpeg > /dev/null || echo "ffmpeg absent, durées estimées"
       - name: Générer les voix
